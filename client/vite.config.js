@@ -44,8 +44,19 @@ export default defineConfig(({ mode, command }) => {
   const rootEnv = readEnvFile(new URL('.env', projectRoot))
   const clientEnv = Object.assign({}, ...['.env', '.env.local', `.env.${mode}`, `.env.${mode}.local`]
     .map(name => readEnvFile(new URL(name, clientRoot))))
+  const hostedProduction = command === 'build' && process.env.VERCEL_ENV === 'production'
+  const productionDomain = hostedProduction && process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? 'https://' + process.env.VERCEL_PROJECT_PRODUCTION_URL : ''
   const api = publicApiUrl((process.env.VITE_API_URL ?? clientEnv.VITE_API_URL ?? rootEnv.VITE_API_URL ?? '').trim() || '/api')
-  const site = publicSiteUrl((process.env.VITE_SITE_URL ?? clientEnv.VITE_SITE_URL ?? rootEnv.VITE_SITE_URL ?? '').trim())
+  const site = publicSiteUrl((process.env.VITE_SITE_URL ?? clientEnv.VITE_SITE_URL ?? rootEnv.VITE_SITE_URL ?? productionDomain).trim())
+  if (hostedProduction) {
+    if (!/^https:\/\/[^/]+\/api$/.test(api) || /^(?:localhost|127\.|\[::1\])/.test(new URL(api).hostname)) {
+      throw new Error('Set VITE_API_URL to the production HTTPS API, ending in /api.')
+    }
+    if (!site.startsWith('https://') || /^(?:localhost|127\.|\[::1\])/.test(new URL(site).hostname)) {
+      throw new Error('Set VITE_SITE_URL to the canonical HTTPS frontend origin.')
+    }
+  }
   const ports = command === 'serve' ? developmentPorts(rootEnv) : undefined
   return {
     envDir: false,

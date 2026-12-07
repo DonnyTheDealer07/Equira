@@ -4,7 +4,8 @@ import { connectDatabase } from './config/database.js'
 import { env, preview } from './config/env.js'
 
 const shutdown = new AbortController()
-const server = app.listen(env.PORT, () => {
+const listenAddress = env.NODE_ENV === 'production' ? '0.0.0.0' : undefined
+const server = app.listen(env.PORT, listenAddress, () => {
   console.log(`EQUIRA API listening on port ${env.PORT}.`)
   if (preview) console.log('Local preview mode is serving bundled catalog records. Set MONGODB_URI to use MongoDB.')
   else {

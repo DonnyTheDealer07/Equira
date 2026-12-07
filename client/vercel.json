@@ -1,8 +1,11 @@
 {
   "framework": "vite",
+  "installCommand": "npm ci --prefix .. --include=dev",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/((?!api(?:/|$)|assets(?:/|$)|images(?:/|$)|[^?]*\\.[^/]+$).*)",
       "destination": "/index.html"
     }
   ]

@@ -2,7 +2,10 @@ services:
   - type: web
     name: equira-api
     runtime: node
-    buildCommand: npm ci --include=dev && npm run build -w @equira/server
+    plan: free
+    branch: main
+    autoDeployTrigger: commit
+    buildCommand: npm ci --omit=dev --workspace @equira/server && npm run build -w @equira/server
     startCommand: npm start
     healthCheckPath: /api/health
     envVars:

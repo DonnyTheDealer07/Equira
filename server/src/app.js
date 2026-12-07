@@ -4,6 +4,7 @@ import helmet from 'helmet'
 import { rateLimit } from 'express-rate-limit'
 import { ZodError } from 'zod'
 import { mongo } from 'mongoose'
+import { fileURLToPath } from 'node:url'
 import { env, origins } from './config/env.js'
 import { api } from './routes/index.js'
 import { ApiError, dataMode } from './services/catalog.js'
@@ -35,6 +36,13 @@ app.use(cors({
     ? done(new ApiError(403, 'Origin is not allowed.'))
     : done(null, true),
   methods: ['GET', 'HEAD', 'OPTIONS'],
+}))
+app.use('/images', express.static(fileURLToPath(new URL('../../client/public/images/', import.meta.url)), {
+  dotfiles: 'deny',
+  index: false,
+  redirect: false,
+  maxAge: '1h',
+  setHeaders: res => res.setHeader('Cross-Origin-Resource-Policy', 'cross-origin'),
 }))
 app.use('/api', rateLimit({ windowMs: 60_000, limit: 200, standardHeaders: 'draft-8', legacyHeaders: false,
   message: { error: { message: 'Too many requests. Please try again in a minute.' } },

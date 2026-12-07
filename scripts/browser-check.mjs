@@ -15,6 +15,9 @@ const browser = await chromium.launch({
   args: ['--disable-background-networking'],
 })
 const base = process.env.EQUIRA_TEST_URL || 'http://localhost:5173'
+const apiBase = (process.env.EQUIRA_TEST_API_URL || base + '/api').replace(/\/$/, '')
+const frontendOrigin = new URL(base).origin
+const apiOrigin = new URL(apiBase).origin
 const consoleErrors = []
 const consoleWarnings = []
 const errorRoutes = new Set()
@@ -27,7 +30,7 @@ function observe(page) {
     if (message.type() === 'warning') consoleWarnings.push(message.text())
   })
   page.on('response', response => {
-    if (new URL(response.url()).origin !== new URL(base).origin) return
+    if (![frontendOrigin, apiOrigin].includes(new URL(response.url()).origin)) return
     if (response.status() >= 400) errorRoutes.add(response.url())
     const budget = response.headers().ratelimit?.match(/r=(\d+);\s*t=(\d+)/)
     // A full catalog sweep spans more than one production rate-limit window.
@@ -235,8 +238,9 @@ try {
   let offline = true
   let recoveringError
   recovering.on('pageerror', error => { recoveringError = error })
-  await recovering.route(base + '/api/health', route => offline
-    ? route.fulfill({ status: 503, json: { data: { status: 'unavailable' }, mode: 'unavailable' } })
+  await recovering.route(apiBase + '/health', route => offline
+    ? route.fulfill({ status: 503, headers: { 'access-control-allow-origin': frontendOrigin },
+      json: { data: { status: 'unavailable' }, mode: 'unavailable' } })
     : route.continue())
   await route(recovering, '/', 'Every Horse Has a Story.')
   const notice = recovering.getByText('Catalog connection unavailable')

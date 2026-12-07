@@ -14,7 +14,7 @@ function useApi(path, retryUnavailable = false, debounce = 0, retain = false) {
       if (controller.signal.aborted) return
       const mode = error instanceof RequestError ? error.mode : undefined
       setState({ path, error, mode })
-      if (retryUnavailable && error instanceof RequestError && (error.status === 0 || error.status === 408 || error.status >= 500)) {
+      if (retryUnavailable && attempt < 2 && error instanceof RequestError && (error.status === 0 || error.status === 408 || error.status >= 500)) {
         retryTimer = setTimeout(() => setAttempt(i => i + 1), 5000)
       }
     })

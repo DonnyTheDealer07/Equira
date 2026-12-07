@@ -230,6 +230,21 @@ test('validates client inputs, CORS and read-only routes', async () => {
   assert.ok(allowed.headers.get('ratelimit'))
 })
 
+test('the API host serves bundled public photographs without exposing the repository', async () => {
+  const server = new URL(base).origin
+  const entry = media.find(image => image.localPath)
+  const response = await fetch(server + entry.localPath, { headers: { Origin: 'http://localhost:5173' } })
+  assert.equal(response.status, 200)
+  assert.equal(response.headers.get('content-type'), 'image/webp')
+  assert.equal(response.headers.get('cross-origin-resource-policy'), 'cross-origin')
+  assert.equal(response.headers.get('access-control-allow-origin'), 'http://localhost:5173')
+  assert.deepEqual(Buffer.from(await response.arrayBuffer()), await readFile(new URL('client/public' + entry.localPath, root)))
+  for (const path of ['/.env', '/images/.env', '/images/%2E%2E%2F.env', '/images/no-such-file.webp']) {
+    assert.equal((await fetch(server + path)).status, 404, path)
+  }
+  assert.equal((await fetch(server + entry.localPath, { headers: { Origin: 'https://unlisted.example' } })).status, 403)
+})
+
 test('configured database failure returns a structured 503 without serving preview data', async () => {
   const harness = 'import { app } from "./server/src/app.js"; const server = app.listen(0, "127.0.0.1", () => console.log(server.address().port));'
   const unavailable = spawn(process.execPath, ['--input-type=module', '-e', harness], {
