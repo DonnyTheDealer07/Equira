@@ -3,6 +3,7 @@ services:
     name: equira-api
     runtime: node
     plan: free
+    region: frankfurt
     branch: main
     autoDeployTrigger: commit
     buildCommand: npm ci --omit=dev --workspace @equira/server && npm run build -w @equira/server
