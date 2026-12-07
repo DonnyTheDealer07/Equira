@@ -1,0 +1,43 @@
+{
+  "name": "equira",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "client",
+    "server",
+    "shared"
+  ],
+  "engines": {
+    "node": "^22.13.0 || >=24"
+  },
+  "scripts": {
+    "dev": "node scripts/check-dev-ports.mjs && concurrently -k -n api,web \"npm run dev -w @equira/server\" \"npm run dev -w @equira/client\"",
+    "build": "npm run build -w @equira/server && npm run build -w @equira/client",
+    "check": "npm run lint",
+    "lint": "eslint eslint.config.js client/src client/vite.config.js server/src shared scripts",
+    "seed": "npm run seed -w @equira/server",
+    "start": "npm run start -w @equira/server",
+    "start:preview": "node scripts/start-preview.mjs",
+    "test": "npm run check && node --test scripts/*.test.mjs",
+    "test:browser": "node scripts/browser-check.mjs",
+    "test:navigation": "node scripts/navigation-check.mjs",
+    "media:import": "npm run media:import -w @equira/server --",
+    "media:research": "node scripts/research-photos.mjs",
+    "media:verify": "node scripts/verify-external-photos.mjs --check-only",
+    "media:audit": "node scripts/audit-all-images.mjs",
+    "media:decode": "node scripts/check-image-decode.mjs --renditions",
+    "media:coverage": "node scripts/media-coverage.mjs",
+    "audit:images": "node scripts/audit-all-images.mjs",
+    "content:sync": "npm run content:sync -w @equira/server --"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-import-x": "^4.19.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "he": "^2.0.0",
+    "playwright-core": "^1.65.1"
+  }
+}

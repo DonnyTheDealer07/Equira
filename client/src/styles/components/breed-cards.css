@@ -1,0 +1,37 @@
+.card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-grid); }
+.breed-card { display: flex; flex-direction: column; min-width: 0; }
+.breed-card, .guide-card, .fact-card, .day-card, .coat-detail {
+  background: var(--surface-page);
+  border: var(--border-width) solid var(--border-subtle);
+  border-radius: var(--radius-surface);
+}
+.breed-card-link { display: flex; flex: 1; flex-direction: column; }
+.card-photo { position: relative; aspect-ratio: var(--aspect-card); overflow: hidden; border-radius: var(--radius-surface) var(--radius-surface) 0 0; }
+.card-photo .photo { width: 100%; height: 100%; transition: transform var(--duration-image) var(--ease-standard); }
+@media (hover: hover) {
+  .breed-card:hover .card-photo .photo { transform: scale(1.025); }
+}
+.pill {
+  position: absolute;
+  inset: auto auto var(--space-3) var(--space-3);
+  padding: var(--space-1) var(--space-2);
+  background: var(--surface-page);
+  color: var(--text-primary);
+  font-size: var(--type-caption);
+  font-weight: var(--weight-semibold);
+}
+.card-copy { padding: var(--space-panel); display: flex; flex-direction: column; align-items: flex-start; flex-grow: 1; }
+.card-copy h3 { margin-bottom: var(--space-2); }
+.card-copy > p:not(.card-origin) { color: var(--text-muted); font-size: var(--type-small); margin-bottom: var(--space-3); }
+.card-copy .text-link { margin-top: auto; }
+.card-origin {
+  display: flex;
+  gap: var(--space-1);
+  align-items: center;
+  color: var(--text-link);
+  font-size: var(--type-caption);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-caption);
+  margin-bottom: var(--space-2);
+}
+

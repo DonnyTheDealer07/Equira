@@ -1,0 +1,2311 @@
+{
+  "checkedOn": "2026-11-22",
+  "records": {
+    "akhal-teke": {
+      "height": {
+        "observations": {
+          "Males": 158,
+          "Females": 157
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 465,
+          "Females": 425
+        }
+      }
+    },
+    "american-paint-horse": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "american-quarter-horse": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "american-saddlebred": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "andalusian": {
+      "height": {
+        "observations": {
+          "Males": 156,
+          "Females": 154
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 512,
+          "Females": 412
+        }
+      }
+    },
+    "andravida": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "anglo-arabe": {
+      "height": {
+        "observations": {
+          "Males": 168,
+          "Females": 160
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 550,
+          "Females": 500
+        }
+      }
+    },
+    "appaloosa": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "aqps": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "ardennais": {
+      "height": {
+        "observations": {
+          "Males": 162,
+          "Females": 160
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 850,
+          "Females": 850
+        }
+      }
+    },
+    "asturcon": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "australian-draught-horse": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "australian-pony": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "australian-stock-horse": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "australian-waler": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "auxois": {
+      "height": {
+        "observations": {
+          "Males": 168,
+          "Females": 167
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 900,
+          "Females": 900
+        }
+      }
+    },
+    "azteca": {
+      "height": {
+        "observations": {
+          "Males": 160,
+          "Females": 155
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 500,
+          "Females": 470
+        }
+      }
+    },
+    "baixadeiro": {
+      "height": {
+        "observations": {
+          "Males": 128,
+          "Females": 123
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 250,
+          "Females": 245
+        }
+      }
+    },
+    "barbe": {
+      "height": {
+        "observations": {
+          "Males": 155,
+          "Females": 150
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 450,
+          "Females": 420
+        }
+      }
+    },
+    "basuto-pony": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "belgian-draft": {
+      "height": {
+        "observations": {
+          "Males": 168,
+          "Females": 164
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 900,
+          "Females": 700
+        }
+      }
+    },
+    "bhimthadi": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "bhotia-pony": {
+      "height": {
+        "observations": {
+          "Males": 145,
+          "Females": 125
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 345,
+          "Females": 260
+        }
+      }
+    },
+    "boulonnais": {
+      "height": {
+        "observations": {
+          "Males": 163,
+          "Females": 163
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 800,
+          "Females": 800
+        }
+      }
+    },
+    "brasileiro-de-hipismo": {
+      "height": {
+        "observations": {
+          "Males": 168,
+          "Females": 165
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 600,
+          "Females": 550
+        }
+      }
+    },
+    "breton": {
+      "height": {
+        "observations": {
+          "Males": 158,
+          "Females": 158
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 800,
+          "Females": 800
+        }
+      }
+    },
+    "burguete": {
+      "height": {
+        "observations": {
+          "Males": 147.5,
+          "Females": 142.5
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 700,
+          "Females": 600
+        }
+      }
+    },
+    "caballo-de-deporte-espanol": {
+      "height": {
+        "observations": {
+          "Males": 168,
+          "Females": 164
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 550,
+          "Females": 450
+        }
+      }
+    },
+    "caballo-de-las-retuertas": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "caballo-de-monte-de-pais-vasco": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cabalo-de-pura-raza-galega": {
+      "height": {
+        "observations": {
+          "Males": 130,
+          "Females": 130
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 238,
+          "Females": 182
+        }
+      }
+    },
+    "camargue": {
+      "height": {
+        "observations": {
+          "Males": 140,
+          "Females": 140
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 425,
+          "Females": 425
+        }
+      }
+    },
+    "campeiro": {
+      "height": {
+        "observations": {
+          "Males": 148,
+          "Females": 146
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 430,
+          "Females": 400
+        }
+      }
+    },
+    "campolina": {
+      "height": {
+        "observations": {
+          "Males": 162,
+          "Females": 156
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 550,
+          "Females": 500
+        }
+      }
+    },
+    "canadian": {
+      "height": {
+        "observations": {
+          "Males": 155,
+          "Females": 155
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 560,
+          "Females": 559.99
+        }
+      }
+    },
+    "caspian-horse": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "castillonnais": {
+      "height": {
+        "observations": {
+          "Males": 140,
+          "Females": 140
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cavall-mallorqui": {
+      "height": {
+        "observations": {
+          "Males": 162,
+          "Females": 160
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cavall-menorqui": {
+      "height": {
+        "observations": {
+          "Males": 161,
+          "Females": 157
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cavall-pirinenc-catala": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cavallino-della-giara": {
+      "height": {
+        "observations": {
+          "Males": 135,
+          "Females": 130
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cavallino-di-monterufoli": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cavallo-agricolo-italiano-da-tiro-pesante-rapido": {
+      "height": {
+        "observations": {
+          "Males": 157,
+          "Females": 154
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 800,
+          "Females": 700
+        }
+      }
+    },
+    "cavallo-appenninico": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cavallo-bardigiano": {
+      "height": {
+        "observations": {
+          "Males": 143,
+          "Females": 142
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cavallo-del-catria": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cavallo-del-ventasso": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cavallo-maremmano": {
+      "height": {
+        "observations": {
+          "Males": 165,
+          "Females": 162
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cavallo-pentro": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cavallo-romano-della-maremma-laziale": {
+      "height": {
+        "observations": {
+          "Males": 160,
+          "Females": 156
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cavallo-siciliano": {
+      "height": {
+        "observations": {
+          "Males": 159,
+          "Females": 157
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "ceskomoravsky-belgicky-kun": {
+      "height": {
+        "observations": {
+          "Males": 164,
+          "Females": 160
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 800,
+          "Females": 700
+        }
+      }
+    },
+    "cesky-sportovni-pony": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cesky-teplokrevnik": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cheval-corse": {
+      "height": {
+        "observations": {
+          "Males": 140,
+          "Females": 140
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 350,
+          "Females": 350
+        }
+      }
+    },
+    "cheval-de-race-auvergne": {
+      "height": {
+        "observations": {
+          "Males": 150,
+          "Females": 150
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 500,
+          "Females": 500
+        }
+      }
+    },
+    "cheval-du-vercors-de-barraquand": {
+      "height": {
+        "observations": {
+          "Males": 150,
+          "Females": 150
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 500,
+          "Females": 500
+        }
+      }
+    },
+    "chummarti": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "cleveland-bay-horse": {
+      "height": {
+        "observations": {
+          "Males": 161,
+          "Females": 161
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 700,
+          "Females": 700
+        }
+      }
+    },
+    "clydesdale": {
+      "height": {
+        "observations": {
+          "Males": 172,
+          "Females": 162
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 850,
+          "Females": 750
+        }
+      }
+    },
+    "cob-normand": {
+      "height": {
+        "observations": {
+          "Males": 164,
+          "Females": 164
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 650,
+          "Females": 650
+        }
+      }
+    },
+    "coffin-bay-pony": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "comtois": {
+      "height": {
+        "observations": {
+          "Males": 155,
+          "Females": 155
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 700,
+          "Females": 700
+        }
+      }
+    },
+    "connemara-pony": {
+      "height": {
+        "observations": {
+          "Males": 145,
+          "Females": 142
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 430,
+          "Females": 400
+        }
+      }
+    },
+    "criollo": {
+      "height": {
+        "observations": {
+          "Males": 155,
+          "Females": 143
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 450,
+          "Females": 400
+        }
+      }
+    },
+    "croatian-coldblood-horse": {
+      "height": {
+        "observations": {
+          "Males": 151.8,
+          "Females": 147.3
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 600,
+          "Females": 550
+        }
+      }
+    },
+    "croatian-posavina-horse": {
+      "height": {
+        "observations": {
+          "Males": 143.5,
+          "Females": 140.8
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 600,
+          "Females": 500
+        }
+      }
+    },
+    "dales-pony": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "dansk-varmblod": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "darkhad": {
+      "height": {
+        "observations": {
+          "Males": 131,
+          "Females": 126
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 400,
+          "Females": 380
+        }
+      }
+    },
+    "dartmoor-pony": {
+      "height": {
+        "observations": {
+          "Males": 127,
+          "Females": 127
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 225,
+          "Females": 212
+        }
+      }
+    },
+    "deccani": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "den-jydske-hest": {
+      "height": {
+        "observations": {
+          "Males": 158,
+          "Females": 155
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 800,
+          "Females": 800
+        }
+      }
+    },
+    "doelahest": {
+      "height": {
+        "observations": {
+          "Males": 151,
+          "Females": 151
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 425,
+          "Females": 425
+        }
+      }
+    },
+    "dosanko": {
+      "height": {
+        "observations": {
+          "Males": 132,
+          "Females": 132
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "dutch-warmblood": {
+      "height": {
+        "observations": {
+          "Males": 170,
+          "Females": 165
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 700,
+          "Females": 600
+        }
+      }
+    },
+    "eriskay-pony": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "exmoor-pony": {
+      "height": {
+        "observations": {
+          "Males": 130,
+          "Females": 127
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 227,
+          "Females": 227
+        }
+      }
+    },
+    "falabella": {
+      "height": {
+        "observations": {
+          "Males": 85,
+          "Females": 70
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 80,
+          "Females": 70
+        }
+      }
+    },
+    "fell-pony": {
+      "height": {
+        "observations": {
+          "Males": 142,
+          "Females": 142
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 460,
+          "Females": 460
+        }
+      }
+    },
+    "franches-montagnes": {
+      "height": {
+        "observations": {
+          "Males": 155,
+          "Females": 147
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 650,
+          "Females": 550
+        }
+      }
+    },
+    "frederiksborgheste": {
+      "height": {
+        "observations": {
+          "Males": 164,
+          "Females": 160
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 650,
+          "Females": 600
+        }
+      }
+    },
+    "galshar": {
+      "height": {
+        "observations": {
+          "Males": 135.8,
+          "Females": 134
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 357.8,
+          "Females": 339
+        }
+      }
+    },
+    "garrano": {
+      "height": {
+        "observations": {
+          "Males": 128,
+          "Females": 120
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 350,
+          "Females": 300
+        }
+      }
+    },
+    "gidran": {
+      "height": {
+        "observations": {
+          "Males": 170,
+          "Females": 160
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 500,
+          "Females": 400
+        }
+      }
+    },
+    "gotlandruss": {
+      "height": {
+        "observations": {
+          "Males": 124,
+          "Females": 123
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 250,
+          "Females": 250
+        }
+      }
+    },
+    "groninger-paard": {
+      "height": {
+        "observations": {
+          "Males": 165,
+          "Females": 160
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 650,
+          "Females": 600
+        }
+      }
+    },
+    "hackney": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "hackney-pony": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "haflinger": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "hebridean-pony": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "henson": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "highland-pony": {
+      "height": {
+        "observations": {
+          "Males": 147
+        },
+        "issues": [
+          "The female figure of 112 cm is 35 cm below the male report. The record gives no sample descriptions to explain the difference."
+        ]
+      },
+      "weight": {
+        "observations": {
+          "Males": 550,
+          "Females": 450
+        }
+      }
+    },
+    "hispano-arabe": {
+      "height": {
+        "observations": {
+          "Males": 158,
+          "Females": 155
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 450,
+          "Females": 400
+        }
+      }
+    },
+    "hispano-breton": {
+      "height": {
+        "observations": {
+          "Males": 158,
+          "Females": 155
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 600,
+          "Females": 500
+        }
+      }
+    },
+    "holsteiner": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "icelandic-horse": {
+      "height": {
+        "observations": {
+          "Males": 138,
+          "Females": 135
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 380,
+          "Females": 360
+        }
+      }
+    },
+    "irish-cob": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "irish-draught": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "irish-sport-horse": {
+      "height": {
+        "observations": {
+          "Males": 168,
+          "Females": 163
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 650,
+          "Females": 550
+        }
+      }
+    },
+    "jaca-navarra": {
+      "height": {
+        "observations": {
+          "Males": 134,
+          "Females": 126
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 475,
+          "Females": 400
+        }
+      }
+    },
+    "kaapse-boerperd": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "kachchhi-sindhi": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "kathiawari": {
+      "height": {
+        "observations": {
+          "Males": 148
+        },
+        "issues": [
+          "The female figure of 118 cm has no age or sample description and needs confirmation."
+        ]
+      },
+      "weight": {
+        "observations": {
+          "Males": 325,
+          "Females": 275
+        }
+      }
+    },
+    "kerry-bog-pony": {
+      "height": {
+        "observations": {},
+        "issues": [
+          "The male field contains 11, which is inconsistent with centimetres and may have been entered in hands.",
+          "The female field contains 10, which is inconsistent with centimetres and may have been entered in hands."
+        ]
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "kisberi-felver": {
+      "height": {
+        "observations": {
+          "Males": 163,
+          "Females": 161
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 500,
+          "Females": 450
+        }
+      }
+    },
+    "kiso": {
+      "height": {
+        "observations": {
+          "Males": 134,
+          "Females": 132
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 450,
+          "Females": 300
+        }
+      }
+    },
+    "knabstrupper": {
+      "height": {
+        "observations": {
+          "Males": 160,
+          "Females": 158
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 500,
+          "Females": 500
+        }
+      }
+    },
+    "konik-polski": {
+      "height": {
+        "observations": {
+          "Males": 135,
+          "Females": 134
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 380,
+          "Females": 380
+        }
+      }
+    },
+    "kun-kinsky": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "l-arabe-barbe": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "lac-la-croix-indian-pony": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "landais": {
+      "height": {
+        "observations": {
+          "Males": 128,
+          "Females": 128
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "lavradeiro": {
+      "height": {
+        "observations": {
+          "Males": 145,
+          "Females": 135
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 285,
+          "Females": 275
+        }
+      }
+    },
+    "lipizzaner": {
+      "height": {
+        "observations": {
+          "Males": 158,
+          "Females": 158
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 550,
+          "Females": 550
+        }
+      }
+    },
+    "losina": {
+      "height": {
+        "observations": {
+          "Males": 139,
+          "Females": 133
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 350,
+          "Females": 330
+        }
+      }
+    },
+    "lusitano": {
+      "height": {
+        "observations": {
+          "Males": 157,
+          "Females": 152
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 500,
+          "Females": 450
+        }
+      }
+    },
+    "ma-opolski": {
+      "height": {
+        "observations": {
+          "Males": 165,
+          "Females": 162
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 560,
+          "Females": 500
+        }
+      }
+    },
+    "mangalarga": {
+      "height": {
+        "observations": {
+          "Males": 152,
+          "Females": 146
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 530,
+          "Females": 500
+        }
+      }
+    },
+    "mangalarga-marchador": {
+      "height": {
+        "observations": {
+          "Males": 152,
+          "Females": 146
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 430,
+          "Females": 400
+        }
+      }
+    },
+    "manipuri-pony": {
+      "height": {
+        "observations": {
+          "Males": 140,
+          "Females": 110
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 225,
+          "Females": 200
+        }
+      }
+    },
+    "marajoara": {
+      "height": {
+        "observations": {
+          "Males": 145,
+          "Females": 135
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 350,
+          "Females": 300
+        }
+      }
+    },
+    "marismena": {
+      "height": {
+        "observations": {
+          "Males": 145,
+          "Females": 140
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 300,
+          "Females": 260
+        }
+      }
+    },
+    "marwari": {
+      "height": {
+        "observations": {
+          "Males": 150,
+          "Females": 140
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 365,
+          "Females": 340
+        }
+      }
+    },
+    "merens": {
+      "height": {
+        "observations": {
+          "Males": 150,
+          "Females": 150
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 600,
+          "Females": 550
+        }
+      }
+    },
+    "misaki": {
+      "height": {
+        "observations": {
+          "Males": 132,
+          "Females": 132
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "miyako": {
+      "height": {
+        "observations": {
+          "Males": 122,
+          "Females": 120
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "monchina": {
+      "height": {
+        "observations": {
+          "Males": 147,
+          "Females": 147
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 250,
+          "Females": 200
+        }
+      }
+    },
+    "mongol-aduu": {
+      "height": {
+        "observations": {
+          "Males": 131,
+          "Females": 126
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 360,
+          "Females": 300
+        }
+      }
+    },
+    "moravsky-teplokrevnik": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "morgan": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "murgese": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "murinsulaner-horse": {
+      "height": {
+        "observations": {
+          "Males": 160,
+          "Females": 147.3
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 800,
+          "Females": 650
+        }
+      }
+    },
+    "myngad": {
+      "height": {
+        "observations": {
+          "Males": 132,
+          "Females": 129
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 370,
+          "Females": 360
+        }
+      }
+    },
+    "napoletano": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "nederlands-trekpaard": {
+      "height": {
+        "observations": {
+          "Males": 160,
+          "Females": 155
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 750,
+          "Females": 700
+        }
+      }
+    },
+    "new-forest-pony": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "newfoundland-pony": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {
+          "Males": 337
+        }
+      }
+    },
+    "noma": {
+      "height": {
+        "observations": {
+          "Males": 110,
+          "Females": 112
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "noniusz": {
+      "height": {
+        "observations": {
+          "Males": 165,
+          "Females": 162
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 600,
+          "Females": 550
+        }
+      }
+    },
+    "nooitgedachter": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "nordestino": {
+      "height": {
+        "observations": {
+          "Males": 140,
+          "Females": 135
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 280,
+          "Females": 280
+        }
+      }
+    },
+    "nordlandshest-lyngshest": {
+      "height": {
+        "observations": {
+          "Males": 130,
+          "Females": 130
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 275,
+          "Females": 275
+        }
+      }
+    },
+    "nordsvensk-brukshast": {
+      "height": {
+        "observations": {
+          "Males": 157,
+          "Females": 154
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 700,
+          "Females": 600
+        }
+      }
+    },
+    "noriker": {
+      "height": {
+        "observations": {
+          "Males": 157,
+          "Females": 154
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 800,
+          "Females": 700
+        }
+      }
+    },
+    "norsk-kaldblodstraver": {
+      "height": {
+        "observations": {
+          "Males": 150,
+          "Females": 150
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 400,
+          "Females": 400
+        }
+      }
+    },
+    "norwegian-fjord-horse": {
+      "height": {
+        "observations": {
+          "Males": 141,
+          "Females": 141
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 375,
+          "Females": 375
+        }
+      }
+    },
+    "ondorshil": {
+      "height": {
+        "observations": {
+          "Males": 135,
+          "Females": 132
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 372,
+          "Females": 344
+        }
+      }
+    },
+    "pantaneiro": {
+      "height": {
+        "observations": {
+          "Males": 142,
+          "Females": 137
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 360,
+          "Females": 340
+        }
+      }
+    },
+    "paso-fino": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "percheron": {
+      "height": {
+        "observations": {
+          "Males": 165,
+          "Females": 165
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 950,
+          "Females": 900
+        }
+      }
+    },
+    "persano": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "peruvian-paso": {
+      "height": {
+        "observations": {
+          "Males": 148,
+          "Females": 147
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 420,
+          "Females": 380
+        }
+      }
+    },
+    "pindos": {
+      "height": {
+        "observations": {
+          "Males": 127,
+          "Females": 122
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "piquira-ponei": {
+      "height": {
+        "observations": {
+          "Males": 122,
+          "Females": 120
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 180,
+          "Females": 160
+        }
+      }
+    },
+    "poitevin": {
+      "height": {
+        "observations": {
+          "Males": 168,
+          "Females": 168
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 900,
+          "Females": 800
+        }
+      }
+    },
+    "polski-kon-sportowy": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "ponei-da-terceira": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "poney-francais-de-selle": {
+      "height": {
+        "observations": {
+          "Males": 136,
+          "Females": 136
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 420,
+          "Females": 400
+        }
+      }
+    },
+    "pony-di-esperia": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "portugues-de-desporto": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "pottoka": {
+      "height": {
+        "observations": {
+          "Males": 124,
+          "Females": 124
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 230,
+          "Females": 200
+        }
+      }
+    },
+    "puro-sangue-orientale": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "puruca": {
+      "height": {
+        "observations": {
+          "Males": 114,
+          "Females": 108
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 200,
+          "Females": 185
+        }
+      }
+    },
+    "sa-boerperd": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "sa-miniature-horse": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "salernitano": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "sanfratellano": {
+      "height": {
+        "observations": {
+          "Males": 156,
+          "Females": 156
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "sarcidano": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "schweizer-warmblut": {
+      "height": {
+        "observations": {
+          "Males": 168,
+          "Females": 162
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 600,
+          "Females": 500
+        }
+      }
+    },
+    "sella-italiano": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "selle-francais": {
+      "height": {
+        "observations": {
+          "Males": 170,
+          "Females": 165
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 575,
+          "Females": 525
+        }
+      }
+    },
+    "shagya-arab": {
+      "height": {
+        "observations": {
+          "Males": 155,
+          "Females": 152
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 450,
+          "Females": 400
+        }
+      }
+    },
+    "shetland-pony": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "shire": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "skyros-pony": {
+      "height": {
+        "observations": {
+          "Males": 109,
+          "Females": 107
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 130,
+          "Females": 120
+        }
+      }
+    },
+    "slaski": {
+      "height": {
+        "observations": {
+          "Males": 164,
+          "Females": 160
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 650,
+          "Females": 600
+        }
+      }
+    },
+    "slezsky-norik": {
+      "height": {
+        "observations": {
+          "Males": 164,
+          "Females": 160
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 800,
+          "Females": 700
+        }
+      }
+    },
+    "sorraia": {
+      "height": {
+        "observations": {
+          "Males": 145,
+          "Females": 140
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 400,
+          "Females": 350
+        }
+      }
+    },
+    "spiti-pony": {
+      "height": {
+        "observations": {
+          "Males": 125,
+          "Females": 100
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 185,
+          "Females": 160
+        }
+      }
+    },
+    "standardbred": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "starokladrubsky-kun": {
+      "height": {
+        "observations": {
+          "Males": 166,
+          "Females": 162
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 595,
+          "Females": 570
+        }
+      }
+    },
+    "suffolk-punch": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "suomenhevonen": {
+      "height": {
+        "observations": {
+          "Males": 157,
+          "Females": 157
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 550,
+          "Females": 510
+        }
+      }
+    },
+    "svensk-ardennerhast": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "tennessee-walking-horse": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "tes": {
+      "height": {
+        "observations": {
+          "Males": 135,
+          "Females": 133
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 450,
+          "Females": 360
+        }
+      }
+    },
+    "thoroughbred": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "tokara-pony": {
+      "height": {
+        "observations": {
+          "Males": 115,
+          "Females": 114
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 204.5,
+          "Females": 191
+        }
+      }
+    },
+    "tolfetano": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "trait-du-nord": {
+      "height": {
+        "observations": {
+          "Males": 165,
+          "Females": 160
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 1000,
+          "Females": 775
+        }
+      }
+    },
+    "trakehner": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "trotador-espanol": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "trottatore-italiano": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "trotteur-francais": {
+      "height": {
+        "observations": {
+          "Males": 160,
+          "Females": 160
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 525,
+          "Females": 525
+        }
+      }
+    },
+    "tsushima": {
+      "height": {
+        "observations": {
+          "Males": 123,
+          "Females": 123
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "vlaamperd": {
+      "height": {
+        "observations": {
+          "Males": 154,
+          "Females": 154
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "wielkopolski": {
+      "height": {
+        "observations": {
+          "Males": 165,
+          "Females": 162
+        }
+      },
+      "weight": {
+        "observations": {
+          "Males": 640,
+          "Females": 570
+        }
+      }
+    },
+    "yonaguni": {
+      "height": {
+        "observations": {
+          "Males": 120,
+          "Females": 116
+        }
+      },
+      "weight": {
+        "observations": {}
+      }
+    },
+    "zaniskari-pony": {
+      "height": {
+        "observations": {}
+      },
+      "weight": {
+        "observations": {}
+      }
+    }
+  }
+}

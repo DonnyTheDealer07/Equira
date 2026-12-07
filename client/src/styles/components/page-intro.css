@@ -1,0 +1,2 @@
+.page-intro { padding-block: var(--space-section); background: var(--surface-soft); border-bottom: var(--border-width) solid var(--border-subtle); }
+.page-intro .lead { margin-bottom: 0; color: var(--text-muted); }

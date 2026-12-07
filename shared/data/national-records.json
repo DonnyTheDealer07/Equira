@@ -1,0 +1,4866 @@
+{
+  "akhal-teke": {
+    "country": "Turkmenistan",
+    "recordName": "Akhal-Tekinskaya",
+    "source": {
+      "title": "FAO DAD-IS · Akhal-Tekinskaya (Turkmenistan)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/TKM/species/Horse/breeds/Akhal-Tekinskaya"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": null,
+    "population": {
+      "year": 2004,
+      "min": 2300,
+      "max": 2300,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "american-paint-horse": {
+    "country": "Germany",
+    "recordName": "American Paint Horse",
+    "source": {
+      "title": "FAO DAD-IS · American Paint Horse (Germany)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/DEU/species/Horse/breeds/American%20Paint%20Horse"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": "Endangered",
+    "population": {
+      "year": 2024,
+      "min": 1315,
+      "max": 1315,
+      "method": "census at breed level",
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "american-quarter-horse": {
+    "country": "Germany",
+    "recordName": "American Quarter Horse",
+    "source": {
+      "title": "FAO DAD-IS · American Quarter Horse (Germany)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/DEU/species/Horse/breeds/American%20Quarter%20Horse"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": "Endangered",
+    "population": {
+      "year": 2024,
+      "min": 1608,
+      "max": 1608,
+      "method": "census at breed level",
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "american-saddlebred": {
+    "country": "Canada",
+    "recordName": "American Saddlebred",
+    "source": {
+      "title": "FAO DAD-IS · American Saddlebred (Canada)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CAN/species/Horse/breeds/American%20Saddlebred"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": "Critical",
+    "population": {
+      "year": 2022,
+      "min": 10,
+      "max": 10,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1948,
+    "programmes": [
+      "Herdbook reported"
+    ],
+    "regions": null
+  },
+  "andalusian": {
+    "country": "Spain",
+    "recordName": "Española",
+    "source": {
+      "title": "FAO DAD-IS · Española (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Espa%C3%B1ola"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2025,
+      "min": 207656,
+      "max": 207656,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1800,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Andalucía",
+        "Aragón",
+        "Canarias",
+        "Cantabria",
+        "Castilla y León",
+        "Castilla-La Mancha",
+        "Cataluña",
+        "Ceuta",
+        "Comunidad de Madrid",
+        "Comunidad Foral de Navarra",
+        "Comunitat Valenciana",
+        "Extremadura",
+        "Galicia",
+        "Illes Balears",
+        "La Rioja",
+        "Melilla",
+        "País Vasco",
+        "Principado de Asturias",
+        "Región de Murcia"
+      ]
+    }
+  },
+  "andravida": {
+    "country": "Greece",
+    "recordName": "Andravida",
+    "source": {
+      "title": "FAO DAD-IS · Andravida (Greece)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GRC/species/Horse/breeds/Andravida"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": null,
+    "population": {
+      "year": 2004,
+      "min": 10,
+      "max": 10,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": 2011,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "anglo-arabe": {
+    "country": "France",
+    "recordName": "Anglo-Arabe",
+    "source": {
+      "title": "FAO DAD-IS · Anglo-Arabe (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Anglo-Arabe"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2021,
+      "min": 29170,
+      "max": 29170,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1833,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "appaloosa": {
+    "country": "Canada",
+    "recordName": "Appaloosa",
+    "source": {
+      "title": "FAO DAD-IS · Appaloosa (Canada)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CAN/species/Horse/breeds/Appaloosa"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Not at risk",
+    "population": {
+      "year": 2022,
+      "min": 91,
+      "max": 91,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "aqps": {
+    "country": "France",
+    "recordName": "AQPS",
+    "source": {
+      "title": "FAO DAD-IS · AQPS (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/AQPS"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2021,
+      "min": 12497,
+      "max": 12497,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 2005,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported"
+    ],
+    "regions": null
+  },
+  "ardennais": {
+    "country": "France",
+    "recordName": "Ardennais",
+    "source": {
+      "title": "FAO DAD-IS · Ardennais (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Ardennais"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2021,
+      "min": 16594,
+      "max": 16594,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1923,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "asturcon": {
+    "country": "Spain",
+    "recordName": "Asturcón",
+    "source": {
+      "title": "FAO DAD-IS · Asturcón (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Asturc%C3%B3n"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 2826,
+      "max": 2826,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Andalucía",
+        "Aragón",
+        "Cantabria",
+        "Castilla y León",
+        "Castilla-La Mancha",
+        "Cataluña",
+        "Comunidad de Madrid",
+        "Comunidad Foral de Navarra",
+        "Comunitat Valenciana",
+        "Extremadura",
+        "Galicia",
+        "Illes Balears",
+        "Principado de Asturias"
+      ]
+    }
+  },
+  "australian-draught-horse": {
+    "country": "Australia",
+    "recordName": "Australian Draught Horse",
+    "source": {
+      "title": "FAO DAD-IS · Australian Draught Horse (Australia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Australian%20Draught%20Horse"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Extinct",
+    "population": null,
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "australian-pony": {
+    "country": "Australia",
+    "recordName": "Australian Pony",
+    "source": {
+      "title": "FAO DAD-IS · Australian Pony (Australia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Australian%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Endangered",
+    "population": {
+      "year": 2022,
+      "min": 4000,
+      "max": 5000,
+      "method": null,
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "australian-stock-horse": {
+    "country": "Australia",
+    "recordName": "Australian Stockhorse",
+    "source": {
+      "title": "FAO DAD-IS · Australian Stockhorse (Australia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Australian%20Stockhorse"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Extinct",
+    "population": null,
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "australian-waler": {
+    "country": "Australia",
+    "recordName": "Australian Waler",
+    "source": {
+      "title": "FAO DAD-IS · Australian Waler (Australia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Australian%20Waler"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Critical",
+    "population": {
+      "year": 2022,
+      "min": 30,
+      "max": 400,
+      "method": "survey at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "auxois": {
+    "country": "France",
+    "recordName": "Auxois",
+    "source": {
+      "title": "FAO DAD-IS · Auxois (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Auxois"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2021,
+      "min": 2852,
+      "max": 2852,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1913,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "azteca": {
+    "country": "Mexico",
+    "recordName": "Azteca",
+    "source": {
+      "title": "FAO DAD-IS · Azteca (Mexico)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MEX/species/Horse/breeds/Azteca"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": "Endangered",
+    "population": {
+      "year": 2026,
+      "min": 668,
+      "max": 668,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1982,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "baixadeiro": {
+    "country": "Brazil",
+    "recordName": "Baixadeiro",
+    "source": {
+      "title": "FAO DAD-IS · Baixadeiro (Brazil)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Baixadeiro"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": null,
+    "population": null,
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "barbe": {
+    "country": "Morocco",
+    "recordName": "Barbe",
+    "source": {
+      "title": "FAO DAD-IS · Barbe (Morocco)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MAR/species/Horse/breeds/Barbe"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": null,
+    "population": {
+      "year": 1992,
+      "min": 2500,
+      "max": 2500,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "basuto-pony": {
+    "country": "Lesotho",
+    "recordName": "Basotho Pony",
+    "source": {
+      "title": "FAO DAD-IS · Basotho Pony (Lesotho)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/LSO/species/Horse/breeds/Basotho%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": "Extinct",
+    "population": null,
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "belgian-draft": {
+    "country": "Belgium",
+    "recordName": "Cheval de Trait Belge",
+    "source": {
+      "title": "FAO DAD-IS · Cheval de Trait Belge (Belgium)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BEL/species/Horse/breeds/Cheval%20de%20Trait%20Belge"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": null,
+    "population": {
+      "year": 2013,
+      "min": 1774,
+      "max": 2811,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1886,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "bhimthadi": {
+    "country": "India",
+    "recordName": "Bhimthadi",
+    "source": {
+      "title": "FAO DAD-IS · Bhimthadi (India)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Bhimthadi"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": null,
+    "population": null,
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "bhotia-pony": {
+    "country": "India",
+    "recordName": "Bhotia Pony",
+    "source": {
+      "title": "FAO DAD-IS · Bhotia Pony (India)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Bhotia%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Endangered",
+    "population": {
+      "year": 2022,
+      "min": 2340,
+      "max": 2340,
+      "method": "survey at breed level",
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "boulonnais": {
+    "country": "France",
+    "recordName": "Boulonnais",
+    "source": {
+      "title": "FAO DAD-IS · Boulonnais (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Boulonnais"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2021,
+      "min": 6521,
+      "max": 6521,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1886,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "brasileiro-de-hipismo": {
+    "country": "Brazil",
+    "recordName": "Brasileiro de Hipismo",
+    "source": {
+      "title": "FAO DAD-IS · Brasileiro de Hipismo (Brazil)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Brasileiro%20de%20Hipismo"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2024,
+      "min": 25831,
+      "max": 25831,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1977,
+    "programmes": [
+      "Herdbook reported"
+    ],
+    "regions": null
+  },
+  "breton": {
+    "country": "France",
+    "recordName": "Breton",
+    "source": {
+      "title": "FAO DAD-IS · Breton (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Breton"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2021,
+      "min": 66294,
+      "max": 66294,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1909,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "burguete": {
+    "country": "Spain",
+    "recordName": "Burguete",
+    "source": {
+      "title": "FAO DAD-IS · Burguete (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Burguete"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2025,
+      "min": 9845,
+      "max": 9845,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 2001,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Comunidad Foral de Navarra"
+      ]
+    }
+  },
+  "caballo-de-deporte-espanol": {
+    "country": "Spain",
+    "recordName": "Caballo de Deporte Español",
+    "source": {
+      "title": "FAO DAD-IS · Caballo de Deporte Español (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Caballo%20de%20Deporte%20Espa%C3%B1ol"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2025,
+      "min": 24289,
+      "max": 24289,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 2007,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Andalucía",
+        "Aragón",
+        "Canarias",
+        "Cantabria",
+        "Castilla y León",
+        "Castilla-La Mancha",
+        "Cataluña",
+        "Ceuta",
+        "Comunidad de Madrid",
+        "Comunidad Foral de Navarra",
+        "Comunitat Valenciana",
+        "Extremadura",
+        "Galicia",
+        "Illes Balears",
+        "La Rioja",
+        "País Vasco",
+        "Principado de Asturias",
+        "Región de Murcia"
+      ]
+    }
+  },
+  "caballo-de-las-retuertas": {
+    "country": "Spain",
+    "recordName": "Caballo de las Retuertas",
+    "source": {
+      "title": "FAO DAD-IS · Caballo de las Retuertas (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Caballo%20de%20las%20Retuertas"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2025,
+      "min": 151,
+      "max": 151,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Andalucía"
+      ]
+    }
+  },
+  "caballo-de-monte-de-pais-vasco": {
+    "country": "Spain",
+    "recordName": "Caballo de Monte de País Vasco",
+    "source": {
+      "title": "FAO DAD-IS · Caballo de Monte de País Vasco (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Caballo%20de%20Monte%20de%20Pa%C3%ADs%20Vasco"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2025,
+      "min": 7154,
+      "max": 7154,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "País Vasco"
+      ]
+    }
+  },
+  "cabalo-de-pura-raza-galega": {
+    "country": "Spain",
+    "recordName": "Cabalo de Pura Raza Galega",
+    "source": {
+      "title": "FAO DAD-IS · Cabalo de Pura Raza Galega (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Cabalo%20de%20Pura%20Raza%20Galega"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 2481,
+      "max": 2481,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1998,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Galicia",
+        "Principado de Asturias"
+      ]
+    }
+  },
+  "camargue": {
+    "country": "France",
+    "recordName": "Camargue",
+    "source": {
+      "title": "FAO DAD-IS · Camargue (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Camargue"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2021,
+      "min": 15934,
+      "max": 15934,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1978,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported"
+    ],
+    "regions": null
+  },
+  "campeiro": {
+    "country": "Brazil",
+    "recordName": "Campeiro",
+    "source": {
+      "title": "FAO DAD-IS · Campeiro (Brazil)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Campeiro"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": "Endangered",
+    "population": {
+      "year": 2024,
+      "min": 910,
+      "max": 910,
+      "method": "established animal registration system",
+      "reliability": null
+    },
+    "herdbookYear": 1976,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "campolina": {
+    "country": "Brazil",
+    "recordName": "Campolina",
+    "source": {
+      "title": "FAO DAD-IS · Campolina (Brazil)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Campolina"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2024,
+      "min": 41466,
+      "max": 41466,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1951,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "canadian": {
+    "country": "Canada",
+    "recordName": "Canadian",
+    "source": {
+      "title": "FAO DAD-IS · Canadian (Canada)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CAN/species/Horse/breeds/Canadian"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Not at risk",
+    "population": {
+      "year": 2022,
+      "min": 233,
+      "max": 233,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1895,
+    "programmes": [
+      "Herdbook reported"
+    ],
+    "regions": null
+  },
+  "caspian-horse": {
+    "country": "United Kingdom",
+    "recordName": "Caspian",
+    "source": {
+      "title": "FAO DAD-IS · Caspian (United Kingdom)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Caspian"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": "Critical",
+    "population": {
+      "year": 2021,
+      "min": 13,
+      "max": 13,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "castillonnais": {
+    "country": "France",
+    "recordName": "Castillonnais",
+    "source": {
+      "title": "FAO DAD-IS · Castillonnais (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Castillonnais"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2021,
+      "min": 603,
+      "max": 603,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1996,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cavall-mallorqui": {
+    "country": "Spain",
+    "recordName": "Cavall Mallorquí",
+    "source": {
+      "title": "FAO DAD-IS · Cavall Mallorquí (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Cavall%20Mallorqu%C3%AD"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2025,
+      "min": 287,
+      "max": 287,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Castilla-La Mancha",
+        "Cataluña",
+        "Comunitat Valenciana",
+        "Illes Balears"
+      ]
+    }
+  },
+  "cavall-menorqui": {
+    "country": "Spain",
+    "recordName": "Cavall Menorquí",
+    "source": {
+      "title": "FAO DAD-IS · Cavall Menorquí (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Cavall%20Menorqu%C3%AD"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 2784,
+      "max": 2784,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Andalucía",
+        "Aragón",
+        "Canarias",
+        "Cantabria",
+        "Castilla y León",
+        "Castilla-La Mancha",
+        "Cataluña",
+        "Comunidad de Madrid",
+        "Comunitat Valenciana",
+        "Extremadura",
+        "Galicia",
+        "Illes Balears",
+        "La Rioja",
+        "País Vasco",
+        "Principado de Asturias",
+        "Región de Murcia"
+      ]
+    }
+  },
+  "cavall-pirinenc-catala": {
+    "country": "Spain",
+    "recordName": "Cavall Pirinenc Català",
+    "source": {
+      "title": "FAO DAD-IS · Cavall Pirinenc Català (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Cavall%20Pirinenc%20Catal%C3%A0"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2025,
+      "min": 5048,
+      "max": 5048,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Cataluña"
+      ]
+    }
+  },
+  "cavallino-della-giara": {
+    "country": "Italy",
+    "recordName": "Cavallino della Giara",
+    "source": {
+      "title": "FAO DAD-IS · Cavallino della Giara (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallino%20della%20Giara"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2024,
+      "min": 248,
+      "max": 248,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cavallino-di-monterufoli": {
+    "country": "Italy",
+    "recordName": "Cavallino di Monterufoli",
+    "source": {
+      "title": "FAO DAD-IS · Cavallino di Monterufoli (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallino%20di%20Monterufoli"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical-maintained",
+    "population": {
+      "year": 2024,
+      "min": 389,
+      "max": 389,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1980,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cavallo-agricolo-italiano-da-tiro-pesante-rapido": {
+    "country": "Italy",
+    "recordName": "Cavallo Agricolo Italiano da Tiro Pesante Rapido",
+    "source": {
+      "title": "FAO DAD-IS · Cavallo Agricolo Italiano da Tiro Pesante Rapido (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Agricolo%20Italiano%20da%20Tiro%20Pesante%20Rapido"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2024,
+      "min": 5350,
+      "max": 5350,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1927,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cavallo-appenninico": {
+    "country": "Italy",
+    "recordName": "cavallo Appenninico",
+    "source": {
+      "title": "FAO DAD-IS · cavallo Appenninico (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/cavallo%20Appenninico"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2024,
+      "min": 668,
+      "max": 668,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cavallo-bardigiano": {
+    "country": "Italy",
+    "recordName": "Cavallo Bardigiano",
+    "source": {
+      "title": "FAO DAD-IS · Cavallo Bardigiano (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Bardigiano"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2024,
+      "min": 2717,
+      "max": 2717,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1977,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cavallo-del-catria": {
+    "country": "Italy",
+    "recordName": "Cavallo del Catria",
+    "source": {
+      "title": "FAO DAD-IS · Cavallo del Catria (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20del%20Catria"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2024,
+      "min": 1459,
+      "max": 1459,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1980,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cavallo-del-ventasso": {
+    "country": "Italy",
+    "recordName": "Cavallo del Ventasso",
+    "source": {
+      "title": "FAO DAD-IS · Cavallo del Ventasso (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20del%20Ventasso"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2024,
+      "min": 136,
+      "max": 136,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cavallo-maremmano": {
+    "country": "Italy",
+    "recordName": "Cavallo Maremmano",
+    "source": {
+      "title": "FAO DAD-IS · Cavallo Maremmano (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Maremmano"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2024,
+      "min": 3708,
+      "max": 3708,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1980,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cavallo-pentro": {
+    "country": "Italy",
+    "recordName": "Cavallo Pentro",
+    "source": {
+      "title": "FAO DAD-IS · Cavallo Pentro (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Pentro"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2024,
+      "min": 608,
+      "max": 608,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cavallo-romano-della-maremma-laziale": {
+    "country": "Italy",
+    "recordName": "Cavallo Romano della Maremma Laziale",
+    "source": {
+      "title": "FAO DAD-IS · Cavallo Romano della Maremma Laziale (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Romano%20della%20Maremma%20Laziale"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical-maintained",
+    "population": {
+      "year": 2024,
+      "min": 535,
+      "max": 535,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 2010,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cavallo-siciliano": {
+    "country": "Italy",
+    "recordName": "Cavallo Siciliano",
+    "source": {
+      "title": "FAO DAD-IS · Cavallo Siciliano (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Siciliano"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical-maintained",
+    "population": {
+      "year": 2024,
+      "min": 197,
+      "max": 197,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 2024,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "ceskomoravsky-belgicky-kun": {
+    "country": "Czechia",
+    "recordName": "Ceskomoravsky belgicky kun",
+    "source": {
+      "title": "FAO DAD-IS · Ceskomoravsky belgicky kun (Czechia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Ceskomoravsky%20belgicky%20kun"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2025,
+      "min": 2000,
+      "max": 2100,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1995,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cesky-sportovni-pony": {
+    "country": "Czechia",
+    "recordName": "Cesky sportovni pony",
+    "source": {
+      "title": "FAO DAD-IS · Cesky sportovni pony (Czechia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Cesky%20sportovni%20pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 1700,
+      "max": 1800,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 2001,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cesky-teplokrevnik": {
+    "country": "Czechia",
+    "recordName": "Cesky teplokrevnik",
+    "source": {
+      "title": "FAO DAD-IS · Cesky teplokrevnik (Czechia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Cesky%20teplokrevnik"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2025,
+      "min": 19000,
+      "max": 20000,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1995,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cheval-corse": {
+    "country": "France",
+    "recordName": "Cheval Corse",
+    "source": {
+      "title": "FAO DAD-IS · Cheval Corse (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Cheval%20Corse"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical-maintained",
+    "population": {
+      "year": 2021,
+      "min": 293,
+      "max": 293,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 2012,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported"
+    ],
+    "regions": null
+  },
+  "cheval-de-race-auvergne": {
+    "country": "France",
+    "recordName": "Cheval de race Auvergne",
+    "source": {
+      "title": "FAO DAD-IS · Cheval de race Auvergne (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Cheval%20de%20race%20Auvergne"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2021,
+      "min": 672,
+      "max": 672,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 2012,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported"
+    ],
+    "regions": null
+  },
+  "cheval-du-vercors-de-barraquand": {
+    "country": "France",
+    "recordName": "Cheval du Vercors de Barraquand",
+    "source": {
+      "title": "FAO DAD-IS · Cheval du Vercors de Barraquand (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Cheval%20du%20Vercors%20de%20Barraquand"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical-maintained",
+    "population": {
+      "year": 2021,
+      "min": 200,
+      "max": 200,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 2017,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported"
+    ],
+    "regions": null
+  },
+  "chummarti": {
+    "country": "India",
+    "recordName": "Chummarti",
+    "source": {
+      "title": "FAO DAD-IS · Chummarti (India)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Chummarti"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": null,
+    "population": null,
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cleveland-bay-horse": {
+    "country": "United Kingdom",
+    "recordName": "Cleveland Bay Horse",
+    "source": {
+      "title": "FAO DAD-IS · Cleveland Bay Horse (United Kingdom)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Cleveland%20Bay%20Horse"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2025,
+      "min": 110,
+      "max": 110,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": 1884,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "clydesdale": {
+    "country": "United Kingdom",
+    "recordName": "Clydesdale Horse",
+    "source": {
+      "title": "FAO DAD-IS · Clydesdale Horse (United Kingdom)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Clydesdale%20Horse"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 709,
+      "max": 709,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": 1877,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "cob-normand": {
+    "country": "France",
+    "recordName": "Cob normand",
+    "source": {
+      "title": "FAO DAD-IS · Cob normand (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Cob%20normand"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2021,
+      "min": 12620,
+      "max": 12620,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "coffin-bay-pony": {
+    "country": "Australia",
+    "recordName": "Coffin Bay Pony",
+    "source": {
+      "title": "FAO DAD-IS · Coffin Bay Pony (Australia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Coffin%20Bay%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Extinct",
+    "population": null,
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "comtois": {
+    "country": "France",
+    "recordName": "Comtois",
+    "source": {
+      "title": "FAO DAD-IS · Comtois (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Comtois"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2021,
+      "min": 79283,
+      "max": 79283,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1919,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "connemara-pony": {
+    "country": "Ireland",
+    "recordName": "Connemara Pony",
+    "source": {
+      "title": "FAO DAD-IS · Connemara Pony (Ireland)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IRL/species/Horse/breeds/Connemara%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2024,
+      "min": 67196,
+      "max": 67196,
+      "method": "census at breed level",
+      "reliability": null
+    },
+    "herdbookYear": 1923,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "criollo": {
+    "country": "Brazil",
+    "recordName": "Crioulo",
+    "source": {
+      "title": "FAO DAD-IS · Crioulo (Brazil)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Crioulo"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2024,
+      "min": 462120,
+      "max": 462120,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1932,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "croatian-coldblood-horse": {
+    "country": "Croatia",
+    "recordName": "Croatian Coldblood horse",
+    "source": {
+      "title": "FAO DAD-IS · Croatian Coldblood horse (Croatia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HRV/species/Horse/breeds/Croatian%20Coldblood%20horse"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2024,
+      "min": 12000,
+      "max": 14000,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1994,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "croatian-posavina-horse": {
+    "country": "Croatia",
+    "recordName": "Croatian Posavina horse",
+    "source": {
+      "title": "FAO DAD-IS · Croatian Posavina horse (Croatia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HRV/species/Horse/breeds/Croatian%20Posavina%20horse"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2024,
+      "min": 9000,
+      "max": 10000,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1995,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "dales-pony": {
+    "country": "United Kingdom",
+    "recordName": "Dales Pony",
+    "source": {
+      "title": "FAO DAD-IS · Dales Pony (United Kingdom)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Dales%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 366,
+      "max": 366,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "dansk-varmblod": {
+    "country": "Denmark",
+    "recordName": "Dansk Varmblod",
+    "source": {
+      "title": "FAO DAD-IS · Dansk Varmblod (Denmark)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/DNK/species/Horse/breeds/Dansk%20Varmblod"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": null,
+    "population": {
+      "year": 1998,
+      "min": 1000,
+      "max": 10000,
+      "method": null,
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "darkhad": {
+    "country": "Mongolia",
+    "recordName": "Darkhad",
+    "source": {
+      "title": "FAO DAD-IS · Darkhad (Mongolia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Darkhad"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2018,
+      "min": 4665,
+      "max": 4665,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "dartmoor-pony": {
+    "country": "United Kingdom",
+    "recordName": "Dartmoor Pony",
+    "source": {
+      "title": "FAO DAD-IS · Dartmoor Pony (United Kingdom)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Dartmoor%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 550,
+      "max": 550,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": 1899,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "deccani": {
+    "country": "India",
+    "recordName": "Deccani",
+    "source": {
+      "title": "FAO DAD-IS · Deccani (India)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Deccani"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": null,
+    "population": {
+      "year": 1988,
+      "min": null,
+      "max": 100,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "den-jydske-hest": {
+    "country": "Denmark",
+    "recordName": "Den Jydske Hest",
+    "source": {
+      "title": "FAO DAD-IS · Den Jydske Hest (Denmark)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/DNK/species/Horse/breeds/Den%20Jydske%20Hest"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2023,
+      "min": 1462,
+      "max": 1462,
+      "method": "established animal registration system",
+      "reliability": null
+    },
+    "herdbookYear": 1881,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "doelahest": {
+    "country": "Norway",
+    "recordName": "Doelahest",
+    "source": {
+      "title": "FAO DAD-IS · Doelahest (Norway)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NOR/species/Horse/breeds/Doelahest"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2024,
+      "min": 1296,
+      "max": 1296,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1896,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "dosanko": {
+    "country": "Japan",
+    "recordName": "Dosanko",
+    "source": {
+      "title": "FAO DAD-IS · Dosanko (Japan)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Dosanko"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": null,
+    "population": {
+      "year": 2008,
+      "min": 1254,
+      "max": 1254,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1979,
+    "programmes": [
+      "Herdbook reported"
+    ],
+    "regions": null
+  },
+  "dutch-warmblood": {
+    "country": "Netherlands",
+    "recordName": "KWPN rijpaard",
+    "source": {
+      "title": "FAO DAD-IS · KWPN rijpaard (Netherlands)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NLD/species/Horse/breeds/KWPN%20rijpaard"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2024,
+      "min": 107108,
+      "max": 211448,
+      "method": "survey at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "eriskay-pony": {
+    "country": "United Kingdom",
+    "recordName": "Eriskay Pony",
+    "source": {
+      "title": "FAO DAD-IS · Eriskay Pony (United Kingdom)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Eriskay%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2025,
+      "min": 36,
+      "max": 36,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "exmoor-pony": {
+    "country": "United Kingdom",
+    "recordName": "Exmoor Pony",
+    "source": {
+      "title": "FAO DAD-IS · Exmoor Pony (United Kingdom)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Exmoor%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 557,
+      "max": 557,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": 1921,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "falabella": {
+    "country": "Argentina",
+    "recordName": "Falabella Pony",
+    "source": {
+      "title": "FAO DAD-IS · Falabella Pony (Argentina)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ARG/species/Horse/breeds/Falabella%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": null,
+    "population": {
+      "year": 1993,
+      "min": 600,
+      "max": null,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "fell-pony": {
+    "country": "United Kingdom",
+    "recordName": "Fell Pony",
+    "source": {
+      "title": "FAO DAD-IS · Fell Pony (United Kingdom)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Fell%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 1043,
+      "max": 1043,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": 1898,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "franches-montagnes": {
+    "country": "Switzerland",
+    "recordName": "Franches-Montagnes",
+    "source": {
+      "title": "FAO DAD-IS · Franches-Montagnes (Switzerland)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CHE/species/Horse/breeds/Franches-Montagnes"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2017,
+      "min": 20000,
+      "max": 23000,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1890,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "frederiksborgheste": {
+    "country": "Denmark",
+    "recordName": "Frederiksborgheste",
+    "source": {
+      "title": "FAO DAD-IS · Frederiksborgheste (Denmark)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/DNK/species/Horse/breeds/Frederiksborgheste"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2023,
+      "min": 1542,
+      "max": 1542,
+      "method": "established animal registration system",
+      "reliability": null
+    },
+    "herdbookYear": 1890,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "galshar": {
+    "country": "Mongolia",
+    "recordName": "Galshar",
+    "source": {
+      "title": "FAO DAD-IS · Galshar (Mongolia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Galshar"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Not at risk",
+    "population": {
+      "year": 2018,
+      "min": 13779,
+      "max": 13779,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "garrano": {
+    "country": "Portugal",
+    "recordName": "Garrano",
+    "source": {
+      "title": "FAO DAD-IS · Garrano (Portugal)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PRT/species/Horse/breeds/Garrano"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2026,
+      "min": 5141,
+      "max": 5437,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2025,
+      "names": [
+        "Braga",
+        "Portalegre",
+        "Viana do Castelo",
+        "Vila Real"
+      ]
+    }
+  },
+  "gidran": {
+    "country": "Hungary",
+    "recordName": "Gidrán",
+    "source": {
+      "title": "FAO DAD-IS · Gidrán (Hungary)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HUN/species/Horse/breeds/Gidr%C3%A1n"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2022,
+      "min": 547,
+      "max": 547,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1785,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "gotlandruss": {
+    "country": "Sweden",
+    "recordName": "Gotlandruss",
+    "source": {
+      "title": "FAO DAD-IS · Gotlandruss (Sweden)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/SWE/species/Horse/breeds/Gotlandruss"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2023,
+      "min": 4000,
+      "max": 4000,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1942,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "groninger-paard": {
+    "country": "Netherlands",
+    "recordName": "Groninger Paard",
+    "source": {
+      "title": "FAO DAD-IS · Groninger Paard (Netherlands)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NLD/species/Horse/breeds/Groninger%20Paard"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical-maintained",
+    "population": {
+      "year": 2025,
+      "min": 308,
+      "max": 1094,
+      "method": "survey at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1985,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "hackney": {
+    "country": "United Kingdom",
+    "recordName": "Hackney",
+    "source": {
+      "title": "FAO DAD-IS · Hackney (United Kingdom)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Hackney"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2025,
+      "min": 191,
+      "max": 191,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "hackney-pony": {
+    "country": "United Kingdom",
+    "recordName": "Hackney Pony",
+    "source": {
+      "title": "FAO DAD-IS · Hackney Pony (United Kingdom)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Hackney%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": null,
+    "population": null,
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "haflinger": {
+    "country": "Italy",
+    "recordName": "Haflinger",
+    "source": {
+      "title": "FAO DAD-IS · Haflinger (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Haflinger"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2024,
+      "min": 10491,
+      "max": 10491,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1929,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "hebridean-pony": {
+    "country": "United Kingdom",
+    "recordName": "Hebridean Pony",
+    "source": {
+      "title": "FAO DAD-IS · Hebridean Pony (United Kingdom)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Hebridean%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Extinct",
+    "population": null,
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "henson": {
+    "country": "France",
+    "recordName": "Henson",
+    "source": {
+      "title": "FAO DAD-IS · Henson (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Henson"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2021,
+      "min": 1103,
+      "max": 1103,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 2003,
+    "programmes": [
+      "Herdbook reported"
+    ],
+    "regions": null
+  },
+  "highland-pony": {
+    "country": "United Kingdom",
+    "recordName": "Highland Pony",
+    "source": {
+      "title": "FAO DAD-IS · Highland Pony (United Kingdom)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Highland%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 861,
+      "max": 861,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "hispano-arabe": {
+    "country": "Spain",
+    "recordName": "Hispano-Árabe",
+    "source": {
+      "title": "FAO DAD-IS · Hispano-Árabe (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Hispano-%C3%81rabe"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2025,
+      "min": 12416,
+      "max": 12416,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 2007,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Andalucía",
+        "Aragón",
+        "Canarias",
+        "Cantabria",
+        "Castilla y León",
+        "Castilla-La Mancha",
+        "Cataluña",
+        "Ceuta",
+        "Comunidad de Madrid",
+        "Comunidad Foral de Navarra",
+        "Comunitat Valenciana",
+        "Extremadura",
+        "Galicia",
+        "Illes Balears",
+        "La Rioja",
+        "País Vasco",
+        "Principado de Asturias",
+        "Región de Murcia"
+      ]
+    }
+  },
+  "hispano-breton": {
+    "country": "Spain",
+    "recordName": "Hispano-Bretón",
+    "source": {
+      "title": "FAO DAD-IS · Hispano-Bretón (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Hispano-Bret%C3%B3n"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2025,
+      "min": 17676,
+      "max": 17676,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1998,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Andalucía",
+        "Aragón",
+        "Cantabria",
+        "Castilla y León",
+        "Extremadura",
+        "Galicia",
+        "País Vasco",
+        "Principado de Asturias"
+      ]
+    }
+  },
+  "holsteiner": {
+    "country": "Croatia",
+    "recordName": "Holstein",
+    "source": {
+      "title": "FAO DAD-IS · Holstein (Croatia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HRV/species/Horse/breeds/Holstein"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": null,
+    "population": null,
+    "herdbookYear": null,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "icelandic-horse": {
+    "country": "Iceland",
+    "recordName": "Islenski Hesturinn",
+    "source": {
+      "title": "FAO DAD-IS · Islenski Hesturinn (Iceland)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ISL/species/Horse/breeds/Islenski%20Hesturinn"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2024,
+      "min": 65000,
+      "max": 65000,
+      "method": "census at breed level",
+      "reliability": null
+    },
+    "herdbookYear": 1923,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "irish-cob": {
+    "country": "Ireland",
+    "recordName": "Irish Cob",
+    "source": {
+      "title": "FAO DAD-IS · Irish Cob (Ireland)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IRL/species/Horse/breeds/Irish%20Cob"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": null,
+    "population": {
+      "year": 2011,
+      "min": 3500,
+      "max": 4500,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "irish-draught": {
+    "country": "Ireland",
+    "recordName": "Irish Draught",
+    "source": {
+      "title": "FAO DAD-IS · Irish Draught (Ireland)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IRL/species/Horse/breeds/Irish%20Draught"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2024,
+      "min": 15829,
+      "max": 15829,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1972,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "irish-sport-horse": {
+    "country": "Ireland",
+    "recordName": "Irish Sport Horse",
+    "source": {
+      "title": "FAO DAD-IS · Irish Sport Horse (Ireland)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IRL/species/Horse/breeds/Irish%20Sport%20Horse"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": null,
+    "population": {
+      "year": 2012,
+      "min": 60000,
+      "max": 70000,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1972,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "jaca-navarra": {
+    "country": "Spain",
+    "recordName": "Jaca Navarra",
+    "source": {
+      "title": "FAO DAD-IS · Jaca Navarra (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Jaca%20Navarra"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2025,
+      "min": 3064,
+      "max": 3064,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 2001,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Comunidad Foral de Navarra"
+      ]
+    }
+  },
+  "kaapse-boerperd": {
+    "country": "South Africa",
+    "recordName": "Kaapse Boerperd",
+    "source": {
+      "title": "FAO DAD-IS · Kaapse Boerperd (South Africa)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/Kaapse%20Boerperd"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2026,
+      "min": 250,
+      "max": 405,
+      "method": "established animal registration system",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "kachchhi-sindhi": {
+    "country": "India",
+    "recordName": "Kachchhi Sindhi",
+    "source": {
+      "title": "FAO DAD-IS · Kachchhi Sindhi (India)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Kachchhi%20Sindhi"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2022,
+      "min": 3943,
+      "max": 3943,
+      "method": "survey at breed level",
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "kathiawari": {
+    "country": "India",
+    "recordName": "Kathiawari",
+    "source": {
+      "title": "FAO DAD-IS · Kathiawari (India)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Kathiawari"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Not at risk",
+    "population": {
+      "year": 2022,
+      "min": 25280,
+      "max": 25280,
+      "method": "survey at breed level",
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "kerry-bog-pony": {
+    "country": "Ireland",
+    "recordName": "Kerry Bog Pony",
+    "source": {
+      "title": "FAO DAD-IS · Kerry Bog Pony (Ireland)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IRL/species/Horse/breeds/Kerry%20Bog%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2024,
+      "min": 1113,
+      "max": 1113,
+      "method": "census at breed level",
+      "reliability": null
+    },
+    "herdbookYear": 2005,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "kisberi-felver": {
+    "country": "Hungary",
+    "recordName": "Kisbéri-Félvér",
+    "source": {
+      "title": "FAO DAD-IS · Kisbéri-Félvér (Hungary)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HUN/species/Horse/breeds/Kisb%C3%A9ri-F%C3%A9lv%C3%A9r"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2022,
+      "min": 1289,
+      "max": 1289,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1860,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "kiso": {
+    "country": "Japan",
+    "recordName": "Kiso",
+    "source": {
+      "title": "FAO DAD-IS · Kiso (Japan)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Kiso"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": null,
+    "population": {
+      "year": 2008,
+      "min": 149,
+      "max": 149,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "knabstrupper": {
+    "country": "Denmark",
+    "recordName": "Knabstrupper",
+    "source": {
+      "title": "FAO DAD-IS · Knabstrupper (Denmark)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/DNK/species/Horse/breeds/Knabstrupper"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2023,
+      "min": 1736,
+      "max": 1736,
+      "method": "established animal registration system",
+      "reliability": null
+    },
+    "herdbookYear": 1971,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "konik-polski": {
+    "country": "Poland",
+    "recordName": "Konik polski",
+    "source": {
+      "title": "FAO DAD-IS · Konik polski (Poland)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/POL/species/Horse/breeds/Konik%20polski"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2024,
+      "min": 3000,
+      "max": 3500,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1962,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported"
+    ],
+    "regions": {
+      "year": 2026,
+      "names": [
+        "Dolnośląskie",
+        "Kujawsko-Pomorskie",
+        "Łódzkie",
+        "Lubelskie",
+        "Lubuskie",
+        "Małopolskie",
+        "Mazowieckie",
+        "Opolskie",
+        "Podkarpackie",
+        "Podlaskie",
+        "Pomorskie",
+        "Śląskie",
+        "Świętokrzyskie",
+        "Warmińsko-Mazurskie",
+        "Wielkopolskie",
+        "Zachodniopomorskie"
+      ]
+    }
+  },
+  "kun-kinsky": {
+    "country": "Czechia",
+    "recordName": "Kun Kinsky",
+    "source": {
+      "title": "FAO DAD-IS · Kun Kinsky (Czechia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Kun%20Kinsky"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 500,
+      "max": 550,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 2005,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "l-arabe-barbe": {
+    "country": "Morocco",
+    "recordName": "L'arabe-barbe",
+    "source": {
+      "title": "FAO DAD-IS · L'arabe-barbe (Morocco)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MAR/species/Horse/breeds/L'arabe-barbe"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2019,
+      "min": 48000,
+      "max": 60000,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "lac-la-croix-indian-pony": {
+    "country": "Canada",
+    "recordName": "Lac La Croix Indian Pony",
+    "source": {
+      "title": "FAO DAD-IS · Lac La Croix Indian Pony (Canada)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CAN/species/Horse/breeds/Lac%20La%20Croix%20Indian%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": "Critical",
+    "population": {
+      "year": 2017,
+      "min": 150,
+      "max": 185,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": 1999,
+    "programmes": [
+      "Herdbook reported"
+    ],
+    "regions": null
+  },
+  "landais": {
+    "country": "France",
+    "recordName": "Landais",
+    "source": {
+      "title": "FAO DAD-IS · Landais (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Landais"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2021,
+      "min": 1605,
+      "max": 1605,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1967,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "lavradeiro": {
+    "country": "Brazil",
+    "recordName": "Lavradeiro",
+    "source": {
+      "title": "FAO DAD-IS · Lavradeiro (Brazil)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Lavradeiro"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": null,
+    "population": {
+      "year": 1992,
+      "min": 1200,
+      "max": 1200,
+      "method": null,
+      "reliability": "not reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "lipizzaner": {
+    "country": "Austria",
+    "recordName": "Lipizzaner",
+    "source": {
+      "title": "FAO DAD-IS · Lipizzaner (Austria)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUT/species/Horse/breeds/Lipizzaner"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2023,
+      "min": 112,
+      "max": 180,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "losina": {
+    "country": "Spain",
+    "recordName": "Losina",
+    "source": {
+      "title": "FAO DAD-IS · Losina (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Losina"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 1101,
+      "max": 1101,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1998,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Castilla y León"
+      ]
+    }
+  },
+  "lusitano": {
+    "country": "Portugal",
+    "recordName": "Lusitano",
+    "source": {
+      "title": "FAO DAD-IS · Lusitano (Portugal)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PRT/species/Horse/breeds/Lusitano"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2026,
+      "min": 8098,
+      "max": 8550,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1967,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "ma-opolski": {
+    "country": "Poland",
+    "recordName": "Małopolski",
+    "source": {
+      "title": "FAO DAD-IS · Małopolski (Poland)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/POL/species/Horse/breeds/Ma%C5%82opolski"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 1437,
+      "max": 1620,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1963,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported"
+    ],
+    "regions": null
+  },
+  "mangalarga": {
+    "country": "Brazil",
+    "recordName": "Mangalarga",
+    "source": {
+      "title": "FAO DAD-IS · Mangalarga (Brazil)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Mangalarga"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2024,
+      "min": 28816,
+      "max": 28816,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1934,
+    "programmes": [
+      "Herdbook reported"
+    ],
+    "regions": null
+  },
+  "mangalarga-marchador": {
+    "country": "Brazil",
+    "recordName": "Mangalarga Marchador",
+    "source": {
+      "title": "FAO DAD-IS · Mangalarga Marchador (Brazil)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Mangalarga%20Marchador"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2024,
+      "min": 512367,
+      "max": 512367,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1949,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "manipuri-pony": {
+    "country": "India",
+    "recordName": "Manipuri Pony",
+    "source": {
+      "title": "FAO DAD-IS · Manipuri Pony (India)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Manipuri%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Endangered",
+    "population": {
+      "year": 2022,
+      "min": 994,
+      "max": 994,
+      "method": "survey at breed level",
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "marajoara": {
+    "country": "Brazil",
+    "recordName": "Marajoara",
+    "source": {
+      "title": "FAO DAD-IS · Marajoara (Brazil)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Marajoara"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": null,
+    "population": {
+      "year": 1992,
+      "min": 120000,
+      "max": 120000,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "marismena": {
+    "country": "Spain",
+    "recordName": "Marismeña",
+    "source": {
+      "title": "FAO DAD-IS · Marismeña (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Marisme%C3%B1a"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2025,
+      "min": 1264,
+      "max": 1264,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Andalucía"
+      ]
+    }
+  },
+  "marwari": {
+    "country": "India",
+    "recordName": "Marwari",
+    "source": {
+      "title": "FAO DAD-IS · Marwari (India)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Marwari"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Not at risk",
+    "population": {
+      "year": 2022,
+      "min": 33698,
+      "max": 33698,
+      "method": "survey at breed level",
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "merens": {
+    "country": "France",
+    "recordName": "Mérens",
+    "source": {
+      "title": "FAO DAD-IS · Mérens (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/M%C3%A9rens"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2021,
+      "min": 12653,
+      "max": 12653,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1947,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "misaki": {
+    "country": "Japan",
+    "recordName": "Misaki",
+    "source": {
+      "title": "FAO DAD-IS · Misaki (Japan)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Misaki"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": null,
+    "population": {
+      "year": 2008,
+      "min": 115,
+      "max": 115,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "miyako": {
+    "country": "Japan",
+    "recordName": "Miyako",
+    "source": {
+      "title": "FAO DAD-IS · Miyako (Japan)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Miyako"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": null,
+    "population": {
+      "year": 2008,
+      "min": 31,
+      "max": 31,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "monchina": {
+    "country": "Spain",
+    "recordName": "Monchina",
+    "source": {
+      "title": "FAO DAD-IS · Monchina (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Monchina"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 1059,
+      "max": 1059,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1997,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Cantabria"
+      ]
+    }
+  },
+  "mongol-aduu": {
+    "country": "Mongolia",
+    "recordName": "Mongol Aduu",
+    "source": {
+      "title": "FAO DAD-IS · Mongol Aduu (Mongolia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Mongol%20Aduu"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Not at risk",
+    "population": {
+      "year": 2018,
+      "min": 3800000,
+      "max": 3800000,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "moravsky-teplokrevnik": {
+    "country": "Czechia",
+    "recordName": "Moravsky teplokrevnik",
+    "source": {
+      "title": "FAO DAD-IS · Moravsky teplokrevnik (Czechia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Moravsky%20teplokrevnik"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": "Critical",
+    "population": {
+      "year": 2025,
+      "min": 600,
+      "max": 650,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 2004,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "morgan": {
+    "country": "Canada",
+    "recordName": "Morgan",
+    "source": {
+      "title": "FAO DAD-IS · Morgan (Canada)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CAN/species/Horse/breeds/Morgan"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Not at risk",
+    "population": {
+      "year": 2022,
+      "min": 231,
+      "max": 231,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "murgese": {
+    "country": "Italy",
+    "recordName": "Murgese",
+    "source": {
+      "title": "FAO DAD-IS · Murgese (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Murgese"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2024,
+      "min": 6471,
+      "max": 6471,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "murinsulaner-horse": {
+    "country": "Croatia",
+    "recordName": "Murinsulaner horse",
+    "source": {
+      "title": "FAO DAD-IS · Murinsulaner horse (Croatia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HRV/species/Horse/breeds/Murinsulaner%20horse"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2024,
+      "min": 40,
+      "max": 50,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "myngad": {
+    "country": "Mongolia",
+    "recordName": "Myngad",
+    "source": {
+      "title": "FAO DAD-IS · Myngad (Mongolia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Myngad"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": null,
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "napoletano": {
+    "country": "Italy",
+    "recordName": "Napoletano",
+    "source": {
+      "title": "FAO DAD-IS · Napoletano (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Napoletano"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2024,
+      "min": 27,
+      "max": 27,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "nederlands-trekpaard": {
+    "country": "Netherlands",
+    "recordName": "Nederlands Trekpaard",
+    "source": {
+      "title": "FAO DAD-IS · Nederlands Trekpaard (Netherlands)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NLD/species/Horse/breeds/Nederlands%20Trekpaard"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2025,
+      "min": 2824,
+      "max": 7926,
+      "method": "survey at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "new-forest-pony": {
+    "country": "United Kingdom",
+    "recordName": "New Forest Pony",
+    "source": {
+      "title": "FAO DAD-IS · New Forest Pony (United Kingdom)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/New%20Forest%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 2514,
+      "max": 2514,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "newfoundland-pony": {
+    "country": "Canada",
+    "recordName": "Newfoundland Pony",
+    "source": {
+      "title": "FAO DAD-IS · Newfoundland Pony (Canada)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CAN/species/Horse/breeds/Newfoundland%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": "Critical",
+    "population": {
+      "year": 2017,
+      "min": 1,
+      "max": 15,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported"
+    ],
+    "regions": null
+  },
+  "noma": {
+    "country": "Japan",
+    "recordName": "Noma",
+    "source": {
+      "title": "FAO DAD-IS · Noma (Japan)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Noma"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": null,
+    "population": {
+      "year": 2008,
+      "min": 81,
+      "max": 81,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "noniusz": {
+    "country": "Hungary",
+    "recordName": "Nóniusz",
+    "source": {
+      "title": "FAO DAD-IS · Nóniusz (Hungary)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HUN/species/Horse/breeds/N%C3%B3niusz"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2022,
+      "min": 1347,
+      "max": 1347,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1785,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "nooitgedachter": {
+    "country": "South Africa",
+    "recordName": "Nooitgedacht Pony",
+    "source": {
+      "title": "FAO DAD-IS · Nooitgedacht Pony (South Africa)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/Nooitgedacht%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2026,
+      "min": 541,
+      "max": 739,
+      "method": "established animal registration system",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "nordestino": {
+    "country": "Brazil",
+    "recordName": "Nordestino",
+    "source": {
+      "title": "FAO DAD-IS · Nordestino (Brazil)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Nordestino"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": null,
+    "population": null,
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "nordlandshest-lyngshest": {
+    "country": "Norway",
+    "recordName": "Nordlandshest lyngshest",
+    "source": {
+      "title": "FAO DAD-IS · Nordlandshest lyngshest (Norway)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NOR/species/Horse/breeds/Nordlandshest%20lyngshest"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2024,
+      "min": 824,
+      "max": 824,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1969,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "nordsvensk-brukshast": {
+    "country": "Sweden",
+    "recordName": "Nordsvensk Brukshäst",
+    "source": {
+      "title": "FAO DAD-IS · Nordsvensk Brukshäst (Sweden)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/SWE/species/Horse/breeds/Nordsvensk%20Bruksh%C3%A4st"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2024,
+      "min": 9000,
+      "max": 9000,
+      "method": null,
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1908,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "noriker": {
+    "country": "Austria",
+    "recordName": "Noriker",
+    "source": {
+      "title": "FAO DAD-IS · Noriker (Austria)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUT/species/Horse/breeds/Noriker"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2021,
+      "min": 4656,
+      "max": 6000,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1898,
+    "programmes": [
+      "Herdbook reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "norsk-kaldblodstraver": {
+    "country": "Norway",
+    "recordName": "Norsk kaldblodstraver",
+    "source": {
+      "title": "FAO DAD-IS · Norsk kaldblodstraver (Norway)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NOR/species/Horse/breeds/Norsk%20kaldblodstraver"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2022,
+      "min": 5100,
+      "max": 5100,
+      "method": "established animal registration system",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1939,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "norwegian-fjord-horse": {
+    "country": "Norway",
+    "recordName": "Fjordhest",
+    "source": {
+      "title": "FAO DAD-IS · Fjordhest (Norway)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NOR/species/Horse/breeds/Fjordhest"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2024,
+      "min": 1340,
+      "max": 1340,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1909,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "ondorshil": {
+    "country": "Mongolia",
+    "recordName": "Ondorshil",
+    "source": {
+      "title": "FAO DAD-IS · Ondorshil (Mongolia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Ondorshil"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2019,
+      "min": 2684,
+      "max": 2700,
+      "method": null,
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "pantaneiro": {
+    "country": "Brazil",
+    "recordName": "Pantaneiro",
+    "source": {
+      "title": "FAO DAD-IS · Pantaneiro (Brazil)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Pantaneiro"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2024,
+      "min": 32104,
+      "max": 32104,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1972,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "paso-fino": {
+    "country": "Australia",
+    "recordName": "Paso Fino",
+    "source": {
+      "title": "FAO DAD-IS · Paso Fino (Australia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Paso%20Fino"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": "Critical",
+    "population": {
+      "year": 2022,
+      "min": 20,
+      "max": 30,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "percheron": {
+    "country": "France",
+    "recordName": "Percheron",
+    "source": {
+      "title": "FAO DAD-IS · Percheron (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Percheron"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2021,
+      "min": 25399,
+      "max": 25399,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1883,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "persano": {
+    "country": "Italy",
+    "recordName": "Persano",
+    "source": {
+      "title": "FAO DAD-IS · Persano (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Persano"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2024,
+      "min": 145,
+      "max": 145,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "peruvian-paso": {
+    "country": "Peru",
+    "recordName": "Peruano de Paso",
+    "source": {
+      "title": "FAO DAD-IS · Peruano de Paso (Peru)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PER/species/Horse/breeds/Peruano%20de%20Paso"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": null,
+    "population": {
+      "year": 2003,
+      "min": 55000,
+      "max": 55000,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported"
+    ],
+    "regions": null
+  },
+  "pindos": {
+    "country": "Greece",
+    "recordName": "Pindos",
+    "source": {
+      "title": "FAO DAD-IS · Pindos (Greece)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GRC/species/Horse/breeds/Pindos"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2023,
+      "min": 6171,
+      "max": 6605,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 2002,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "piquira-ponei": {
+    "country": "Brazil",
+    "recordName": "Piquira Pônei",
+    "source": {
+      "title": "FAO DAD-IS · Piquira Pônei (Brazil)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Piquira%20P%C3%B4nei"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2024,
+      "min": 34175,
+      "max": 34175,
+      "method": "established animal registration system",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1970,
+    "programmes": [
+      "Herdbook reported"
+    ],
+    "regions": null
+  },
+  "poitevin": {
+    "country": "France",
+    "recordName": "Poitevin",
+    "source": {
+      "title": "FAO DAD-IS · Poitevin (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Poitevin"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2021,
+      "min": 1541,
+      "max": 1541,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1884,
+    "programmes": [],
+    "regions": null
+  },
+  "polski-kon-sportowy": {
+    "country": "Poland",
+    "recordName": "Polski koń sportowy",
+    "source": {
+      "title": "FAO DAD-IS · Polski koń sportowy (Poland)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/POL/species/Horse/breeds/Polski%20ko%C5%84%20sportowy"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2021,
+      "min": 3500,
+      "max": 4000,
+      "method": null,
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1977,
+    "programmes": [
+      "Herdbook reported"
+    ],
+    "regions": null
+  },
+  "ponei-da-terceira": {
+    "country": "Portugal",
+    "recordName": "Ponei da Terceira",
+    "source": {
+      "title": "FAO DAD-IS · Ponei da Terceira (Portugal)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PRT/species/Horse/breeds/Ponei%20da%20Terceira"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2026,
+      "min": 142,
+      "max": 150,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "poney-francais-de-selle": {
+    "country": "France",
+    "recordName": "Poney français de selle",
+    "source": {
+      "title": "FAO DAD-IS · Poney français de selle (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Poney%20fran%C3%A7ais%20de%20selle"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2021,
+      "min": 36198,
+      "max": 36198,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1969,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "pony-di-esperia": {
+    "country": "Italy",
+    "recordName": "Pony di Esperia",
+    "source": {
+      "title": "FAO DAD-IS · Pony di Esperia (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Pony%20di%20Esperia"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2024,
+      "min": 1828,
+      "max": 1828,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "portugues-de-desporto": {
+    "country": "Portugal",
+    "recordName": "Português de Desporto",
+    "source": {
+      "title": "FAO DAD-IS · Português de Desporto (Portugal)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PRT/species/Horse/breeds/Portugu%C3%AAs%20de%20Desporto"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": "Critical",
+    "population": {
+      "year": 2024,
+      "min": 449,
+      "max": 469,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "pottoka": {
+    "country": "Spain",
+    "recordName": "Pottoka",
+    "source": {
+      "title": "FAO DAD-IS · Pottoka (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Pottoka"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 3043,
+      "max": 3043,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Aragón",
+        "Cataluña",
+        "Comunidad Foral de Navarra",
+        "País Vasco"
+      ]
+    }
+  },
+  "puro-sangue-orientale": {
+    "country": "Italy",
+    "recordName": "Puro Sangue Orientale",
+    "source": {
+      "title": "FAO DAD-IS · Puro Sangue Orientale (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Puro%20Sangue%20Orientale"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": "Critical",
+    "population": {
+      "year": 2023,
+      "min": 106,
+      "max": 106,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "puruca": {
+    "country": "Brazil",
+    "recordName": "Puruca",
+    "source": {
+      "title": "FAO DAD-IS · Puruca (Brazil)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Puruca"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": null,
+    "population": null,
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "sa-boerperd": {
+    "country": "South Africa",
+    "recordName": "SA Boerperd",
+    "source": {
+      "title": "FAO DAD-IS · SA Boerperd (South Africa)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/SA%20Boerperd"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2026,
+      "min": 1970,
+      "max": 2970,
+      "method": "established animal registration system",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "sa-miniature-horse": {
+    "country": "South Africa",
+    "recordName": "SA Miniature Horse",
+    "source": {
+      "title": "FAO DAD-IS · SA Miniature Horse (South Africa)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/SA%20Miniature%20Horse"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": "Endangered",
+    "population": {
+      "year": 2026,
+      "min": 920,
+      "max": 1480,
+      "method": "established animal registration system",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "salernitano": {
+    "country": "Italy",
+    "recordName": "Salernitano",
+    "source": {
+      "title": "FAO DAD-IS · Salernitano (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Salernitano"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2024,
+      "min": 244,
+      "max": 244,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "sanfratellano": {
+    "country": "Italy",
+    "recordName": "Sanfratellano",
+    "source": {
+      "title": "FAO DAD-IS · Sanfratellano (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Sanfratellano"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2024,
+      "min": 1559,
+      "max": 1559,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "sarcidano": {
+    "country": "Italy",
+    "recordName": "Sarcidano",
+    "source": {
+      "title": "FAO DAD-IS · Sarcidano (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Sarcidano"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2024,
+      "min": 149,
+      "max": 149,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "schweizer-warmblut": {
+    "country": "Switzerland",
+    "recordName": "Schweizer Warmblut",
+    "source": {
+      "title": "FAO DAD-IS · Schweizer Warmblut (Switzerland)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CHE/species/Horse/breeds/Schweizer%20Warmblut"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": "Endangered",
+    "population": {
+      "year": 2017,
+      "min": 9000,
+      "max": 10000,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1950,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported"
+    ],
+    "regions": null
+  },
+  "sella-italiano": {
+    "country": "Italy",
+    "recordName": "Sella Italiano",
+    "source": {
+      "title": "FAO DAD-IS · Sella Italiano (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Sella%20Italiano"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2023,
+      "min": 6398,
+      "max": 6398,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "selle-francais": {
+    "country": "France",
+    "recordName": "Selle français",
+    "source": {
+      "title": "FAO DAD-IS · Selle français (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Selle%20fran%C3%A7ais"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2021,
+      "min": 216233,
+      "max": 216233,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1963,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "shagya-arab": {
+    "country": "Hungary",
+    "recordName": "Shagya Arab",
+    "source": {
+      "title": "FAO DAD-IS · Shagya Arab (Hungary)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HUN/species/Horse/breeds/Shagya%20Arab"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2021,
+      "min": 1015,
+      "max": 1015,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1850,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "shetland-pony": {
+    "country": "United Kingdom",
+    "recordName": "Shetland Pony",
+    "source": {
+      "title": "FAO DAD-IS · Shetland Pony (United Kingdom)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Shetland%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Vulnerable",
+    "population": {
+      "year": 2025,
+      "min": 6053,
+      "max": 6053,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "shire": {
+    "country": "Netherlands",
+    "recordName": "Shire",
+    "source": {
+      "title": "FAO DAD-IS · Shire (Netherlands)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NLD/species/Horse/breeds/Shire"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": null,
+    "population": null,
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "skyros-pony": {
+    "country": "Greece",
+    "recordName": "Skyros Pony",
+    "source": {
+      "title": "FAO DAD-IS · Skyros Pony (Greece)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GRC/species/Horse/breeds/Skyros%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical-maintained",
+    "population": {
+      "year": 2023,
+      "min": 381,
+      "max": 391,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Breeding programme reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "slaski": {
+    "country": "Poland",
+    "recordName": "Śląski",
+    "source": {
+      "title": "FAO DAD-IS · Śląski (Poland)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/POL/species/Horse/breeds/%C5%9Al%C4%85ski"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 4600,
+      "max": 5010,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1961,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported"
+    ],
+    "regions": null
+  },
+  "slezsky-norik": {
+    "country": "Czechia",
+    "recordName": "Slezsky norik",
+    "source": {
+      "title": "FAO DAD-IS · Slezsky norik (Czechia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Slezsky%20norik"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2025,
+      "min": 1500,
+      "max": 1600,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1995,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "sorraia": {
+    "country": "Portugal",
+    "recordName": "Sorraia",
+    "source": {
+      "title": "FAO DAD-IS · Sorraia (Portugal)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PRT/species/Horse/breeds/Sorraia"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical-maintained",
+    "population": {
+      "year": 2026,
+      "min": 293,
+      "max": 310,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1993,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "spiti-pony": {
+    "country": "India",
+    "recordName": "Spiti Pony",
+    "source": {
+      "title": "FAO DAD-IS · Spiti Pony (India)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Spiti%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Critical",
+    "population": {
+      "year": 2022,
+      "min": 66,
+      "max": 66,
+      "method": "survey at breed level",
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "standardbred": {
+    "country": "Australia",
+    "recordName": "Standardbred",
+    "source": {
+      "title": "FAO DAD-IS · Standardbred (Australia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Standardbred"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Not at risk",
+    "population": null,
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "starokladrubsky-kun": {
+    "country": "Czechia",
+    "recordName": "Starokladrubsky kun",
+    "source": {
+      "title": "FAO DAD-IS · Starokladrubsky kun (Czechia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Starokladrubsky%20kun"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered-maintained",
+    "population": {
+      "year": 2025,
+      "min": 1900,
+      "max": 2000,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1779,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Live-animal conservation programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "suffolk-punch": {
+    "country": "Australia",
+    "recordName": "Suffolk Punch",
+    "source": {
+      "title": "FAO DAD-IS · Suffolk Punch (Australia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Suffolk%20Punch"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Critical",
+    "population": {
+      "year": 2022,
+      "min": 8,
+      "max": 10,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "suomenhevonen": {
+    "country": "Finland",
+    "recordName": "Suomenhevonen",
+    "source": {
+      "title": "FAO DAD-IS · Suomenhevonen (Finland)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FIN/species/Horse/breeds/Suomenhevonen"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 18500,
+      "max": 18600,
+      "method": "established animal registration system",
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1907,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "svensk-ardennerhast": {
+    "country": "Sweden",
+    "recordName": "Svensk ardennerhäst",
+    "source": {
+      "title": "FAO DAD-IS · Svensk ardennerhäst (Sweden)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/SWE/species/Horse/breeds/Svensk%20ardennerh%C3%A4st"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": "Endangered",
+    "population": {
+      "year": 2024,
+      "min": 3500,
+      "max": 3500,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "tennessee-walking-horse": {
+    "country": "Australia",
+    "recordName": "Tennessee Walking Horse",
+    "source": {
+      "title": "FAO DAD-IS · Tennessee Walking Horse (Australia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Tennessee%20Walking%20Horse"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Critical",
+    "population": {
+      "year": 2022,
+      "min": 17,
+      "max": 20,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "tes": {
+    "country": "Mongolia",
+    "recordName": "Tes",
+    "source": {
+      "title": "FAO DAD-IS · Tes (Mongolia)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Tes"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2018,
+      "min": 31469,
+      "max": 31469,
+      "method": null,
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "thoroughbred": {
+    "country": "Italy",
+    "recordName": "Puro Sangue Inglese",
+    "source": {
+      "title": "FAO DAD-IS · Puro Sangue Inglese (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Puro%20Sangue%20Inglese"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2023,
+      "min": 8841,
+      "max": 8841,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "tokara-pony": {
+    "country": "Japan",
+    "recordName": "Tokara Pony",
+    "source": {
+      "title": "FAO DAD-IS · Tokara Pony (Japan)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Tokara%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": null,
+    "population": {
+      "year": 2008,
+      "min": 115,
+      "max": 115,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "tolfetano": {
+    "country": "Italy",
+    "recordName": "Tolfetano",
+    "source": {
+      "title": "FAO DAD-IS · Tolfetano (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Tolfetano"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2024,
+      "min": 2114,
+      "max": 2114,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "trait-du-nord": {
+    "country": "France",
+    "recordName": "Trait du nord",
+    "source": {
+      "title": "FAO DAD-IS · Trait du nord (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Trait%20du%20nord"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2021,
+      "min": 3311,
+      "max": 3311,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1913,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "trakehner": {
+    "country": "France",
+    "recordName": "Trakehner",
+    "source": {
+      "title": "FAO DAD-IS · Trakehner (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Trakehner"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Exotic",
+    "risk": "Critical",
+    "population": {
+      "year": 2021,
+      "min": 464,
+      "max": 464,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "trotador-espanol": {
+    "country": "Spain",
+    "recordName": "Trotador Español",
+    "source": {
+      "title": "FAO DAD-IS · Trotador Español (Spain)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Trotador%20Espa%C3%B1ol"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 6279,
+      "max": 6279,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": {
+      "year": 2024,
+      "names": [
+        "Andalucía",
+        "Aragón",
+        "Canarias",
+        "Cantabria",
+        "Castilla y León",
+        "Castilla-La Mancha",
+        "Cataluña",
+        "Comunidad de Madrid",
+        "Comunitat Valenciana",
+        "Extremadura",
+        "Galicia",
+        "Illes Balears",
+        "Principado de Asturias",
+        "Región de Murcia"
+      ]
+    }
+  },
+  "trottatore-italiano": {
+    "country": "Italy",
+    "recordName": "Trottatore Italiano",
+    "source": {
+      "title": "FAO DAD-IS · Trottatore Italiano (Italy)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Trottatore%20Italiano"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Locally adapted",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2023,
+      "min": 13695,
+      "max": 13695,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "trotteur-francais": {
+    "country": "France",
+    "recordName": "Trotteur français",
+    "source": {
+      "title": "FAO DAD-IS · Trotteur français (France)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Trotteur%20fran%C3%A7ais"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Not at risk",
+    "population": {
+      "year": 2021,
+      "min": 230228,
+      "max": 230228,
+      "method": null,
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1922,
+    "programmes": [],
+    "regions": null
+  },
+  "tsushima": {
+    "country": "Japan",
+    "recordName": "Tsushima",
+    "source": {
+      "title": "FAO DAD-IS · Tsushima (Japan)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Tsushima"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": null,
+    "population": {
+      "year": 2008,
+      "min": 30,
+      "max": 30,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "vlaamperd": {
+    "country": "South Africa",
+    "recordName": "Vlaamperd",
+    "source": {
+      "title": "FAO DAD-IS · Vlaamperd (South Africa)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/Vlaamperd"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Critical",
+    "population": {
+      "year": 2026,
+      "min": 225,
+      "max": 275,
+      "method": null,
+      "reliability": "reliable"
+    },
+    "herdbookYear": 1983,
+    "programmes": [
+      "Herdbook reported",
+      "Breeding programme reported",
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  },
+  "wielkopolski": {
+    "country": "Poland",
+    "recordName": "Wielkopolski",
+    "source": {
+      "title": "FAO DAD-IS · Wielkopolski (Poland)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/POL/species/Horse/breeds/Wielkopolski"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": "Endangered",
+    "population": {
+      "year": 2025,
+      "min": 1200,
+      "max": 1350,
+      "method": "census at breed level",
+      "reliability": "very reliable"
+    },
+    "herdbookYear": 1964,
+    "programmes": [
+      "Herdbook reported"
+    ],
+    "regions": {
+      "year": 2026,
+      "names": [
+        "Lubuskie",
+        "Opolskie",
+        "Pomorskie",
+        "Śląskie",
+        "Warmińsko-Mazurskie",
+        "Wielkopolskie"
+      ]
+    }
+  },
+  "yonaguni": {
+    "country": "Japan",
+    "recordName": "Yonaguni",
+    "source": {
+      "title": "FAO DAD-IS · Yonaguni (Japan)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Yonaguni"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": "Native",
+    "risk": null,
+    "population": {
+      "year": 2008,
+      "min": 85,
+      "max": 85,
+      "method": "census at breed level",
+      "reliability": "reliable"
+    },
+    "herdbookYear": null,
+    "programmes": [],
+    "regions": null
+  },
+  "zaniskari-pony": {
+    "country": "India",
+    "recordName": "Zaniskari Pony",
+    "source": {
+      "title": "FAO DAD-IS · Zaniskari Pony (India)",
+      "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Zaniskari%20Pony"
+    },
+    "checkedOn": "2026-11-21",
+    "classification": null,
+    "risk": "Critical",
+    "population": {
+      "year": 2022,
+      "min": 346,
+      "max": 346,
+      "method": "survey at breed level",
+      "reliability": null
+    },
+    "herdbookYear": null,
+    "programmes": [
+      "Gene-bank programme reported"
+    ],
+    "regions": null
+  }
+}

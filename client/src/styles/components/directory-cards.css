@@ -1,0 +1,49 @@
+.directory-collection { display: grid; gap: clamp(var(--space-3), 1.6vw, var(--space-6)); }
+.directory-collection--grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.directory-collection--list { grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
+.directory-collection .breed-card { position: relative; background: var(--surface-page); }
+.directory-collection .breed-card-link:hover h3 { text-decoration: underline; text-decoration-thickness: var(--border-width); text-underline-offset: .18em; }
+.directory-collection .card-copy { position: relative; gap: var(--space-1); padding: var(--space-3) var(--space-4); }
+.directory-collection .card-copy h3 { margin: 0; padding-inline-end: var(--space-5); line-height: var(--leading-heading); }
+.directory-collection .card-copy .card-origin { margin: 0; font-size: var(--type-caption); line-height: var(--leading-control); }
+.directory-collection .card-origin svg { flex: none; }
+.directory-collection .card-copy .directory-card-facts {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-2); margin: 0; font-size: var(--type-caption);
+}
+.directory-card-facts span + span::before { content: '·'; margin-inline-end: var(--space-2); }
+.directory-card-arrow { position: absolute; inset-inline-end: var(--space-3); inset-block-start: var(--space-3); color: var(--text-link); }
+.directory-card-actions {
+  display: grid; grid-template-columns: auto minmax(0, 1fr); justify-content: space-between;
+  align-items: start; gap: var(--space-1) var(--space-2); padding-inline: var(--space-3);
+  border-block-start: var(--border-width) solid var(--border-subtle);
+}
+.directory-compare-toggle {
+  display: inline-flex; align-items: center; gap: var(--space-1); min-height: var(--target-min);
+  padding-inline: var(--space-1); border: 0; color: var(--text-link); background: transparent;
+  font-size: var(--type-caption); font-weight: var(--weight-semibold);
+}
+.directory-compare-toggle[aria-pressed="true"] { color: var(--status-success-text); }
+.directory-compare-toggle[aria-disabled="true"] { color: var(--text-muted); cursor: not-allowed; }
+.directory-compare-toggle:hover:not([aria-disabled="true"]) { text-decoration: underline; text-underline-offset: .2em; }
+.directory-card-actions .card-photo-credit { padding: 0; text-align: end; }
+.directory-card-actions .card-photo-credit[open] { grid-column: 1 / -1; text-align: start; padding-bottom: var(--space-2); }
+.directory-card-actions .card-photo-credit summary { min-height: var(--target-min); padding-block: var(--space-3); white-space: normal; }
+.directory-collection--list .breed-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(11.5rem, .24fr); }
+.directory-collection--list .breed-card-link { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); }
+.directory-collection--list .card-photo { border-radius: var(--radius-surface) 0 0 var(--radius-surface); width: 100%; align-self: center; }
+.directory-collection--list .card-copy { justify-content: center; }
+.directory-collection--list .directory-card-actions { border-block-start: 0; align-self: center; }
+.directory-skeleton { border: var(--border-width) solid var(--border-subtle); padding-block-end: var(--space-4); }
+.directory-skeleton > div { aspect-ratio: var(--aspect-card); background: var(--surface-muted); }
+.directory-skeleton > span { display: block; margin: var(--space-3) var(--space-4) 0; height: var(--space-4); width: 48%; background: var(--surface-muted); }
+.directory-skeleton > span:last-child { width: 32%; }
+.directory-collection--list .directory-skeleton { min-height: var(--space-24); }
+.directory-collection--list .directory-skeleton > div { width: 8rem; float: inline-start; margin-inline-end: var(--space-4); }
+@media (max-width: 1023px) {
+  .directory-collection--grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 549px) {
+  .directory-collection--grid, .directory-collection--list .breed-card { grid-template-columns: minmax(0, 1fr); }
+  .directory-collection--list .breed-card-link { grid-template-columns: minmax(0, 6.75rem) minmax(0, 1fr); }
+  .directory-collection--list .directory-card-actions { border-block-start: var(--border-width) solid var(--border-subtle); }
+}

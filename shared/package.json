@@ -1,0 +1,13 @@
+{
+  "name": "@equira/shared",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./photos": "./photos.js",
+    "./measurements": "./measurements.js",
+    "./directory": "./directory.js",
+    "./research": "./research.js"
+  }
+}

@@ -1,0 +1,548 @@
+[
+  {
+    "key": "cde-nereo",
+    "kind": "photograph",
+    "sourceName": "Wikimedia Commons",
+    "verifiedOn": "2026-12-07",
+    "identityEvidence": "The photographer names Nereo at Badminton. The Spanish Equestrian Federation identifies Nereo as a registered Caballo de Deporte Español.",
+    "original": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Andrew_Nicholson_Nereo_Staircase_Badminton_2010.jpg",
+      "width": 2073,
+      "height": 3110
+    },
+    "photo": {
+      "title": "Nereo at the Badminton Horse Trials",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrew_Nicholson_Nereo_Staircase_Badminton_2010.jpg",
+      "photographer": "Henry Bucklow / Lazy Photography (Sffubs)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "Displayed at a reduced size.",
+      "alt": "Nereo and Andrew Nicholson descend a fence at Badminton.",
+      "externalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Andrew_Nicholson_Nereo_Staircase_Badminton_2010.jpg/1280px-Andrew_Nicholson_Nereo_Staircase_Badminton_2010.jpg",
+      "variants": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Andrew_Nicholson_Nereo_Staircase_Badminton_2010.jpg/500px-Andrew_Nicholson_Nereo_Staircase_Badminton_2010.jpg",
+          "width": 500
+        }
+      ],
+      "width": 1280,
+      "height": 1920,
+      "associatedBreed": "caballo-de-deporte-espanol",
+      "sourceSha1": "ed934e8e421ebb7b934a35b49821f22fad5eaf5c",
+      "fit": "contain",
+      "evidence": [
+        {
+          "title": "Identified asset and rights",
+          "url": "https://commons.wikimedia.org/wiki/File:Andrew_Nicholson_Nereo_Staircase_Badminton_2010.jpg"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://rfhe.com/nereo-caballo-del-ano-de-concurso-completo-por-la-wbfsh/"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://www.fei.org/horse/ESP04126"
+        }
+      ]
+    },
+    "verificationStatus": "verified",
+    "role": "primary"
+  },
+  {
+    "key": "cpc-fontlletera",
+    "kind": "photograph",
+    "sourceName": "Wikimedia Commons",
+    "verifiedOn": "2026-12-07",
+    "identityEvidence": "Montesita classified the photograph as Cavall Pirinenc Català in the original Commons upload. Spain’s agricultural ministry confirms the breed and its regional population.",
+    "original": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Cavalls_prop_de_Font_Lletera_20210612.jpg",
+      "width": 1600,
+      "height": 1200
+    },
+    "photo": {
+      "title": "Cavall Pirinenc Català at Fontlletera",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cavalls_prop_de_Font_Lletera_20210612.jpg",
+      "photographer": "Montesita",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Displayed at a reduced size or cropped to fit.",
+      "alt": "An adult horse and a foal graze on a mountain slope near Fontlletera.",
+      "externalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Cavalls_prop_de_Font_Lletera_20210612.jpg/1280px-Cavalls_prop_de_Font_Lletera_20210612.jpg",
+      "variants": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Cavalls_prop_de_Font_Lletera_20210612.jpg/500px-Cavalls_prop_de_Font_Lletera_20210612.jpg",
+          "width": 500
+        }
+      ],
+      "width": 1280,
+      "height": 960,
+      "associatedBreed": "cavall-pirinenc-catala",
+      "sourceSha1": "d4fd34fd955272808a6042c4a66cb7981c267aff",
+      "evidence": [
+        {
+          "title": "Identified asset and rights",
+          "url": "https://commons.wikimedia.org/wiki/File:Cavalls_prop_de_Font_Lletera_20210612.jpg"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://www.mapa.gob.es/en/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/equino-caballar/cavall-pirinenc-catala"
+        }
+      ]
+    },
+    "verificationStatus": "verified",
+    "role": "primary"
+  },
+  {
+    "key": "hebridean",
+    "kind": "photograph",
+    "sourceName": "Biodiversity Heritage Library",
+    "verifiedOn": "2026-12-07",
+    "identityEvidence": "The original printed plate labels the pony as Hebridean. The book and its photographic plate were published in 1905. The photographer is unnamed.",
+    "original": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Hebridean_pony_1905.jpg",
+      "width": 1552,
+      "height": 1548
+    },
+    "photo": {
+      "title": "Hebridean Pony, 1905",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hebridean_pony_1905.jpg",
+      "photographer": "William Ridgeway, published source",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "attribution": "Photographer unrecorded. Shown from a digitized copy of the 1905 plate.",
+      "alt": "An archival black-and-white photograph of a dark, shaggy Hebridean pony.",
+      "externalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hebridean_pony_1905.jpg/1280px-Hebridean_pony_1905.jpg",
+      "variants": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hebridean_pony_1905.jpg/500px-Hebridean_pony_1905.jpg",
+          "width": 500
+        }
+      ],
+      "width": 1280,
+      "height": 1277,
+      "associatedBreed": "hebridean-pony",
+      "sourceSha1": "a7a6188bdfb9be59c20542c1e4f7aa15ab995073",
+      "fit": "contain",
+      "creditRole": "source",
+      "evidence": [
+        {
+          "title": "Identified asset and rights",
+          "url": "https://commons.wikimedia.org/wiki/File:Hebridean_pony_1905.jpg"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://www.biodiversitylibrary.org/page/19938655"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://archives.collections.ed.ac.uk/subjects/3649?page=5"
+        },
+        {
+          "title": "Digitized printed plate at the Biodiversity Heritage Library",
+          "url": "https://commons.wikimedia.org/wiki/File:The_origin_and_influence_of_the_thoroughbred_horse_(Page_21)_BHL19938655.jpg"
+        }
+      ]
+    },
+    "verificationStatus": "verified",
+    "role": "primary"
+  },
+  {
+    "key": "arab-barbe-profile",
+    "kind": "photograph",
+    "sourceName": "Wikimedia Commons",
+    "verifiedOn": "2026-12-07",
+    "identityEvidence": "The photographer labels her own image a chestnut Arabe-barbe photographed near Tozeur. This is a side profile from the established Arab-Barb population in Tunisia.",
+    "original": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Arabe-barbe_alezan%2C_Tozeur.jpg",
+      "width": 4000,
+      "height": 3000
+    },
+    "photo": {
+      "title": "Chestnut Arab-Barb near Tozeur",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arabe-barbe_alezan,_Tozeur.jpg",
+      "photographer": "Tsaag Valren",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Displayed at a reduced size or cropped to fit.",
+      "alt": "A chestnut Arab-Barb stands in profile near Tozeur, Tunisia.",
+      "externalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Arabe-barbe_alezan%2C_Tozeur.jpg/1280px-Arabe-barbe_alezan%2C_Tozeur.jpg",
+      "variants": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Arabe-barbe_alezan%2C_Tozeur.jpg/500px-Arabe-barbe_alezan%2C_Tozeur.jpg",
+          "width": 500
+        }
+      ],
+      "width": 1280,
+      "height": 960,
+      "associatedBreed": "l-arabe-barbe",
+      "sourceSha1": "b8dccb19cd32f8c616f99ab0c2ae6257d0e5c5bc",
+      "evidence": [
+        {
+          "title": "Identified asset and rights",
+          "url": "https://commons.wikimedia.org/wiki/File:Arabe-barbe_alezan,_Tozeur.jpg"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://commons.wikimedia.org/wiki/Category:Arab-Barb"
+        }
+      ]
+    },
+    "verificationStatus": "verified",
+    "role": "primary"
+  },
+  {
+    "key": "marismena",
+    "kind": "photograph",
+    "sourceName": "simonsimages on Flickr",
+    "verifiedOn": "2026-12-07",
+    "identityEvidence": "Agraria identifies the exact Flickr image as Marismeña. Spain’s biodiversity inventory identifies the mares and foals driven at the annual event as Marismeña.",
+    "original": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Saca_de_las_Yeguas_%2814587429275%29.jpg",
+      "width": 1600,
+      "height": 1212
+    },
+    "photo": {
+      "title": "Marismeña mares and foals at the Saca de las Yeguas",
+      "sourceUrl": "https://www.flickr.com/photos/simonsimages/14587429275/",
+      "photographer": "simonsimages",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "attribution": "Displayed at a reduced size or cropped to fit.",
+      "alt": "Marismeña mares and foals cross wet pasture during the Saca de las Yeguas.",
+      "externalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Saca_de_las_Yeguas_%2814587429275%29.jpg/1280px-Saca_de_las_Yeguas_%2814587429275%29.jpg",
+      "variants": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Saca_de_las_Yeguas_%2814587429275%29.jpg/500px-Saca_de_las_Yeguas_%2814587429275%29.jpg",
+          "width": 500
+        }
+      ],
+      "width": 1280,
+      "height": 970,
+      "associatedBreed": "marismena",
+      "sourceSha1": "8e502b5b528ae454e29b2b469bacedc5aa3b3b10",
+      "evidence": [
+        {
+          "title": "Identified asset and rights",
+          "url": "https://commons.wikimedia.org/wiki/File:Saca_de_las_Yeguas_(14587429275).jpg"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://www.flickr.com/photos/simonsimages/14587429275/"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://www.agraria.org/equini/marismena.htm"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/inventarios-nacionales/iect_marisma_de_donana_tcm30-164142.pdf#page=3"
+        }
+      ]
+    },
+    "verificationStatus": "verified",
+    "role": "primary"
+  },
+  {
+    "key": "moravian-richard",
+    "kind": "photograph",
+    "sourceName": "Wikimedia Commons",
+    "verifiedOn": "2026-12-07",
+    "identityEvidence": "The association’s stallion catalog and the breeder both identify Furioso XIV MT, also named Richard G, as a Moravian Warmblood.",
+    "original": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Furioso_XIV_MT-Richard%2C_G_h%C5%99ebec.jpg",
+      "width": 3720,
+      "height": 2332
+    },
+    "photo": {
+      "title": "Moravian Warmblood stallion Richard G",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Furioso_XIV_MT-Richard,_G_h%C5%99ebec.jpg",
+      "photographer": "Pavel Fric",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Displayed at a reduced size or cropped to fit.",
+      "alt": "The dark stallion Richard G is presented in profile in a riding arena.",
+      "externalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Furioso_XIV_MT-Richard%2C_G_h%C5%99ebec.jpg/1280px-Furioso_XIV_MT-Richard%2C_G_h%C5%99ebec.jpg",
+      "variants": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Furioso_XIV_MT-Richard%2C_G_h%C5%99ebec.jpg/500px-Furioso_XIV_MT-Richard%2C_G_h%C5%99ebec.jpg",
+          "width": 500
+        }
+      ],
+      "width": 1280,
+      "height": 802,
+      "associatedBreed": "moravsky-teplokrevnik",
+      "sourceSha1": "986dc9ebd65bd0d381534cadc2feb835a1c0202e",
+      "evidence": [
+        {
+          "title": "Identified asset and rights",
+          "url": "https://commons.wikimedia.org/wiki/File:Furioso_XIV_MT-Richard,_G_h%C5%99ebec.jpg"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://moravskyteplokrevnikdata.cz/wp-content/uploads/2024/08/katalog_plemennych_hrebcu_2024___zpravodaj_i_2024.pdf#page=10"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://lebedovskymlyn.cz/richard-g/"
+        }
+      ]
+    },
+    "verificationStatus": "verified",
+    "role": "primary"
+  },
+  {
+    "key": "moravian-kontana",
+    "kind": "photograph",
+    "sourceName": "Wikimedia Commons",
+    "verifiedOn": "2026-12-07",
+    "identityEvidence": "The photographer identifies Przedswit Kontana and the show signage names the breed. The 2022 Trenčín show report identifies her as a Moravian Warmblood.",
+    "original": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Przedswit_Kontana%2C_klisna%2C_hn%C4%9Bd%C3%A1_linie.jpg",
+      "width": 2048,
+      "height": 1366
+    },
+    "photo": {
+      "title": "Moravian Warmblood mare Przedswit Kontana",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Przedswit_Kontana,_klisna,_hn%C4%9Bd%C3%A1_linie.jpg",
+      "photographer": "Pavel Fric",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Displayed at a reduced size or cropped to fit.",
+      "alt": "The bay mare Przedswit Kontana is shown in hand in an arena.",
+      "externalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Przedswit_Kontana%2C_klisna%2C_hn%C4%9Bd%C3%A1_linie.jpg/1280px-Przedswit_Kontana%2C_klisna%2C_hn%C4%9Bd%C3%A1_linie.jpg",
+      "variants": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Przedswit_Kontana%2C_klisna%2C_hn%C4%9Bd%C3%A1_linie.jpg/500px-Przedswit_Kontana%2C_klisna%2C_hn%C4%9Bd%C3%A1_linie.jpg",
+          "width": 500
+        }
+      ],
+      "width": 1280,
+      "height": 854,
+      "associatedBreed": "moravsky-teplokrevnik",
+      "sourceSha1": "199ff420164987261006828fad35a9b6f06874f9",
+      "evidence": [
+        {
+          "title": "Identified asset and rights",
+          "url": "https://commons.wikimedia.org/wiki/File:Przedswit_Kontana,_klisna,_hn%C4%9Bd%C3%A1_linie.jpg"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://www.jezdci.cz/zpravy/przedswit-kontana-sampionkou-vystavy-kon-2022-v-trencine/"
+        }
+      ]
+    },
+    "verificationStatus": "verified",
+    "role": "gallery"
+  },
+  {
+    "key": "nordestino-caatinga",
+    "kind": "photograph",
+    "sourceName": "Wikimedia Commons",
+    "verifiedOn": "2026-12-07",
+    "identityEvidence": "The photographer’s original asset caption explicitly identifies this horse as Cavalo Nordestino in the caatinga.",
+    "original": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/CavaloNordestino_original_euzeli2.jpg",
+      "width": 1032,
+      "height": 774
+    },
+    "photo": {
+      "title": "Nordestino horse in the caatinga",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CavaloNordestino_original_euzeli2.jpg",
+      "photographer": "Euzeli Cipriano dos Santos Junior",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Displayed at a reduced size or cropped to fit.",
+      "alt": "A Nordestino horse stands in scrub vegetation in the caatinga.",
+      "externalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/CavaloNordestino_original_euzeli2.jpg",
+      "variants": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/CavaloNordestino_original_euzeli2.jpg/500px-CavaloNordestino_original_euzeli2.jpg",
+          "width": 500
+        }
+      ],
+      "width": 1032,
+      "height": 774,
+      "associatedBreed": "nordestino",
+      "sourceSha1": "13c854154bb8486cc742d7fe027f4ca6e6de4652",
+      "evidence": [
+        {
+          "title": "Identified asset and rights",
+          "url": "https://commons.wikimedia.org/wiki/File:CavaloNordestino_original_euzeli2.jpg"
+        }
+      ]
+    },
+    "verificationStatus": "verified",
+    "role": "primary"
+  },
+  {
+    "key": "nordestino-chestnut",
+    "kind": "photograph",
+    "sourceName": "Wikimedia Commons",
+    "verifiedOn": "2026-12-07",
+    "identityEvidence": "The photographer’s original asset caption identifies it as a Brazilian Crioulo Nordestino.",
+    "original": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cavalo_crioulo_nordestino_de_cor_castanha.jpg",
+      "width": 2902,
+      "height": 2228
+    },
+    "photo": {
+      "title": "Chestnut Crioulo Nordestino",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cavalo_crioulo_nordestino_de_cor_castanha.jpg",
+      "photographer": "Anthony Paul Couto Ferreira",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Displayed at a reduced size or cropped to fit.",
+      "alt": "A chestnut Crioulo Nordestino is held in profile.",
+      "externalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Cavalo_crioulo_nordestino_de_cor_castanha.jpg/1280px-Cavalo_crioulo_nordestino_de_cor_castanha.jpg",
+      "variants": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Cavalo_crioulo_nordestino_de_cor_castanha.jpg/500px-Cavalo_crioulo_nordestino_de_cor_castanha.jpg",
+          "width": 500
+        }
+      ],
+      "width": 1280,
+      "height": 983,
+      "associatedBreed": "nordestino",
+      "sourceSha1": "ba7512db3bc71523207a61f83cd7020f3189c58f",
+      "evidence": [
+        {
+          "title": "Identified asset and rights",
+          "url": "https://commons.wikimedia.org/wiki/File:Cavalo_crioulo_nordestino_de_cor_castanha.jpg"
+        }
+      ]
+    },
+    "verificationStatus": "verified",
+    "role": "gallery"
+  },
+  {
+    "key": "pantaneiro",
+    "kind": "photograph",
+    "sourceName": "Brazilian Ministry of Tourism",
+    "verifiedOn": "2026-12-07",
+    "identityEvidence": "The original Ministry of Tourism asset identifies Cavalo Pantaneiro at Corumbá. The breed association independently documents Pantaneiro as a registered breed.",
+    "original": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Flavio_Andr%C3%A9_Cavalo_Pantaneiro_Corumba_MS_%2840832644164%29.jpg",
+      "width": 5184,
+      "height": 3456
+    },
+    "photo": {
+      "title": "Pantaneiro horses near Corumbá",
+      "sourceUrl": "https://www.flickr.com/photos/mturdestinos/40832644164/",
+      "photographer": "Flávio André/MTur",
+      "license": "Public Domain Mark 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "attribution": "Credit specified by the Brazilian Ministry of Tourism. Displayed at a reduced size or cropped to fit.",
+      "alt": "Two Pantaneiro horses graze in shallow water near Corumbá.",
+      "externalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Flavio_Andr%C3%A9_Cavalo_Pantaneiro_Corumba_MS_%2840832644164%29.jpg/1280px-Flavio_Andr%C3%A9_Cavalo_Pantaneiro_Corumba_MS_%2840832644164%29.jpg",
+      "variants": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Flavio_Andr%C3%A9_Cavalo_Pantaneiro_Corumba_MS_%2840832644164%29.jpg/500px-Flavio_Andr%C3%A9_Cavalo_Pantaneiro_Corumba_MS_%2840832644164%29.jpg",
+          "width": 500
+        }
+      ],
+      "width": 1280,
+      "height": 853,
+      "associatedBreed": "pantaneiro",
+      "sourceSha1": "d7e9c8776f152b9584376536987111a977830cdf",
+      "evidence": [
+        {
+          "title": "Identified asset and rights",
+          "url": "https://commons.wikimedia.org/wiki/File:Flavio_Andr%C3%A9_Cavalo_Pantaneiro_Corumba_MS_(40832644164).jpg"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://www.flickr.com/photos/mturdestinos/40832644164/"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://www.flickr.com/people/mturdestinos/"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://abccp.com.br/"
+        }
+      ]
+    },
+    "verificationStatus": "verified",
+    "role": "primary"
+  },
+  {
+    "key": "sarcidano",
+    "kind": "photograph",
+    "sourceName": "Agenzia Laore Sardegna",
+    "verifiedOn": "2026-12-07",
+    "identityEvidence": "The Regione Autonoma della Sardegna biodiversity inventory explicitly identifies the photographed group as Cavallo del Sarcidano. The publishing agency applies CC BY 3.0 Italy unless an asset states otherwise. The page names no photographer or separate restriction.",
+    "original": {
+      "url": "https://www.biodiversitasardegna.it/laore/.galleries/img-risorse/cavallosarcidano01.jpg?__scale=w:1920,h:540,t:2,c:transparent",
+      "width": 1920,
+      "height": 540
+    },
+    "photo": {
+      "title": "Sarcidano horses at Foresta Burgos",
+      "sourceUrl": "https://www.biodiversitasardegna.it/laore/it/agrobiodiversita/repertorio-regionale/risorsa/Cavallo-del-Sarcidano/",
+      "photographer": "Agenzia Laore Sardegna",
+      "license": "CC BY 3.0 Italy",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/it/",
+      "attribution": "Source credit. No individual photographer is identified. Displayed at a reduced size.",
+      "alt": "Sarcidano horses walk together at Foresta Burgos in Sardinia.",
+      "externalUrl": "https://www.biodiversitasardegna.it/laore/.galleries/img-risorse/cavallosarcidano01.jpg?__scale=w:1920,h:540,t:2,c:transparent",
+      "width": 1920,
+      "height": 540,
+      "associatedBreed": "sarcidano",
+      "sourceSha1": "d76fb17746ae1485a7fb238a3b08df191cd43676",
+      "fit": "contain",
+      "creditRole": "source",
+      "evidence": [
+        {
+          "title": "Identified asset and rights",
+          "url": "https://www.biodiversitasardegna.it/laore/it/agrobiodiversita/repertorio-regionale/risorsa/Cavallo-del-Sarcidano/"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://www.biodiversitasardegna.it/laore/it/utilita/note-legali/"
+        }
+      ]
+    },
+    "verificationStatus": "verified",
+    "role": "primary"
+  },
+  {
+    "key": "deccani-kipling",
+    "kind": "historical illustration",
+    "sourceName": "Wikimedia Commons",
+    "verifiedOn": "2026-12-07",
+    "identityEvidence": "The 1891 book identifies the subject as a Deccan pony. This is a drawing and is displayed in the historical section.",
+    "original": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Deccani_pony_by_Kipling.jpg",
+      "width": 490,
+      "height": 415
+    },
+    "photo": {
+      "title": "A moneylender on a Deccan pony (1891 illustration)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deccani_pony_by_Kipling.jpg",
+      "photographer": "John Lockwood Kipling",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "attribution": "Displayed at a reduced size.",
+      "alt": "A historical ink drawing of a rider mounted on a small Deccan pony.",
+      "externalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Deccani_pony_by_Kipling.jpg",
+      "width": 490,
+      "height": 415,
+      "associatedBreed": "deccani",
+      "sourceSha1": "c3142420bc8e32cd02a17659e61b6e409b5acb99",
+      "fit": "contain",
+      "evidence": [
+        {
+          "title": "Identified asset and rights",
+          "url": "https://commons.wikimedia.org/wiki/File:Deccani_pony_by_Kipling.jpg"
+        },
+        {
+          "title": "Supporting identification or reuse evidence",
+          "url": "https://books.google.fr/books?id=nWYjAgAAQBAJ"
+        }
+      ]
+    },
+    "verificationStatus": "verified",
+    "role": "historical archive"
+  }
+]

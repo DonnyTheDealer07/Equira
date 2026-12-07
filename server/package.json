@@ -1,0 +1,22 @@
+{
+  "name": "@equira/server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "build": "node ../scripts/check-server-build.mjs",
+    "start": "node src/index.js",
+    "seed": "node src/scripts/seed.js",
+    "media:import": "node src/scripts/import-media.js",
+    "content:sync": "node src/scripts/sync-content.js"
+  },
+  "dependencies": {
+    "@equira/shared": "*",
+    "cors": "^2",
+    "express": "^5",
+    "express-rate-limit": "^8",
+    "helmet": "^8",
+    "mongoose": "^9",
+    "zod": "^4"
+  }
+}

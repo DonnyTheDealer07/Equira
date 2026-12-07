@@ -1,0 +1,11 @@
+# EQUIRA photography guidelines
+
+Use an original photograph of the exact catalog breed. Begin with the catalog slug, aliases, native name and country. Check the original photographer’s caption, a registry entry for an individual animal or an official conservation source. Where a catalog shares a region or a name with another breed, secure evidence for the photographed animal or herd. Keep the labelled fallback when an identification relies on appearance, location or a repost.
+
+Openverse and Commons categories locate candidates. Verify title, creator, original source, license and exact version at the original publication. For institutional sites, check the page and image for exceptions before applying a site-wide license. For public-domain material, retain dates and the source’s public-domain basis. Preserve the original title, license link, attribution and any change notice. Respect restrictions on adaptations, commercial reuse, embedding and redistribution.
+
+Publish the original host’s stable HTTPS rendition when its reuse terms and delivery support it. Validate content type, redirects, actual browser decoding and placement in EQUIRA. A permitted local copy is an option if remote rendering is unreliable and the license allows redistribution. Preserve the original file and credit evidence. Never use generated horse photography, remove a watermark, upscale a historical scan to meet a target or alter visible breed characteristics.
+
+Prefer a clear full-body profile or documentary photograph. Aim for about 1,920 px wide for the homepage hero and 1,200 px for the breed hero where the source supports it. Galleries benefit from distinct perspectives, movement or habitat images. Use a publisher’s compact renditions on cards, check position at mobile widths and contain a portrait or an archival plate when cropping would hide useful details. Below-the-fold photography should load lazily.
+
+Write alt text for what is visible and reserve empty alt text for decorative photographs. Place a historical drawing in the labelled archive section and retain its date and context. Record rejected and unresolved leads and keep the supporting rights evidence. [Coverage and decisions](IMAGE_COVERAGE.md) · [Media architecture](MEDIA_ARCHITECTURE.md)
