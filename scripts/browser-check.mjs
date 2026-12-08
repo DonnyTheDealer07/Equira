@@ -78,7 +78,10 @@ try {
   await desktop.getByRole('heading',{name:'Andalusian',exact:true,level:1}).waitFor()
   await contains(desktop.locator('.breed-stats'),'15.2 hh')
   await desktop.getByRole('heading',{name:'National breed record'}).waitFor()
-  await desktop.getByRole('link',{name:'Compare this breed'}).click()
+  const addAndalusian = desktop.getByRole('button',{name:'Add to comparison'})
+  await addAndalusian.click()
+  assert.equal(await desktop.getByRole('button',{name:'Remove from comparison'}).getAttribute('aria-pressed'), 'true')
+  await desktop.getByRole('link',{name:'View comparison (1)'}).click()
   await desktop.getByRole('combobox',{name:'Breed 2'}).selectOption('arabian')
   await desktop.getByRole('combobox',{name:'Breed 3'}).selectOption('nooitgedachter')
   await contains(desktop.locator('thead'), 'Nooitgedachter')
@@ -93,13 +96,64 @@ try {
   }
 
   await route(desktop, '/breeds/cob-normand', 'Cob normand')
-  const cobStats = desktop.locator('.breed-stats')
+  const cobStats = desktop.getByLabel('Documented measurements')
+  await contains(desktop.locator('.breed-stats'), '650 kg')
   for (const value of ['155–172 cm', '550–900 kg', '164 cm', '16.1 hh', '650 kg']) await contains(cobStats, value)
   assert.equal(await cobStats.getByText('164 cm', { exact: true }).count(), 2)
   assert.equal(await cobStats.getByText('650 kg', { exact: true }).count(), 2)
   assert.equal(await cobStats.getByText('Not documented').count(), 0)
   await cobStats.getByRole('link', {name:/selection programme/}).first().waitFor()
   await noOverflow(desktop)
+  const chapters = desktop.getByRole('navigation', { name: 'On this profile' })
+  const sourceLink = chapters.getByRole('link', { name: 'Sources' })
+  await sourceLink.focus()
+  await desktop.keyboard.press('Enter')
+  await desktop.waitForFunction(() => {
+    const heading = document.getElementById('sources')
+    const bar = document.querySelector('.profile-nav')
+    return document.location.hash === '#sources' && document.activeElement === heading &&
+      heading.getBoundingClientRect().top >= bar.getBoundingClientRect().bottom - 1 &&
+      heading.getBoundingClientRect().top < innerHeight / 2
+  })
+  await chapters.locator('a[href$="#sources"][aria-current="location"]').waitFor()
+  await desktop.reload()
+  await sourceLink.waitFor()
+  await desktop.waitForFunction(() => document.getElementById('sources')?.getBoundingClientRect().top < innerHeight / 2)
+
+  await route(desktop, '/breeds/friesian', 'Friesian')
+  const gallery = desktop.getByRole('figure', { name: 'Breed photographs' })
+  const thumbnails = gallery.getByRole('group', { name: 'Choose a photograph' })
+  const secondPhoto = thumbnails.getByRole('button', { name: /^View photograph 2:/ })
+  await gallery.getByRole('button', { name: 'Next photograph' }).click()
+  assert.equal(await secondPhoto.getAttribute('aria-pressed'), 'true')
+  await secondPhoto.press('ArrowLeft')
+  assert.equal(await thumbnails.getByRole('button', { name: /^View photograph 1:/ }).getAttribute('aria-pressed'), 'true')
+  const expand = gallery.getByRole('button', { name: 'Expand photograph' })
+  await expand.click()
+  const lightbox = desktop.getByRole('dialog', { name: /Breed photograph/ })
+  await lightbox.waitFor()
+  await desktop.waitForFunction(() => document.activeElement?.getAttribute('aria-label') === 'Close photograph')
+  await desktop.keyboard.press('Shift+Tab')
+  assert.ok(await lightbox.evaluate(dialog => dialog.contains(document.activeElement)))
+  await desktop.keyboard.press('ArrowRight')
+  assert.equal(await lightbox.getByRole('button', { name: /^View photograph 2:/ }).getAttribute('aria-pressed'), 'true')
+  await desktop.keyboard.press('Escape')
+  await lightbox.waitFor({ state: 'hidden' })
+  assert.ok(await expand.evaluate(button => document.activeElement === button))
+  await gallery.getByRole('link', { name: /attribution|retou|CC BY|Public domain/i }).first().waitFor()
+
+  await desktop.getByRole('button',{name:'Add to comparison'}).click()
+  await route(desktop, '/breeds/shire', 'Shire')
+  await desktop.getByRole('button',{name:'Add to comparison'}).click()
+  await route(desktop, '/breeds/arabian', 'Arabian')
+  assert.equal(await desktop.getByRole('button',{name:'Add to comparison'}).getAttribute('aria-disabled'), 'true')
+  assert.equal(await desktop.getByRole('link',{name:'View comparison (3)'}).getAttribute('href'), '/compare?breeds=andalusian,friesian,shire')
+  await route(desktop, '/breeds/welsh-pony#characteristics', 'Welsh Pony')
+  await desktop.getByText('Section B height rules by registry').waitFor()
+  await route(desktop, '/breeds/sa-boerperd#sources', 'SA Boerperd')
+  await desktop.locator('#sources').scrollIntoViewIfNeeded()
+  await desktop.getByRole('heading', { name: 'Related breeds' }).scrollIntoViewIfNeeded()
+  await desktop.getByText('A distinct South African registry with Cape Horse ancestry.').waitFor()
 
   await route(desktop, '/breeds', 'The Breed Library')
   await contains(desktop.locator('.results-count'), (breeds.length + ' breeds found'))
@@ -220,6 +274,9 @@ try {
   await fallback.route(/^https:\/\/(thumb|upload)\.wikimedia\.org\//, route => route.abort())
   await route(fallback, '/breeds/asturcon', 'Asturcón')
   await fallback.locator('.breed-hero').getByRole('img',{name:'Photograph unavailable'}).waitFor()
+  await fallback.unroute(/^https:\/\/(thumb|upload)\.wikimedia\.org\//)
+  await fallback.getByRole('button', { name: 'Retry photograph' }).click()
+  await fallback.waitForFunction(() => document.querySelector('.breed-hero img')?.naturalWidth > 0)
   await fallback.locator('.gallery figcaption a').first().waitFor()
   await fallback.close()
   const compact = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, deviceScaleFactor: 1 })
@@ -247,6 +304,16 @@ try {
   await notice.waitFor()
   offline = false
   await notice.waitFor({ state: 'hidden' })
+  await recovering.route(apiBase + '/breeds/arabian', route => route.fulfill({
+    status: 503, headers: { 'access-control-allow-origin': frontendOrigin },
+    json: { error: { message: 'Catalog temporarily unavailable.' }, mode: 'unavailable' },
+  }))
+  await recovering.goto(base + '/breeds/arabian')
+  const retryProfile = recovering.getByRole('button', { name: 'Try again' })
+  await retryProfile.waitFor()
+  await recovering.unroute(apiBase + '/breeds/arabian')
+  await retryProfile.click()
+  await recovering.getByRole('heading', { name: 'Arabian', level: 1, exact: true }).waitFor()
   assert.equal(recoveringError, undefined)
   await recovering.close()
   if (allBreeds) {
@@ -264,9 +331,10 @@ try {
           const stats = page.locator('.breed-stats > div')
           for (const [dimension, index] of [['height', 1], ['weight', 2]]) {
             const values = measurementRecords(breed, dimension)
-            if (values.length) assert.equal(await stats.nth(index).getByText('Not documented').count(), 0, breed.slug + ' ' + dimension)
+            assert.equal(await stats.nth(index).getByText('Not reliably documented.').count(), values.length ? 0 : 1,
+              breed.slug + ' ' + dimension)
           }
-          await page.locator('.breed-hero img, .breed-hero .photo-empty').waitFor()
+          await page.locator('.profile-gallery-stage > .photo img, .profile-gallery-stage > .photo-empty, .profile-gallery--empty > .photo-empty').waitFor()
         }
       } finally {
         await page.close()

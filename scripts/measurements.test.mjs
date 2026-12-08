@@ -33,6 +33,10 @@ test('legacy ranges and explicit means stay distinct and convert in both directi
   assert.deepEqual(formatMeasurement(average), { metric: '177.8 cm', secondary: '17.2 hh' })
   assert.deepEqual(formatMeasurement({ dimension: 'weight', kind: 'range', unit: 'lb', min: 900, max: 1100 }),
     { metric: '≈ 408.2–499 kg', secondary: '900–1100 lb' })
+  assert.deepEqual(formatMeasurement({ dimension: 'weight', kind: 'average', unit: 'kg', value: 450 }),
+    { metric: '450 kg', secondary: '≈ 992 lb' })
+  assert.deepEqual(formatMeasurement({ dimension: 'height', kind: 'range', unit: 'cm', min: 145, max: 166 }),
+    { metric: '145–166 cm', secondary: '≈ 14.1–16.1 hh' })
 })
 
 test('hands and inches match the displayed measurements and exclude standalone eligibility limits', () => {

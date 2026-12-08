@@ -1,0 +1,72 @@
+.profile-entry .profile-gallery { min-width: 0; margin: 0; padding: 0; }
+.profile-gallery-stage { position: relative; touch-action: pan-y pinch-zoom; }
+.profile-entry .profile-gallery-stage, .profile-entry .profile-gallery--empty {
+  background: var(--surface-muted);
+  border: var(--border-width) solid var(--border-subtle);
+}
+.profile-entry .profile-gallery-stage > .photo, .profile-entry .profile-gallery--empty > .photo { min-height: 0; aspect-ratio: 5 / 3; }
+.profile-entry .profile-gallery .photo img { position: absolute; inset: 0; }
+.profile-entry .profile-gallery-stage .profile-photo-contained img { object-fit: contain; }
+.profile-gallery-stage > .photo:not(.photo-empty) { animation: profile-photo-in var(--duration-image) var(--ease-standard); }
+@keyframes profile-photo-in { from { opacity: .84; } to { opacity: 1; } }
+.profile-gallery-expand, .profile-gallery-arrows button {
+  display: grid; place-items: center; min-width: var(--target-min); min-height: var(--target-min);
+  color: var(--text-inverse); background: var(--surface-brand);
+  border: var(--border-width) solid var(--border-on-dark);
+}
+.profile-gallery-expand:hover, .profile-gallery-arrows button:hover { background: var(--surface-editorial); }
+.profile-gallery-stage > .profile-gallery-expand {
+  position: absolute; inset: auto var(--space-3) var(--space-3) auto; --focus-ring: var(--focus-ring-inverse);
+}
+.profile-gallery-stage > .profile-gallery-expand:focus-visible { outline-offset: -4px; }
+.profile-entry .profile-gallery-controls {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin-top: var(--space-2);
+}
+.profile-gallery-thumbnails { display: flex; gap: var(--space-1); overflow-x: auto; max-width: 100%; }
+.profile-gallery-thumbnails button {
+  padding: .125rem; border: .125rem solid transparent; background: transparent;
+  min-width: var(--target-min); min-height: var(--target-min); position: relative;
+}
+.profile-gallery-thumbnails button[aria-pressed="true"] { border-color: var(--border-control); }
+.profile-gallery-thumbnails button:focus-visible { outline-offset: -2px; }
+.profile-gallery-thumbnails .photo { width: clamp(2.1rem, 5vw, 4rem); aspect-ratio: 4 / 3; min-height: 0; position: relative; }
+.profile-gallery-thumbnails .photo img { width: 100%; height: 100%; object-fit: cover; }
+.profile-thumbnail-position {
+  position: absolute; inset: auto auto .125rem .125rem; min-width: 1.15rem;
+  color: var(--text-inverse); background: var(--surface-brand); font-size: var(--type-eyebrow);
+}
+.profile-photo-retry {
+  min-height: var(--target-min); padding-inline: var(--space-3); border: var(--border-width) solid var(--border-control);
+  background: var(--surface-page); color: var(--text-link);
+}
+.profile-gallery-count { color: var(--text-muted); font-size: var(--type-caption); margin-inline-start: auto; white-space: nowrap; }
+.profile-gallery-arrows { display: flex; gap: var(--space-1); }
+.profile-gallery-arrows button { color: var(--text-link); background: transparent; border-color: var(--border-control); }
+.profile-gallery-arrows button:hover { background: var(--surface-muted); }
+.profile-gallery-credit { padding-block-start: var(--space-2); }
+.site-dialog--photograph {
+  --focus-ring: var(--focus-ring-inverse); --dialog-shade: .8;
+  background: var(--surface-dark); color: var(--text-inverse);
+  inset: 0; margin: auto; width: min(96vw, 75rem);
+  max-width: none; max-height: 95dvh; padding: clamp(var(--space-2), 2vw, var(--space-6));
+  border: var(--border-width) solid var(--border-on-dark);
+}
+.profile-lightbox-header { display: flex; gap: var(--space-3); align-items: center; justify-content: space-between; padding-block-end: var(--space-2); }
+.profile-lightbox-header h2 { font-size: var(--type-h3); }
+.profile-lightbox-header small { margin-inline-start: var(--space-3); font-family: var(--font-sans); }
+.profile-lightbox figure { margin: 0; }
+.profile-lightbox-image { touch-action: pan-y pinch-zoom; }
+.profile-lightbox-image .photo { aspect-ratio: auto; min-height: 8rem; height: min(66dvh, 46rem); background: var(--surface-dark); }
+.profile-lightbox-image .photo img { object-fit: contain; }
+.profile-lightbox .credit { color: var(--text-inverse-muted); }
+.profile-lightbox .profile-gallery-controls { justify-content: space-between; }
+.profile-lightbox .profile-gallery-arrows button { color: var(--text-inverse); border-color: var(--border-on-dark); }
+.profile-lightbox .profile-gallery-arrows button:hover { background: var(--surface-editorial); }
+.profile-lightbox .profile-gallery-thumbnails button[aria-pressed="true"] { border-color: var(--accent); }
+@media (max-width: 760px) {
+  .profile-entry .profile-gallery-stage > .photo, .profile-entry .profile-gallery--empty > .photo { aspect-ratio: 4 / 3; }
+}
+@media (forced-colors: active) {
+  .profile-gallery-thumbnails button[aria-pressed="true"] { border-color: Highlight; }
+  .profile-gallery-expand, .profile-gallery-arrows button { border-color: ButtonText; }
+}

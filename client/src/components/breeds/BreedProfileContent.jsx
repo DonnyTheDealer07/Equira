@@ -1,29 +1,62 @@
 import { Link } from 'react-router-dom'
-import { Eyebrow } from '../ui/Eyebrow.jsx'
-import { Sources } from '../ui/Sources.jsx'
-import { BreedResearch } from './BreedResearch.jsx'
+import { ArrowUpRight } from 'lucide-react'
+import { BreedFindings, BreedReferences, NationalRecord, Paragraphs } from './BreedResearch.jsx'
+import { BreedMeasurements } from './BreedMeasurements.jsx'
+import { TopicSources } from '../ui/Sources.jsx'
 
-export function BreedProfileContent({ breed }) {
-  const fields = [
-    ['History', breed.history], ['Physical characteristics', breed.physicalCharacteristics], ['Temperament', breed.temperament],
-    ['Historical uses', breed.historicalUses], ['Modern disciplines & uses', breed.commonUses.join(', ')], ['Coat colours & markings', [...breed.coatColours, ...breed.markings].join(', ')],
-    ['Grooming & care', breed.careRequirements], ['Exercise', breed.exerciseRequirements],
-    ['Health considerations', breed.healthConsiderations], ['Lifespan', breed.lifespan],
-  ].filter(([, value]) => value)
-  const hasResearch = breed.research?.some(finding => finding.status === 'documented' || finding.status === 'conflicting')
-  return <div className="article-layout">
-        <div className="article-body"><Eyebrow>Breed profile</Eyebrow><h2>Get to know the {breed.name}</h2>
-          {(hasResearch || breed.documentation?.national || !!breed.images.length) &&
-            <nav className="profile-links" aria-label="On this profile">
-              {hasResearch && <a href="#breed-research">Research</a>}
-              {breed.documentation?.national && <a href="#national-record">National record</a>}
-              {breed.images.length > 0 && <a href="#breed-photographs">Photographs</a>}
-            </nav>}
-          {fields.map(([label, value]) => <section key={label}><h3>{label}</h3>{value?.split(/\n\s*\n/).map((paragraph, index) => <p key={index}>{paragraph}</p>)}</section>)}
-          {!!breed.interestingFacts.length && <section><h3>Interesting facts</h3><ul>{breed.interestingFacts.map(fact => <li key={fact}>{fact}</li>)}</ul></section>}
-          <BreedResearch documentation={breed.documentation} findings={breed.research} />
-          {breed.lastReviewed && <p><small>Record updated <time dateTime={breed.lastReviewed}>{breed.lastReviewed}</time></small></p>}
-        </div>
-        <aside><Sources items={breed.sources} /><div className="sources care-link"><h3>Everyday horse care</h3><p>Care needs vary by age, health, workload and environment.</p><Link className="text-link" to="/care">Read the care guide</Link></div></aside>
+const coatLinks = {
+  bay: 'bay', 'dark bay': 'bay', black: 'black', chestnut: 'chestnut', grey: 'grey', gray: 'grey',
+  palomino: 'palomino', buckskin: 'buckskin', dun: 'dun', roan: 'roan', cremello: 'cream',
+  perlino: 'cream', pinto: 'pinto', piebald: 'pinto', skewbald: 'pinto', tobiano: 'pinto',
+}
+
+function CoatColours({ colours, markings }) {
+  return <>
+    {!!colours.length && <ul className="profile-coats" aria-label="Documented coat colours">
+      {colours.map(colour => {
+        const slug = coatLinks[colour.toLowerCase()]
+        return <li key={colour}>{slug ? <Link to={'/coat-colours?colour=' + slug}>{colour}</Link> : colour}</li>
+      })}
+    </ul>}
+    {!!markings.length && <p>{markings.join(' · ')}</p>}
+    <Link className="text-link" to={'/coat-colours' + (markings.length ? '?colour=white-markings' : '')}>
+      {markings.length ? 'Explore white markings' : 'Explore coat colours'} <ArrowUpRight size={15} aria-hidden="true" />
+    </Link>
+  </>
+}
+
+function SectionContent({ section, breed }) {
+  if (section.id === 'sources') return <BreedReferences section={section} reviewed={breed.lastReviewed} />
+  return <>
+    <Paragraphs items={section.paragraphs} />
+    {section.items?.length > 0 && <ul className={section.id === 'uses' ? 'profile-uses' : 'profile-facts'}>
+      {section.items.map(item => <li key={item}>{item}</li>)}</ul>}
+    {section.region && <div className="profile-distribution">
+      <h3>Reported distribution</h3>
+      <p>{section.region.names.join(', ')} ({section.region.year})</p>
+      <TopicSources items={[breed.documentation.national.source]} />
+    </div>}
+    {section.id === 'coats' && <CoatColours colours={section.colours} markings={section.markings} />}
+    {!!section.measurements?.length && <dl className="profile-measurements" aria-label="Documented measurements">
+      {section.measurements.map(dimension => <BreedMeasurements key={dimension} dimension={dimension} breed={breed} />)}
+    </dl>}
+    {section.national && <NationalRecord record={section.national} />}
+  </>
+}
+
+export function BreedProfileContent({ breed, sections }) {
+  const researchAnchor = sections.find(section => section.findings?.length)?.id
+  return <div className="profile-chapters">
+    {sections.map(section => <section key={section.id} className="profile-chapter"
+      aria-labelledby={section.id} data-reveal={section.id === 'sources' || section.id === 'history' ? '' : undefined}>
+      <h2 id={section.id} tabIndex={-1}>{section.title}</h2>
+      <div className="profile-chapter-content">
+        <SectionContent section={section} breed={breed} />
+        <BreedFindings items={section.findings ?? []} first={section.id === researchAnchor} />
+        {section.id === 'temperament' && !breed.temperament?.includes('individual') && <p className="profile-context">Temperament and behaviour vary by individual.</p>}
+        {section.id === 'health' && <p className="profile-context">A genetic predisposition indicates an increased likelihood. A veterinarian can advise on individual assessment and testing.</p>}
+        {section.id === 'care' && <p className="profile-context">For general guidance, see the <Link to="/care">everyday horse care guide</Link>.</p>}
       </div>
+    </section>)}
+  </div>
 }

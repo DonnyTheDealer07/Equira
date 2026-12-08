@@ -6,6 +6,11 @@ const rows = [
   ['Origin', breed => breed.originCountry], ['Type', breed => breed.breedType],
   ['Height', breed => <BreedMeasurements breed={breed} dimension="height" compact />],
   ['Weight', breed => <BreedMeasurements breed={breed} dimension="weight" compact />],
+  ['Lifespan', breed => breed.lifespan],
+  ['Conservation', breed => {
+    const record = breed.documentation?.national
+    return record?.risk ? record.risk + ' · ' + record.country + ' (FAO DAD-IS)' : null
+  }],
   ['Coat colours', breed => breed.coatColours.join(', ')],
   ['Common uses', breed => breed.commonUses.join(', ')], ['Physical characteristics', breed => breed.physicalCharacteristics],
   ['Temperament', breed => breed.temperament],

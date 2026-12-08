@@ -2,6 +2,7 @@ import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { breeds, staticRoutes } from '@equira/shared'
+import { breedSeo } from '@equira/shared/breed-seo'
 import { developmentPorts, readEnvFile } from '../scripts/dev-settings.mjs'
 
 const projectRoot = new URL('../', import.meta.url)
@@ -27,6 +28,40 @@ function publicSiteUrl(value) {
 }
 
 const xml = (value) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+const attribute = value => xml(value).replace(/"/g, '&quot;')
+function breedHtml(html, seo) {
+  const title = seo.title + ' | EQUIRA'
+  const tag = (property, content) => content ? '<meta property="' + property + '" content="' + attribute(content) + '" />' : ''
+  const head = [
+    seo.canonical && '<link rel="canonical" href="' + attribute(seo.canonical) + '" />',
+    tag('og:url', seo.canonical), tag('og:image', seo.image), tag('og:image:alt', seo.imageAlt),
+    '<script id="page-structured-data" type="application/ld+json">' + JSON.stringify(seo.structured).replace(/</g, '\\u003c') + '</script>',
+  ].filter(Boolean).join('\n    ')
+  return html.replace(/<title>[^<]*<\/title>/, () => '<title>' + xml(title) + '</title>')
+    .replace(/(name="description" content=")[^"]*/, (_, prefix) => prefix + attribute(seo.description))
+    .replace(/(property="og:title" content=")[^"]*/, (_, prefix) => prefix + attribute(title))
+    .replace(/(property="og:description" content=")[^"]*/, (_, prefix) => prefix + attribute(seo.description))
+    .replace('property="og:type" content="website"', 'property="og:type" content="article"')
+    .replace('</head>', () => '  ' + head + '\n  </head>')
+}
+
+function breedPages(site) {
+  return {
+    name: 'equira-breed-metadata',
+    apply: 'build',
+    generateBundle: {
+      order: 'post',
+      handler(_, bundle) {
+        const html = bundle['index.html']?.source
+        if (typeof html !== 'string') throw new Error('The breed metadata build requires the Vite HTML entry.')
+        for (const breed of breeds) {
+          this.emitFile({ type: 'asset', fileName: 'breeds/' + breed.slug + '.html', source: breedHtml(html, breedSeo(breed, site)) })
+        }
+      },
+    },
+  }
+}
+
 function siteIndex(site) {
   const base = new URL(site)
   const routes = [...staticRoutes, ...breeds.map(breed => '/breeds/' + breed.slug)]
@@ -65,7 +100,7 @@ export default defineConfig(({ mode, command }) => {
       'import.meta.env.VITE_API_URL': JSON.stringify(api),
       'import.meta.env.VITE_SITE_URL': JSON.stringify(site),
     },
-    plugins: [react(), ...(site ? [siteIndex(site)] : [])],
+    plugins: [react(), breedPages(site), ...(site ? [siteIndex(site)] : [])],
     server: ports ? {
       port: ports.frontendPort,
       fs: { allow: [clientRoot, new URL('shared/', projectRoot), new URL('node_modules/', projectRoot)].map(dir => fileURLToPath(dir)) },

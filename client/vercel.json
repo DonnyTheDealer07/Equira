@@ -3,10 +3,11 @@
   "installCommand": "npm ci --prefix .. --include=dev",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "cleanUrls": true,
   "rewrites": [
     {
       "source": "/((?!api(?:/|$)|assets(?:/|$)|images(?:/|$)|(?:[^/]+/)*\\.|[^?]*\\.[^/]+$).*)",
-      "destination": "/index.html"
+      "destination": "/"
     }
   ]
 }

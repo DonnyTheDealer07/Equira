@@ -6,6 +6,7 @@ import { directoryCard, discoverBreeds, discoveryFields, discoveryHeights } from
 import { appendPhotographs } from '@equira/shared/photos'
 import { preview } from '../config/env.js'
 import { ArticleModel, BreedModel, CoatModel, FactModel, HistoryModel, MediaModel } from '../models/index.js'
+import { withProfileResearch } from './profile-research.js'
 
 export class ApiError extends Error {
   constructor(status, message) {
@@ -60,7 +61,7 @@ export async function listBreeds(query) {
       return directoryCard({ ...breed, ...row }, preview ? images : appendPhotographs(images, supplementalPhotos(breed.slug)))
     }) }
   }
-  return { ...result, items: preview ? result.items : await lookupBreeds(slugs) }
+  return { ...result, items: preview ? result.items : await lookupBreeds(slugs, false) }
 }
 
 export async function facets() {
@@ -77,12 +78,13 @@ export async function breedOptions() {
     BreedModel.find().select('name slug -_id').sort({ name: 1, slug: 1 }).lean()
 }
 
-export async function lookupBreeds(slugs) {
+export async function lookupBreeds(slugs, includeResearch = true) {
   assertReady()
   const items = preview ? breeds.filter(breed => slugs.includes(breed.slug)) :
     await BreedModel.find({ slug: { $in: slugs } }).select(fields).lean()
   const bySlug = new Map(items.map(item => [item.slug, item]))
-  return [...new Set(slugs)].flatMap(slug => bySlug.get(slug) ?? []).map(withBreedDefaults)
+  const ordered = [...new Set(slugs)].flatMap(slug => bySlug.get(slug) ?? []).map(withBreedDefaults)
+  return includeResearch ? ordered.map(withProfileResearch) : ordered
 }
 
 export async function getBreed(slug) {
@@ -90,7 +92,7 @@ export async function getBreed(slug) {
   const item = preview ? breeds.find(item => item.slug === slug) : await BreedModel.findOne({ slug }).select(fields).lean()
   if (!item) throw new ApiError(404, 'Breed not found.')
   const illustrations = archiveIllustrations(slug)
-  return { ...withBreedDefaults(item), ...(illustrations.length ? { illustrations } : {}) }
+  return { ...withProfileResearch(withBreedDefaults(item)), ...(illustrations.length ? { illustrations } : {}) }
 }
 
 export async function listFacts(category) {

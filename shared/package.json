@@ -8,6 +8,7 @@
     "./photos": "./photos.js",
     "./measurements": "./measurements.js",
     "./directory": "./directory.js",
-    "./research": "./research.js"
+    "./research": "./research.js",
+    "./breed-seo": "./breed-seo.js"
   }
 }

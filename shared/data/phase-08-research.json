@@ -1,0 +1,4246 @@
+{
+  "akhal-teke": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Turkmenistan return",
+      "text": "The national record lists Turki, Turkmen, Turkmenian, and Turkoman as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Akhal-Tekinskaya (Turkmenistan)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/TKM/species/Horse/breeds/Akhal-Tekinskaya",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "andalusian": [
+    {
+      "id": "p8-pre-registration",
+      "field": "identity",
+      "title": "Registration of the Purebred Spanish Horse",
+      "text": "ANCCE records the Pura Raza Española in the PRE studbook. The organization issues identity documents through its main office in Seville and collaborating associations abroad.",
+      "sources": [
+        {
+          "publisher": "ANCCE",
+          "title": "PRE Stud Book",
+          "url": "https://www.ancce.es/en/content/pre-zuchtbuch",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "officialName",
+        "alternativeNames"
+      ]
+    },
+    {
+      "id": "p8-pre-selection",
+      "field": "performance",
+      "title": "Dressage traits in the breeding programme",
+      "text": "The breed programme uses performance tests and breeding assessments for dressage aptitude and conformation relevant to dressage.",
+      "sources": [
+        {
+          "publisher": "ANCCE",
+          "title": "Purebred Spanish Horse breeding programme",
+          "url": "https://www.ancce.es/en/breeding-program/introduction",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented"
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies racing, riding sport, tourism, animal-assisted therapy, draught work, transport, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Española (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Espa%C3%B1ola",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "andravida": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Greece",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Andravida (Greece)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GRC/species/Horse/breeds/Andravida",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "anglo-arabe": [
+    {
+      "id": "p8-anglo-arabe-foundation",
+      "field": "history",
+      "title": "Arabian and Thoroughbred ancestry",
+      "text": "France’s national report traces the Anglo-Arabe to Arabian and Thoroughbred stock and associates it with Limousin, Aquitaine and the southern Pyrenees.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Anglo-Arabe (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Anglo-Arabe",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "arabian",
+          "reason": "One of the two foundation breeds named in the French record."
+        },
+        {
+          "slug": "thoroughbred",
+          "reason": "One of the two foundation breeds named in the French record."
+        }
+      ],
+      "auditFields": [
+        "history",
+        "development",
+        "region"
+      ]
+    }
+  ],
+  "arabian": [
+    {
+      "id": "p8-aha-judging",
+      "field": "conformation",
+      "title": "How the Arabian head is judged",
+      "text": "The USEF conformation text reproduced by the association allows a straight profile and prefers a slight concavity below the eyes. It calls for a short muzzle with large nostrils and for widely set eyes.",
+      "sources": [
+        {
+          "publisher": "Arabian Horse Association",
+          "title": "Arabian horse conformation, USEF AR104",
+          "url": "https://www.arabianhorses.org/export/content.export/judges-stewards/js-docs/JS_NB_Conformation.pdf",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented"
+    }
+  ],
+  "ardennais": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the France return",
+      "text": "The national record lists Ardennes as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Ardennais (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Ardennais",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "asturcon": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Asturcón (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Asturc%C3%B3n",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "australian-pony": [
+    {
+      "id": "p8-australian-pony-studbook",
+      "field": "identity",
+      "title": "The Australian Pony register",
+      "text": "The Australian Pony Stud Book Society was established in 1931. The Australian Pony and Australian Riding Pony have distinct entries in its register system.",
+      "sources": [
+        {
+          "publisher": "Australian Pony Stud Book Society",
+          "title": "The studbook and its breeds",
+          "url": "https://apsb.asn.au/breeds/",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "officialName"
+      ]
+    }
+  ],
+  "auxois": [
+    {
+      "id": "p8-auxois-colours",
+      "field": "coat",
+      "title": "The colour profile in France",
+      "text": "France’s national description lists bay and roan as its usual colours, with dun or chestnut also reported. The record places the Auxois breeding area in Burgundy.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Auxois (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Auxois",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "coatColours",
+        "region"
+      ]
+    }
+  ],
+  "azteca": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Mexico",
+      "text": "The national return to FAO identifies animal-assisted therapy and working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Azteca (Mexico)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MEX/species/Horse/breeds/Azteca",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "baixadeiro": [
+    {
+      "id": "p8-baixadeiro-maranhao",
+      "field": "history",
+      "title": "The Maranhão population",
+      "text": "Brazil’s national record places the Baixadeiro in Maranhão in the northeast of the country and attributes its ancestry to Iberian Peninsula horses.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Baixadeiro (Brazil)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Baixadeiro",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "history",
+        "development",
+        "region"
+      ]
+    },
+    {
+      "id": "p8-baixadeiro-colours",
+      "field": "coat",
+      "title": "Colours in the Brazilian record",
+      "text": "The national report lists chestnut and describes both dappled and rose-grey coats in the population.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Baixadeiro (Brazil)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Baixadeiro",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented"
+    }
+  ],
+  "barbe": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Morocco return",
+      "text": "The national record lists Barb as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Barbe (Morocco)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MAR/species/Horse/breeds/Barbe",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "belgian-draft": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Belgium",
+      "text": "The national return to FAO identifies draught work among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cheval de Trait Belge (Belgium)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BEL/species/Horse/breeds/Cheval%20de%20Trait%20Belge",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "bhimthadi": [
+    {
+      "id": "p8-bhimthadi-register",
+      "field": "identity",
+      "title": "Recognition in Maharashtra",
+      "text": "India’s official register lists the Bhimthadi as a horse breed associated with Maharashtra. The 2024 Gazette lists it under the Bhimthadi name with registration number INDIA_HORSE_1100_BHIMTHADI_07008.",
+      "sources": [
+        {
+          "publisher": "ICAR National Bureau of Animal Genetic Resources",
+          "title": "Registered horse and pony breeds of India",
+          "url": "https://nbagr.res.in/horse-pony-donkey/",
+          "accessedOn": "2026-12-08"
+        },
+        {
+          "publisher": "Government of India",
+          "title": "Gazette notification listing registered breeds",
+          "url": "https://egazette.gov.in/WriteReadData/2024/259302.pdf#page=2",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "officialName",
+        "country",
+        "region",
+        "classification"
+      ]
+    }
+  ],
+  "bhotia-pony": [
+    {
+      "id": "p8-bhutia-study",
+      "field": "conformation",
+      "title": "The Himalayan comparison",
+      "text": "India’s national file places this population in Sikkim and Darjeeling and describes a narrower build than the Tibetan pony. A separate genetic survey included the Bhutia alongside four other Indian breeds.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Bhotia Pony (India)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Bhotia%20Pony",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        },
+        {
+          "publisher": "Journal of Animal Breeding and Genetics",
+          "title": "Genetic relationships of five Indian horse breeds using microsatellite markers",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22444405/",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "characteristics",
+        "region"
+      ]
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the India return",
+      "text": "The national record lists Bhutani, Bhutia Pony, and Bhutan Pony as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Bhotia Pony (India)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Bhotia%20Pony",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "breton": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the France return",
+      "text": "The national record lists Postier and Trait Breton as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Breton (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Breton",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "burguete": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Burguete (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Burguete",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "caballo-de-deporte-espanol": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Caballo de Deporte Español (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Caballo%20de%20Deporte%20Espa%C3%B1ol",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "caballo-de-las-retuertas": [
+    {
+      "id": "p8-retuertas-donana",
+      "field": "history",
+      "title": "The Doñana reserve population",
+      "text": "Spain’s agriculture ministry traces the present reserve population to a small founding group released in the 1970s. The Retuertas and the Marismeña share geographic origins in Doñana, where the Retuertas population became isolated within the scientific reserves.",
+      "sources": [
+        {
+          "publisher": "Spanish Ministry of Agriculture, Fisheries and Food",
+          "title": "Caballo de las Retuertas breed profile",
+          "url": "https://www.mapa.gob.es/en/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/equino-caballar/caballo-de-las-retuertas",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "marismena",
+          "reason": "Spain’s breed catalogue describes shared origins in Doñana."
+        }
+      ]
+    },
+    {
+      "id": "p8-retuertas-monitoring",
+      "field": "conservation",
+      "title": "Field monitoring in Doñana",
+      "text": "The Doñana Biological Station documents fieldwork to identify horses, follow the herd and collect health and demographic observations for its conservation programme.",
+      "sources": [
+        {
+          "publisher": "Doñana Biological Station, CSIC",
+          "title": "Conservation work with Caballo de las Retuertas",
+          "url": "https://www.ebd.csic.es/divulgacion/noticias/la-icts-donana-trabaja-con-el-caballo-de-las-retuertas-en-donana-para",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented"
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Caballo de las Retuertas (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Caballo%20de%20las%20Retuertas",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "caballo-de-monte-de-pais-vasco": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Caballo de Monte de País Vasco (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Caballo%20de%20Monte%20de%20Pa%C3%ADs%20Vasco",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cabalo-de-pura-raza-galega": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cabalo de Pura Raza Galega (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Cabalo%20de%20Pura%20Raza%20Galega",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "camargue": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in France",
+      "text": "The national return to FAO identifies riding sport, tourism, and working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Camargue (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Camargue",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "campeiro": [
+    {
+      "id": "p8-campeiro-highlands",
+      "field": "history",
+      "title": "A saddle horse of the southern highlands",
+      "text": "Brazil’s national record associates Campeiro with the uplands of Rio Grande do Sul and Santa Catarina in the araucaria forest region. It traces ancestry to Iberian horses and notes later Thoroughbred and Arabian contributions.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Campeiro (Brazil)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Campeiro",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "history",
+        "development",
+        "region"
+      ]
+    },
+    {
+      "id": "p8-campeiro-cattle",
+      "field": "uses",
+      "title": "Cattle work on horseback",
+      "text": "The Brazilian report describes the Campeiro as a saddle horse used for riding and for gathering and moving cattle.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Campeiro (Brazil)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Campeiro",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "commonUses"
+      ]
+    }
+  ],
+  "castillonnais": [
+    {
+      "id": "p8-castillonnais-ariege",
+      "field": "history",
+      "title": "Breeding in Ariège",
+      "text": "The French report locates breeding in mountain areas of Ariège and the former Midi-Pyrénées region. It describes local stock with contributions attributed to Iberian or Arabian horses.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Castillonnais (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Castillonnais",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "region",
+        "history",
+        "development"
+      ]
+    },
+    {
+      "id": "p8-castillonnais-pattern",
+      "field": "coat",
+      "title": "Pangaré markings",
+      "text": "The French report describes black pangaré and dark bay, with lighter shading around the muzzle and flanks.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Castillonnais (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Castillonnais",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "coatColours",
+        "markings"
+      ]
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in France",
+      "text": "The national return to FAO identifies working under saddle and carrying packs among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Castillonnais (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Castillonnais",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cavall-mallorqui": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cavall Mallorquí (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Cavall%20Mallorqu%C3%AD",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cavall-menorqui": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cavall Menorquí (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Cavall%20Menorqu%C3%AD",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cavall-pirinenc-catala": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cavall Pirinenc Català (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Cavall%20Pirinenc%20Catal%C3%A0",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cavallino-della-giara": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies vegetation management and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cavallino della Giara (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallino%20della%20Giara",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cavallino-di-monterufoli": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies working under saddle, herding livestock, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cavallino di Monterufoli (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallino%20di%20Monterufoli",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cavallo-agricolo-italiano-da-tiro-pesante-rapido": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies carrying packs among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cavallo Agricolo Italiano da Tiro Pesante Rapido (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Agricolo%20Italiano%20da%20Tiro%20Pesante%20Rapido",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cavallo-appenninico": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies working under saddle, herding livestock, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · cavallo Appenninico (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/cavallo%20Appenninico",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cavallo-bardigiano": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies animal-assisted therapy, working under saddle, and carrying packs among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cavallo Bardigiano (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Bardigiano",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cavallo-del-catria": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cavallo del Catria (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20del%20Catria",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cavallo-del-ventasso": [
+    {
+      "id": "p8-ventasso-heritage",
+      "field": "history",
+      "title": "The Mount Ventasso breeding area",
+      "text": "Italy’s biodiversity registry places the breed around Mount Ventasso in Reggio Emilia. It documents the use of Thoroughbred and Lipizzaner stallions in twentieth-century breeding and records the establishment of a local breeders’ association in 2003.",
+      "sources": [
+        {
+          "publisher": "CREA and Regione Emilia-Romagna",
+          "title": "Cavallo del Ventasso in the national biodiversity registry",
+          "url": "https://rica.crea.gov.it/APP/anb/risorsa-IT08tx00097960163",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "thoroughbred",
+          "reason": "English Thoroughbred stallions contributed to the recorded breeding history."
+        },
+        {
+          "slug": "lipizzaner",
+          "reason": "The national registry names a Lipizzaner stallion among the contributors."
+        }
+      ]
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cavallo del Ventasso (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20del%20Ventasso",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cavallo-maremmano": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies working under saddle and carrying packs among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cavallo Maremmano (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Maremmano",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cavallo-pentro": [
+    {
+      "id": "p8-pentro-phenotyping",
+      "field": "breeding",
+      "title": "National characterization work",
+      "text": "Italy’s agriculture ministry names the Cavallo Pentro among the breeds covered by ANAREAI’s characterization project. The programme records traits in local equine populations to support breeding and conservation work.",
+      "sources": [
+        {
+          "publisher": "Italian Ministry of Agriculture, Food Sovereignty and Forests",
+          "title": "Equine populations in the national animal biodiversity programme",
+          "url": "https://www.masaf.gov.it/flex/cm/pages/ServeAttachment.php/L/IT/D/1%252F6%252F6%252FD.3ae6787160317f845e70/P/BLOB%3AID%3D11903/E/pdf?mode=download#page=77",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "officialName"
+      ]
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies working under saddle, herding livestock, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cavallo Pentro (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Pentro",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cavallo-romano-della-maremma-laziale": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies working under saddle and carrying packs among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cavallo Romano della Maremma Laziale (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Romano%20della%20Maremma%20Laziale",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cavallo-siciliano": [
+    {
+      "id": "p8-siciliano-morphology",
+      "field": "coat",
+      "title": "Colours recorded in Sicily",
+      "text": "Italy’s national file identifies Sicily as the breed’s region and records bay, brown, black and grey coats.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cavallo Siciliano (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Siciliano",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "region",
+        "coatColours"
+      ]
+    }
+  ],
+  "ceskomoravsky-belgicky-kun": [
+    {
+      "id": "p8-bohemian-belgian",
+      "field": "history",
+      "title": "Local mares and Belgian stallions",
+      "text": "Czechia’s account traces the breed to locally bred mares and imported Belgian and Walloon stallions, with the main period of Belgian imports extending from roughly 1880 to 1930.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Ceskomoravsky belgicky kun (Czechia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Ceskomoravsky%20belgicky%20kun",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "belgian-draft",
+          "reason": "Czechia’s national record describes the contribution of imported Belgian stallions."
+        }
+      ]
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Czechia",
+      "text": "The national return to FAO identifies animal-assisted therapy among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Ceskomoravsky belgicky kun (Czechia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Ceskomoravsky%20belgicky%20kun",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Czechia return",
+      "text": "The national record lists Bohemian moravian belgien as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Ceskomoravsky belgicky kun (Czechia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Ceskomoravsky%20belgicky%20kun",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cesky-sportovni-pony": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Czechia return",
+      "text": "The national record lists Czech Riding Pony as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cesky sportovni pony (Czechia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Cesky%20sportovni%20pony",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cheval-corse": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in France",
+      "text": "The national return to FAO identifies working under saddle and carrying packs among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cheval Corse (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Cheval%20Corse",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cheval-de-race-auvergne": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in France",
+      "text": "The national return to FAO identifies carrying packs among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cheval de race Auvergne (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Cheval%20de%20race%20Auvergne",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the France return",
+      "text": "The national record lists Jument de Fay, Ragot du Béal, Lozero, Cantalou, Aumontois, and Ragot d’Auvergne as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cheval de race Auvergne (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Cheval%20de%20race%20Auvergne",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "cheval-du-vercors-de-barraquand": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in France",
+      "text": "The national return to FAO identifies carrying packs among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Cheval du Vercors de Barraquand (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Cheval%20du%20Vercors%20de%20Barraquand",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "chummarti": [
+    {
+      "id": "p8-chummarti-spiti",
+      "field": "conformation",
+      "title": "Himachal Pradesh and the Spiti comparison",
+      "text": "The Indian national report places Chummarti in Himachal Pradesh. It describes a lighter horse whose appearance resembles the Spiti.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Chummarti (India)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Chummarti",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "spiti-pony",
+          "reason": "The Indian national report compares the Chummarti’s build with the Spiti."
+        }
+      ],
+      "auditFields": [
+        "characteristics",
+        "region"
+      ]
+    }
+  ],
+  "clydesdale": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in United Kingdom",
+      "text": "The national return to FAO identifies draught work among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Clydesdale Horse (United Kingdom)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Clydesdale%20Horse",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "croatian-coldblood-horse": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Croatia",
+      "text": "The national return to FAO identifies carrying packs among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Croatian Coldblood horse (Croatia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HRV/species/Horse/breeds/Croatian%20Coldblood%20horse",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "croatian-posavina-horse": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Croatia",
+      "text": "The national return to FAO identifies carrying packs among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Croatian Posavina horse (Croatia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HRV/species/Horse/breeds/Croatian%20Posavina%20horse",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "dales-pony": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in United Kingdom",
+      "text": "The national return to FAO identifies carrying packs among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Dales Pony (United Kingdom)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Dales%20Pony",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "darkhad": [
+    {
+      "id": "p8-darkhad-mountains",
+      "field": "care",
+      "title": "Pasture in the northern mountains",
+      "text": "A Mongolian study associates Darkhad horses with cold taiga and high mountain pasture. It describes adaptation to that landscape as part of the population’s history.",
+      "sources": [
+        {
+          "publisher": "Journal of Animal Science and Technology",
+          "title": "Analysis of genetic diversity and structure of Mongolian horse using microsatellite markers",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890337/",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "environment"
+      ]
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Mongolia",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Darkhad (Mongolia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Darkhad",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "deccani": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the India return",
+      "text": "The national record lists Bhimthadi as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Deccani (India)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Deccani",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "den-jydske-hest": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Denmark return",
+      "text": "The national record lists The Jutland Horse as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Den Jydske Hest (Denmark)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/DNK/species/Horse/breeds/Den%20Jydske%20Hest",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "doelahest": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Norway",
+      "text": "The national return to FAO identifies animal-assisted therapy and vegetation management among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Doelahest (Norway)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NOR/species/Horse/breeds/Doelahest",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Norway return",
+      "text": "The national record lists Døle Draught and Gudbrandsdal as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Doelahest (Norway)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NOR/species/Horse/breeds/Doelahest",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "dosanko": [
+    {
+      "id": "p8-dosanko-hokkaido",
+      "field": "identity",
+      "title": "Distribution on Hokkaido",
+      "text": "Japan’s national description places the Dosanko chiefly along Hokkaido’s Pacific coast and identifies it as a Japanese native horse population.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Dosanko (Japan)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Dosanko",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "region",
+        "classification"
+      ]
+    }
+  ],
+  "dutch-warmblood": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Netherlands",
+      "text": "The national return to FAO identifies riding sport and working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · KWPN rijpaard (Netherlands)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NLD/species/Horse/breeds/KWPN%20rijpaard",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "falabella": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Argentina return",
+      "text": "The national record lists Miniature Horse, Toy Horse, and Argentine Dwarf as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Falabella Pony (Argentina)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ARG/species/Horse/breeds/Falabella%20Pony",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "franches-montagnes": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Switzerland",
+      "text": "The national return to FAO identifies animal-assisted therapy, working under saddle, carrying packs, vegetation management, and religious ceremonies among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Franches-Montagnes (Switzerland)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CHE/species/Horse/breeds/Franches-Montagnes",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "frederiksborgheste": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Denmark return",
+      "text": "The national record lists Frederiksborg as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Frederiksborgheste (Denmark)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/DNK/species/Horse/breeds/Frederiksborgheste",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "friesian": [
+    {
+      "id": "p8-kfps-assessment",
+      "field": "temperament",
+      "title": "Trainability in the breeding programme",
+      "text": "The KFPS programme evaluates willingness to work during aptitude testing. Assessors consider how readily the horse performs requested work and how it persists as the work continues.",
+      "sources": [
+        {
+          "publisher": "Koninklijk Friesch Paarden-Stamboek",
+          "title": "KFPS breeding programme",
+          "url": "https://kfps.nl/fokprogramma/",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "trainability"
+      ]
+    }
+  ],
+  "galshar": [
+    {
+      "id": "p8-galshar-steppe",
+      "field": "conformation",
+      "title": "Racing type in the eastern steppe",
+      "text": "The Mongolian report describes a relatively narrow body and associates the Galshar with eastern steppe racing. Khentii is recorded as its home province.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Galshar (Mongolia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Galshar",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "characteristics",
+        "region",
+        "disciplines"
+      ]
+    },
+    {
+      "id": "p8-galshar-ondorshil",
+      "field": "history",
+      "title": "A comparison with Ondorshil horses",
+      "text": "A Mongolian marker analysis found similarities between Galshar and the line it calls Undurshil. The result relates to the populations sampled in that study.",
+      "sources": [
+        {
+          "publisher": "Mongolian Journal of Agricultural Sciences",
+          "title": "Genetic diversity study of Mongolian horse breeds and lines",
+          "url": "https://mongoliajol.info/index.php/MJAS/article/download/1092/3873",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "ondorshil",
+          "reason": "The authors report similarities between the Galshar and Undurshil samples."
+        }
+      ]
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Mongolia",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Galshar (Mongolia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Galshar",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "garrano": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Portugal",
+      "text": "The national return to FAO identifies working under saddle, vegetation management, religious ceremonies, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Garrano (Portugal)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PRT/species/Horse/breeds/Garrano",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "gidran": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Hungary",
+      "text": "The national return to FAO identifies animal-assisted therapy among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Gidrán (Hungary)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HUN/species/Horse/breeds/Gidr%C3%A1n",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "gotlandruss": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Sweden return",
+      "text": "The national record lists Skogsbagge and Skogshåst as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Gotlandruss (Sweden)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/SWE/species/Horse/breeds/Gotlandruss",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "groninger-paard": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Netherlands",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Groninger Paard (Netherlands)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NLD/species/Horse/breeds/Groninger%20Paard",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "hackney": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the United Kingdom return",
+      "text": "The national record lists Hackney Horse as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Hackney (United Kingdom)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Hackney",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "haflinger": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies riding sport, animal-assisted therapy, working under saddle, carting, and carrying packs among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Haflinger (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Haflinger",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Italy return",
+      "text": "The national record lists Avelignese as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Haflinger (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Haflinger",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "hanoverian": [
+    {
+      "id": "p8-hanover-uses",
+      "field": "uses",
+      "title": "Discipline-specific selection",
+      "text": "The Hannoveraner Verband runs distinct selection programmes for dressage, show jumping and eventing. Its overall breeding goal is a horse suited to riding, with specialist selection for particular sports.",
+      "sources": [
+        {
+          "publisher": "Hannoveraner Verband",
+          "title": "Hanoverian breeding programmes",
+          "url": "https://www.hannoveraner.com/en/pferdezucht/breeding-programs/",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented"
+    }
+  ],
+  "hispano-arabe": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Hispano-Árabe (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Hispano-%C3%81rabe",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "hispano-breton": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Hispano-Bretón (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Hispano-Bret%C3%B3n",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Spain return",
+      "text": "The national record lists Breto Cerda as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Hispano-Bretón (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Hispano-Bret%C3%B3n",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "icelandic-horse": [
+    {
+      "id": "p8-feif-gaits",
+      "field": "performance",
+      "title": "How FEIF evaluates gait",
+      "text": "FEIF judges the rhythm and freedom of each gait. Its descriptions distinguish tölt and pace from walk, trot and canter, and its breeding standard accommodates both four- and five-gaited horses.",
+      "sources": [
+        {
+          "publisher": "International Federation of Icelandic Horse Associations",
+          "title": "The Icelandic horse",
+          "url": "https://www.feif.org/the-icelandic-horse/",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented"
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Iceland",
+      "text": "The national return to FAO identifies riding sport, tourism, animal-assisted therapy, and draught work among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Islenski Hesturinn (Iceland)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ISL/species/Horse/breeds/Islenski%20Hesturinn",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Iceland return",
+      "text": "The national record lists Islandic Horse and Iceland Toelter Horse as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Islenski Hesturinn (Iceland)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ISL/species/Horse/breeds/Islenski%20Hesturinn",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "irish-cob": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Ireland return",
+      "text": "The national record lists Cob as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Irish Cob (Ireland)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IRL/species/Horse/breeds/Irish%20Cob",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "irish-sport-horse": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Ireland return",
+      "text": "The national record lists Irish Crossbred and Irish Hunter as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Irish Sport Horse (Ireland)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IRL/species/Horse/breeds/Irish%20Sport%20Horse",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "jaca-navarra": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Jaca Navarra (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Jaca%20Navarra",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Spain return",
+      "text": "The national record lists Caballito de Andía de la Barranca, Caballito de Andía de las Améscoas, Caballo Navarro, Caballo Vasco-Navarro, and Poney Navarro as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Jaca Navarra (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Jaca%20Navarra",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "kachchhi-sindhi": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in India",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Kachchhi Sindhi (India)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Kachchhi%20Sindhi",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "kathiawari": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the India return",
+      "text": "The national record lists Kathi, Kutchi, and Cutchi as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Kathiawari (India)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Kathiawari",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "kisberi-felver": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Hungary",
+      "text": "The national return to FAO identifies animal-assisted therapy among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Kisbéri-Félvér (Hungary)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HUN/species/Horse/breeds/Kisb%C3%A9ri-F%C3%A9lv%C3%A9r",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "knabstrupper": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Denmark return",
+      "text": "The national record lists Dansk Knabstrupper Hest as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Knabstrupper (Denmark)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/DNK/species/Horse/breeds/Knabstrupper",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "konik-polski": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Poland",
+      "text": "The national return to FAO identifies animal-assisted therapy, working under saddle, and vegetation management among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Konik polski (Poland)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/POL/species/Horse/breeds/Konik%20polski",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Poland return",
+      "text": "The national record lists Panjepferd as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Konik polski (Poland)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/POL/species/Horse/breeds/Konik%20polski",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "lac-la-croix-indian-pony": [
+    {
+      "id": "p8-lac-la-croix-colours",
+      "field": "coat",
+      "title": "Dun varieties in the Canadian record",
+      "text": "Canada’s report describes several dun forms, including bay dun, red dun and grulla, among the most frequently recorded coats. It also describes other solid colours within the record’s scope.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Lac La Croix Indian Pony (Canada)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CAN/species/Horse/breeds/Lac%20La%20Croix%20Indian%20Pony",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented"
+    }
+  ],
+  "landais": [
+    {
+      "id": "p8-landais-coats",
+      "field": "coat",
+      "title": "French register colour description",
+      "text": "France’s record lists bay, black, brown and chestnut. Its morphology entry reports exclusion of grey and the piebald and skewbald patterns.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Landais (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Landais",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented"
+    }
+  ],
+  "losina": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Losina (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Losina",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Spain return",
+      "text": "The national record lists El caballo de Las Merindades as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Losina (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Losina",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "lusitano": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Portugal",
+      "text": "The national return to FAO identifies racing, riding sport, tourism, animal-assisted therapy, working under saddle, transport, carting, vegetation management, religious ceremonies, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Lusitano (Portugal)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PRT/species/Horse/breeds/Lusitano",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Portugal return",
+      "text": "The national record lists Lusitanian as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Lusitano (Portugal)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PRT/species/Horse/breeds/Lusitano",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "ma-opolski": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Poland return",
+      "text": "The national record lists Malopolski Horse as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Małopolski (Poland)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/POL/species/Horse/breeds/Ma%C5%82opolski",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "marajoara": [
+    {
+      "id": "p8-marajoara-island",
+      "field": "history",
+      "title": "Marajó Island",
+      "text": "Brazil’s report identifies Marajó, at the mouth of the Amazon, as the population’s home. It proposes Iberian ancestry, including possible Lusitano influence, and records use as a working horse in the island’s landscape.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Marajoara (Brazil)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Marajoara",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "puruca",
+          "reason": "Brazil’s national record identifies Marajoara ancestry for Puruca."
+        }
+      ],
+      "auditFields": [
+        "region",
+        "history",
+        "development",
+        "commonUses"
+      ]
+    },
+    {
+      "id": "p8-marajoara-build",
+      "field": "conformation",
+      "title": "The Brazilian morphology description",
+      "text": "The Brazilian national record describes a medium-sized, proportionate horse with visible muscle definition.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Marajoara (Brazil)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Marajoara",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented"
+    }
+  ],
+  "marismena": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Marismeña (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Marisme%C3%B1a",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "marwari": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in India",
+      "text": "The national return to FAO identifies draught work among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Marwari (India)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Marwari",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the India return",
+      "text": "The national record lists Mallani as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Marwari (India)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Marwari",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "merens": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in France",
+      "text": "The national return to FAO identifies working under saddle and carrying packs among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Mérens (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/M%C3%A9rens",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "misaki": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Japan return",
+      "text": "The national record lists Wild Horse as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Misaki (Japan)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Misaki",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "missouri-fox-trotter": [
+    {
+      "id": "p8-fox-ozarks",
+      "field": "history",
+      "title": "An Ozark riding horse",
+      "text": "The breed association traces the Fox Trotter to horses brought to the Ozarks by settlers. It records later contributions from American Saddlebred, Tennessee Walking Horse and Standardbred lines.",
+      "sources": [
+        {
+          "publisher": "Missouri Fox Trotting Horse Breed Association",
+          "title": "History of the breed",
+          "url": "https://mfthba.com/the-breed/history-of-the-breed/",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "american-saddlebred",
+          "reason": "The Fox Trotter association records Saddlebred influence."
+        },
+        {
+          "slug": "tennessee-walking-horse",
+          "reason": "Walking Horse lines contributed during the breed’s development."
+        },
+        {
+          "slug": "standardbred",
+          "reason": "The breed association documents later Standardbred influence."
+        }
+      ]
+    },
+    {
+      "id": "p8-fox-standard",
+      "field": "conformation",
+      "title": "The gait described by the studbook",
+      "text": "The breeding principles describe a medium-sized horse and a four-beat fox trot. The gait breaks up the timing of the diagonal pairs, and the studbook calls for a natural rhythm and economical movement.",
+      "sources": [
+        {
+          "publisher": "Missouri Fox Trotting Horse Breed Association",
+          "title": "Principles of the breed, December 2024",
+          "url": "https://mfthba.com/EU_Breeding_Principles/",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented"
+    }
+  ],
+  "miyako": [
+    {
+      "id": "p8-miyako-islands",
+      "field": "identity",
+      "title": "The Okinawa island population",
+      "text": "Japan’s report places the native Miyako population on Miyako Island in Okinawa Prefecture, in the Ryukyu island chain.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Miyako (Japan)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Miyako",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "region",
+        "classification"
+      ]
+    }
+  ],
+  "monchina": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Monchina (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Monchina",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "mongol-aduu": [
+    {
+      "id": "p8-mongol-tes",
+      "field": "history",
+      "title": "A comparison with Tes horses",
+      "text": "A study of Mongolian breeds and lines compared coat-colour genes and microsatellite markers. It found similarities between the Mongol and Tes groups in those samples.",
+      "sources": [
+        {
+          "publisher": "Mongolian Journal of Agricultural Sciences",
+          "title": "Genetic diversity study of Mongolian horse breeds and lines",
+          "url": "https://mongoliajol.info/index.php/MJAS/article/download/1092/3873",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "tes",
+          "reason": "The published marker comparison reports similarity between Mongol and Tes samples."
+        }
+      ]
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Mongolia",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Mongol Aduu (Mongolia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Mongol%20Aduu",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Mongolia return",
+      "text": "The national record lists China Pony, Mongolian Pony, and Mongolian as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Mongol Aduu (Mongolia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Mongol%20Aduu",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "murgese": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Murgese (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Murgese",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "murinsulaner-horse": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Croatia return",
+      "text": "The national record lists Mur Island, Mur insulan, Murinsulaner, and Medjimurski konj as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Murinsulaner horse (Croatia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HRV/species/Horse/breeds/Murinsulaner%20horse",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "mustang": [
+    {
+      "id": "p8-blm-2026-scope",
+      "field": "conservation",
+      "title": "How the BLM counts horses",
+      "text": "For 1 March 2026 the Bureau of Land Management estimated 61,523 free-roaming horses in its reporting area across ten western states. Its separate burro estimate is excluded here. The total describes horses in the managed area at that date.",
+      "sources": [
+        {
+          "publisher": "US Bureau of Land Management",
+          "title": "2026 estimated wild horse and burro populations",
+          "url": "https://www.blm.gov/sites/default/files/docs/2026-03/2026-Wild-Horse-and-Burro-Population-Estimates.pdf",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "population"
+      ]
+    }
+  ],
+  "myngad": [
+    {
+      "id": "p8-myngad-line",
+      "field": "identity",
+      "title": "The Myangad lineage",
+      "text": "A 2023 paper discusses Myangad as one of seven recognized Mongolian breeds or lineages. The authors sampled five other populations in their marker analysis.",
+      "sources": [
+        {
+          "publisher": "Journal of Animal Science and Technology",
+          "title": "Analysis of genetic diversity and structure of Mongolian horse using microsatellite markers",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890337/",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "alternativeNames",
+        "classification"
+      ]
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Mongolia",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Myngad (Mongolia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Myngad",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "napoletano": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Napoletano (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Napoletano",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "nederlands-trekpaard": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Netherlands return",
+      "text": "The national record lists Zeeuwse Paard and Belgisch trekpaard as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Nederlands Trekpaard (Netherlands)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NLD/species/Horse/breeds/Nederlands%20Trekpaard",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "noma": [
+    {
+      "id": "p8-noma-size-region",
+      "field": "conformation",
+      "title": "The small Shikoku horse",
+      "text": "Japan’s national report describes the Noma as the smallest of its native horse populations and places it in Ehime Prefecture on Shikoku.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Noma (Japan)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Noma",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "characteristics",
+        "region"
+      ]
+    }
+  ],
+  "noniusz": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Hungary",
+      "text": "The national return to FAO identifies animal-assisted therapy among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Nóniusz (Hungary)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HUN/species/Horse/breeds/N%C3%B3niusz",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "nooitgedachter": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in South Africa",
+      "text": "The national return to FAO identifies dressage, racing, riding sport, tourism, animal-assisted therapy, working under saddle, carting, and vegetation management among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Nooitgedacht Pony (South Africa)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/Nooitgedacht%20Pony",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "nordlandshest-lyngshest": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Norway",
+      "text": "The national return to FAO identifies animal-assisted therapy and vegetation management among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Nordlandshest lyngshest (Norway)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NOR/species/Horse/breeds/Nordlandshest%20lyngshest",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Norway return",
+      "text": "The national record lists Lyngshest as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Nordlandshest lyngshest (Norway)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NOR/species/Horse/breeds/Nordlandshest%20lyngshest",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "nordsvensk-brukshast": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Sweden return",
+      "text": "The national record lists North Swedish as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Nordsvensk Brukshäst (Sweden)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/SWE/species/Horse/breeds/Nordsvensk%20Bruksh%C3%A4st",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "noriker": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Austria",
+      "text": "The national return to FAO identifies animal-assisted therapy among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Noriker (Austria)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUT/species/Horse/breeds/Noriker",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Austria return",
+      "text": "The national record lists Norisches Kaltblut and Pinzgauer as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Noriker (Austria)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUT/species/Horse/breeds/Noriker",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "norsk-kaldblodstraver": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Norway",
+      "text": "The national return to FAO identifies vegetation management among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Norsk kaldblodstraver (Norway)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NOR/species/Horse/breeds/Norsk%20kaldblodstraver",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Norway return",
+      "text": "The national record lists Norwegian Heavy Trotter and Nordsvensk travare as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Norsk kaldblodstraver (Norway)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NOR/species/Horse/breeds/Norsk%20kaldblodstraver",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "norwegian-fjord-horse": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Norway",
+      "text": "The national return to FAO identifies riding sport, tourism, animal-assisted therapy, and vegetation management among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Fjordhest (Norway)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NOR/species/Horse/breeds/Fjordhest",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "oldenburg": [
+    {
+      "id": "p8-oldenburg-history",
+      "field": "history",
+      "title": "From regional carriage horses to a formal registry",
+      "text": "The Oldenburg Verband traces early breeding to the seventeenth-century court of Count Anton Günther. The horses served in harness, riding and schooling. Associations subsequently coordinated stallion licensing and pedigree records.",
+      "sources": [
+        {
+          "publisher": "Oldenburger Pferdezuchtverband",
+          "title": "Oldenburg breeding history",
+          "url": "https://oldenburger-pferde.com/en/about-us/history",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "cleveland-bay-horse",
+          "reason": "The Verband names Cleveland Bay stallions among the historical contributors."
+        },
+        {
+          "slug": "andalusian",
+          "reason": "The Verband names Andalusians among the horses used in early breeding."
+        }
+      ],
+      "milestones": [
+        {
+          "year": 1820,
+          "text": "The grand duchy held its first stallion licensing."
+        },
+        {
+          "year": 1891,
+          "text": "Eduard Lübben published the first Oldenburg mare register."
+        },
+        {
+          "year": 1897,
+          "text": "A horse breeding law led to separate North and South Oldenburg associations."
+        }
+      ]
+    },
+    {
+      "id": "p8-oldenburg-standard",
+      "field": "conformation",
+      "title": "Modern breeding goal",
+      "text": "The modern programme describes a riding and sport horse. Its selection criteria address correct limbs, a functional frame and the quality of basic gaits and jumping.",
+      "sources": [
+        {
+          "publisher": "Oldenburger Pferdezuchtverband",
+          "title": "Breeding programme for the Oldenburg horse",
+          "url": "https://oldenburger-pferde.com/upload/organisation/Zuchtprogramm_OL.pdf",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented"
+    }
+  ],
+  "ondorshil": [
+    {
+      "id": "p8-ondorshil-line",
+      "field": "identity",
+      "title": "The Undurshil line in research",
+      "text": "A Mongolian comparison published in 2024 includes this line under the spelling Undurshil and reports similarities with Galshar in the samples analysed.",
+      "sources": [
+        {
+          "publisher": "Mongolian Journal of Agricultural Sciences",
+          "title": "Genetic diversity study of Mongolian horse breeds and lines",
+          "url": "https://mongoliajol.info/index.php/MJAS/article/download/1092/3873",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "galshar",
+          "reason": "A Mongolian comparison reported genetic similarities between the samples."
+        }
+      ],
+      "auditFields": [
+        "alternativeNames"
+      ]
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Mongolia",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Ondorshil (Mongolia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Ondorshil",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "pantaneiro": [
+    {
+      "id": "p8-pantaneiro-wetland",
+      "field": "history",
+      "title": "Breeding in the Pantanal",
+      "text": "Brazil’s national account places the Pantaneiro in the Pantanal and describes Iberian ancestry with Arabian and Argentine Criollo contributions.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Pantaneiro (Brazil)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Pantaneiro",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "criollo",
+          "reason": "Brazil’s national description lists Argentine Criollo ancestry."
+        }
+      ],
+      "auditFields": [
+        "history",
+        "development",
+        "region"
+      ]
+    }
+  ],
+  "percheron": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in France",
+      "text": "The national return to FAO identifies draught work, transport, and carting among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Percheron (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Percheron",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "peruvian-paso": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Peru",
+      "text": "The national return to FAO identifies transport and carrying packs among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Peruano de Paso (Peru)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PER/species/Horse/breeds/Peruano%20de%20Paso",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Peru return",
+      "text": "The national record lists Costeño as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Peruano de Paso (Peru)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PER/species/Horse/breeds/Peruano%20de%20Paso",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "pindos": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Greece",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Pindos (Greece)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GRC/species/Horse/breeds/Pindos",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "piquira-ponei": [
+    {
+      "id": "p8-piquira-riding",
+      "field": "uses",
+      "title": "A small riding pony",
+      "text": "Brazil’s report lists riding and riding sport, including use by children. It characterizes the Piquira as a small gaited horse.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Piquira Pônei (Brazil)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Piquira%20P%C3%B4nei",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "commonUses",
+        "disciplines",
+        "characteristics"
+      ]
+    }
+  ],
+  "poitevin": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the France return",
+      "text": "The national record lists Poitou and Mulassier as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Poitevin (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Poitevin",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "ponei-da-terceira": [
+    {
+      "id": "p8-terceira-working-heritage",
+      "field": "history",
+      "title": "Work on Terceira",
+      "text": "Portugal’s cultural heritage inventory records the pony’s place in day-to-day work on Terceira. It describes a small animal with the proportions of a horse.",
+      "sources": [
+        {
+          "publisher": "Portuguese national inventory of intangible cultural heritage",
+          "title": "Pónei da Terceira",
+          "url": "https://matrizpci.patrimoniocultural.gov.pt/InventarioNacional/DetalheFicha/597?dirPesq=3",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "region",
+        "history",
+        "characteristics"
+      ]
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Portugal",
+      "text": "The national return to FAO identifies animal-assisted therapy, working under saddle, vegetation management, and religious ceremonies among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Ponei da Terceira (Portugal)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PRT/species/Horse/breeds/Ponei%20da%20Terceira",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "poney-francais-de-selle": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the France return",
+      "text": "The national record lists Saddlebred Pony as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Poney français de selle (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Poney%20fran%C3%A7ais%20de%20selle",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "pony-di-esperia": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies working under saddle, herding livestock, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Pony di Esperia (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Pony%20di%20Esperia",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "pottoka": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Pottoka (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Pottoka",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Spain return",
+      "text": "The national record lists Poney Vasco as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Pottoka (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Pottoka",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "puruca": [
+    {
+      "id": "p8-puruca-island",
+      "field": "history",
+      "title": "A smaller equine of Marajó",
+      "text": "The Brazilian record places the Puruca on Marajó and attributes its development to Shetland and Marajoara horses. It describes a small, muscular working animal used around the island’s fields.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Puruca (Brazil)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Puruca",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "marajoara",
+          "reason": "Marajoara is recorded as a founding contributor."
+        },
+        {
+          "slug": "shetland-pony",
+          "reason": "The national record identifies Shetland ancestry."
+        }
+      ],
+      "auditFields": [
+        "region",
+        "history",
+        "development",
+        "characteristics",
+        "commonUses"
+      ]
+    }
+  ],
+  "sa-boerperd": [
+    {
+      "id": "p8-boerperd-register",
+      "field": "history",
+      "title": "From breed society to closed studbook",
+      "text": "The breed society was founded at Memel. The present studbook gives breeders a way to track the lines behind horses used for both riding and showing.",
+      "sources": [
+        {
+          "publisher": "SA Stud Book",
+          "title": "SA Boerperd population report, 2018",
+          "url": "https://www.saboerperd.com/wp-content/uploads/2024/01/SA-Boerperd-Population-Report-2018.pdf",
+          "accessedOn": "2026-12-08"
+        },
+        {
+          "publisher": "South African Journal of Animal Science",
+          "title": "Performance trait analysis and genetic diversity of the SA Boerperd",
+          "url": "https://www.scielo.org.za/scielo.php?script=sci_arttext&pid=S0375-15892020000100011",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "milestones": [
+        {
+          "year": 1973,
+          "text": "The Boerperd Society of South Africa was established in Memel."
+        },
+        {
+          "year": 1998,
+          "text": "The SA Boerperd studbook closed to outside bloodlines."
+        }
+      ]
+    },
+    {
+      "id": "p8-boerperd-gaits",
+      "field": "performance",
+      "title": "Five-gaited show classes",
+      "text": "The five-gaited classes include the rack and slow gait alongside walk, trot and canter. A breed study also documents participation in show jumping and eventing.",
+      "sources": [
+        {
+          "publisher": "South African Journal of Animal Science",
+          "title": "Performance trait analysis and genetic diversity of the SA Boerperd",
+          "url": "https://www.scielo.org.za/scielo.php?script=sci_arttext&pid=S0375-15892020000100011",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ]
+    },
+    {
+      "id": "p8-cape-horse-links",
+      "field": "history",
+      "title": "The Cape Horse connection",
+      "text": "Marais treats the SA Boerperd, Cape Boerperd and Nooitgedacht as distinct breeds with historical links to the Cape Horse. The account describes different breeding histories for the three populations.",
+      "sources": [
+        {
+          "publisher": "Animal Genetic Resources Information",
+          "title": "H. C. Marais, Four Southern African horse breeds",
+          "url": "https://www.cambridge.org/core/journals/animal-genetic-resources-resources-genetiques-animales-recursos-geneticos-animales/article/abs/four-southern-african-horse-breeds/FE562A8A7B0782AEF1B31753EF7B64D9",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "kaapse-boerperd",
+          "reason": "A distinct South African registry with Cape Horse ancestry."
+        },
+        {
+          "slug": "nooitgedachter",
+          "reason": "Another South African breed with historical links to the Cape Horse."
+        }
+      ]
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in South Africa",
+      "text": "The national return to FAO identifies dressage, racing, riding sport, tourism, animal-assisted therapy, working under saddle, carting, and vegetation management among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · SA Boerperd (South Africa)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/SA%20Boerperd",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the South Africa return",
+      "text": "The national record lists Historiese boerperd and Kaapse Boerperd as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · SA Boerperd (South Africa)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/SA%20Boerperd",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "sa-miniature-horse": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in South Africa",
+      "text": "The national return to FAO identifies animal-assisted therapy, working under saddle, and vegetation management among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · SA Miniature Horse (South Africa)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/SA%20Miniature%20Horse",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "salernitano": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Salernitano (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Salernitano",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Italy return",
+      "text": "The national record lists Salernitana as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Salernitano (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Salernitano",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "sanfratellano": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Sanfratellano (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Sanfratellano",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "sarcidano": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Sarcidano (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Sarcidano",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "selle-francais": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the France return",
+      "text": "The national record lists Saddlebred as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Selle français (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Selle%20fran%C3%A7ais",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "shagya-arab": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Hungary",
+      "text": "The national return to FAO identifies animal-assisted therapy among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Shagya Arab (Hungary)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HUN/species/Horse/breeds/Shagya%20Arab",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "skyros-pony": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Greece",
+      "text": "The national return to FAO identifies animal-assisted therapy among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Skyros Pony (Greece)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GRC/species/Horse/breeds/Skyros%20Pony",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Greece return",
+      "text": "The national record lists Skyros and Pony as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Skyros Pony (Greece)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GRC/species/Horse/breeds/Skyros%20Pony",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "slaski": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Poland",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Śląski (Poland)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/POL/species/Horse/breeds/%C5%9Al%C4%85ski",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "slezsky-norik": [
+    {
+      "id": "p8-slezsky-region",
+      "field": "identity",
+      "title": "A Czech breeding area",
+      "text": "Czechia’s national file places the population in northern Moravia and the Orlické Mountains. Its classification describes the Czech population as locally adapted.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Slezsky norik (Czechia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Slezsky%20norik",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "region",
+        "classification"
+      ]
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Czechia",
+      "text": "The national return to FAO identifies animal-assisted therapy among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Slezsky norik (Czechia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Slezsky%20norik",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "sorraia": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Portugal",
+      "text": "The national return to FAO identifies animal-assisted therapy, working under saddle, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Sorraia (Portugal)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PRT/species/Horse/breeds/Sorraia",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "spiti-pony": [
+    {
+      "id": "p8-spiti-study",
+      "field": "history",
+      "title": "Spiti and Zaniskari in a genetic survey",
+      "text": "Spiti and Zaniskari were the nearest pair in an Indian microsatellite study comparing five breeds. That result reflects the samples and markers in that study.",
+      "sources": [
+        {
+          "publisher": "Journal of Animal Breeding and Genetics",
+          "title": "Genetic relationships of five Indian horse breeds using microsatellite markers",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22444405/",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "zaniskari-pony",
+          "reason": "The closest pair in a five-breed microsatellite comparison."
+        }
+      ]
+    }
+  ],
+  "starokladrubsky-kun": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Czechia",
+      "text": "The national return to FAO identifies religious ceremonies among the uses of this population.",
+      "auditFields": [
+        "commonUses"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Starokladrubsky kun (Czechia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Starokladrubsky%20kun",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Czechia return",
+      "text": "The national record lists Kladruby as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Starokladrubsky kun (Czechia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Starokladrubsky%20kun",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "suomenhevonen": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Finland",
+      "text": "The national return to FAO identifies animal-assisted therapy among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Suomenhevonen (Finland)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FIN/species/Horse/breeds/Suomenhevonen",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "svensk-ardennerhast": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the Sweden return",
+      "text": "The national record lists Ardennes horse as another name.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Svensk ardennerhäst (Sweden)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/SWE/species/Horse/breeds/Svensk%20ardennerh%C3%A4st",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "tes": [
+    {
+      "id": "p8-tes-mongol",
+      "field": "history",
+      "title": "Tes in Mongolian horse research",
+      "text": "The 2024 study distinguishes Tes as a breed and reports marker similarities with Mongol horses. The study concerns the sampled populations.",
+      "sources": [
+        {
+          "publisher": "Mongolian Journal of Agricultural Sciences",
+          "title": "Genetic diversity study of Mongolian horse breeds and lines",
+          "url": "https://mongoliajol.info/index.php/MJAS/article/download/1092/3873",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "mongol-aduu",
+          "reason": "The published marker comparison reports similarity between Mongol and Tes samples."
+        }
+      ]
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Mongolia",
+      "text": "The national return to FAO identifies working under saddle among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Tes (Mongolia)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Tes",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "thoroughbred": [
+    {
+      "id": "p8-american-stud-book",
+      "field": "breeding",
+      "title": "Registration in The American Stud Book",
+      "text": "The Jockey Club requires parentage verification and a pedigree tracing through recognized Thoroughbred studbooks. Its eligibility rules also specify live mating for registered foals.",
+      "sources": [
+        {
+          "publisher": "The Jockey Club",
+          "title": "Principal rules and requirements of The American Stud Book, section V",
+          "url": "https://www.registry.jockeyclub.com/RegistryIncludes/pdfs/rule_book.pdf",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "officialName"
+      ]
+    }
+  ],
+  "tokara-pony": [
+    {
+      "id": "p8-tokara-colours",
+      "field": "coat",
+      "title": "Coat and distribution in the Japanese report",
+      "text": "The Japanese return describes a usually dark-brown coat with a darker mane and tail and associates the population with the Tokara Islands in Kagoshima.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Tokara Pony (Japan)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Tokara%20Pony",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "coatColours",
+        "region"
+      ]
+    }
+  ],
+  "tolfetano": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Italy",
+      "text": "The national return to FAO identifies working under saddle and carrying packs among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Tolfetano (Italy)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Tolfetano",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "trait-du-nord": [
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the France return",
+      "text": "The national record lists Northern Ardennais and Northern Ardennes as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Trait du nord (France)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Trait%20du%20nord",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "trotador-espanol": [
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in Spain",
+      "text": "The national return to FAO identifies animal-assisted therapy, vegetation management, and fire prevention among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Trotador Español (Spain)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Trotador%20Espa%C3%B1ol",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "vlaamperd": [
+    {
+      "id": "p8-vlaamperd-foundation",
+      "field": "history",
+      "title": "The harness foundation",
+      "text": "South Africa’s national record describes a base of imported Dutch Friesian draught horses, with contributions from Cape Harness horses, Hackneys and Thoroughbreds.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Vlaamperd (South Africa)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/Vlaamperd",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "hackney",
+          "reason": "Hackney ancestry appears in South Africa’s description of Vlaamperd development."
+        },
+        {
+          "slug": "thoroughbred",
+          "reason": "South Africa’s national file lists Thoroughbred influence."
+        }
+      ]
+    },
+    {
+      "id": "p8-vlaamperd-coat",
+      "field": "coat",
+      "title": "Coat described in the national file",
+      "text": "The South African morphology record reports a black coat.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Vlaamperd (South Africa)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/Vlaamperd",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented"
+    },
+    {
+      "id": "p8-dadis-uses",
+      "field": "uses",
+      "title": "Uses recorded in South Africa",
+      "text": "The national return to FAO identifies animal-assisted therapy, working under saddle, and vegetation management among the uses of this population.",
+      "auditFields": [
+        "commonUses",
+        "disciplines"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Vlaamperd (South Africa)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/Vlaamperd",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "p8-dadis-names",
+      "field": "identity",
+      "title": "Names in the South Africa return",
+      "text": "The national record lists SA Vlamperd, Flemish horse, and Flamand as other names.",
+      "auditFields": [
+        "alternativeNames"
+      ],
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Vlaamperd (South Africa)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/Vlaamperd",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "status": "documented",
+      "checkedOn": "2026-12-08"
+    }
+  ],
+  "welsh-pony": [
+    {
+      "id": "p8-welsh-studbook",
+      "field": "history",
+      "title": "The Welsh studbook",
+      "text": "The society formed in 1901 to establish and maintain breed records. Section B developed around riding-pony type, while the Welsh Mountain Pony, Pony of Cob Type and Welsh Cob occupy separate sections.",
+      "sources": [
+        {
+          "publisher": "Welsh Pony and Cob Society",
+          "title": "History of the Welsh Pony and Cob Society",
+          "url": "https://www.wpcs.uk.com/history",
+          "accessedOn": "2026-12-08"
+        },
+        {
+          "publisher": "Welsh Pony and Cob Society",
+          "title": "The Welsh breed descriptions",
+          "url": "https://www.wpcs.uk.com/the-welsh-breed-descriptions",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented"
+    },
+    {
+      "id": "p8-welsh-b-limits",
+      "field": "height",
+      "title": "Section B height rules by registry",
+      "text": "The British society sets a Section B maximum of 13.2 hands. The US society uses a 14.2-hand threshold. These limits apply in their own registries.",
+      "sources": [
+        {
+          "publisher": "Welsh Pony and Cob Society",
+          "title": "The Welsh breed descriptions",
+          "url": "https://www.wpcs.uk.com/the-welsh-breed-descriptions",
+          "accessedOn": "2026-12-08"
+        },
+        {
+          "publisher": "Welsh Pony and Cob Society of America",
+          "title": "About our breed",
+          "url": "https://wpcsa.org/start/about-our-breed/",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "conflicting"
+    }
+  ],
+  "yonaguni": [
+    {
+      "id": "p8-yonaguni-distribution",
+      "field": "identity",
+      "title": "The Yonaguni island population",
+      "text": "Japan’s national account names Yonaguni Island in Okinawa Prefecture as the home of this indigenous horse.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Yonaguni (Japan)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Yonaguni",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "auditFields": [
+        "region",
+        "classification"
+      ]
+    }
+  ],
+  "zaniskari-pony": [
+    {
+      "id": "p8-zaniskari-ladakh",
+      "field": "identity",
+      "title": "A Ladakh pony in national and research records",
+      "text": "India’s DAD-IS record associates the breed with Leh in Ladakh. It appears as Zanskari in the microsatellite study, where the Spiti was its closest sampled breed.",
+      "sources": [
+        {
+          "title": "FAO DAD-IS · Zaniskari Pony (India)",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Zaniskari%20Pony",
+          "publisher": "FAO DAD-IS",
+          "accessedOn": "2026-12-08"
+        },
+        {
+          "publisher": "Journal of Animal Breeding and Genetics",
+          "title": "Genetic relationships of five Indian horse breeds using microsatellite markers",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22444405/",
+          "accessedOn": "2026-12-08"
+        }
+      ],
+      "checkedOn": "2026-12-08",
+      "status": "documented",
+      "related": [
+        {
+          "slug": "spiti-pony",
+          "reason": "The closest pair in a five-breed microsatellite comparison."
+        }
+      ],
+      "auditFields": [
+        "region",
+        "alternativeNames"
+      ]
+    }
+  ]
+}

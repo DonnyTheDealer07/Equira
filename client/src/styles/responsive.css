@@ -16,23 +16,20 @@
     min-block-size: min(calc(100svh - var(--site-header-height)), 35rem);
   }
   .section-heading { align-items: flex-start; flex-direction: column; }
-  .split-feature, .day-card, .breed-hero-grid, .article-layout, .anatomy-workspace { grid-template-columns: minmax(0, 1fr); }
+  .split-feature, .day-card, .article-layout, .anatomy-workspace { grid-template-columns: minmax(0, 1fr); }
   .split-feature > .photo { min-height: 17rem; max-height: 23rem; }
   .split-copy { padding: var(--space-10) var(--gutter); }
   .day-card > .photo { min-height: 0; }
   .guide-grid { grid-template-columns: 1fr; }
   .fact-inner, .featured-fact { grid-template-columns: auto minmax(0, 1fr); }
   .fact-inner > .button, .featured-fact > .button { grid-column: 2; }
-  .breed-hero-copy { padding-inline-end: 0; }
-  .breed-hero-grid .photo { min-height: 16rem; }
   .article-hero .photo { aspect-ratio: var(--aspect-article-compact); }
 }
 @media (max-width: 540px) {
   .hero-credit { max-width: 45%; text-align: right; }
   .card-grid, .coat-layout { grid-template-columns: minmax(0, 1fr); }
   .coat-choices { grid-template-columns: repeat(2,minmax(0,1fr)); }
-  .compare-pickers, .breed-stats { grid-template-columns: minmax(0, 1fr); }
-  .breed-stats > div { border-inline-end: 0; border-block-end: var(--border-width) solid var(--border-subtle); }
+  .compare-pickers { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }

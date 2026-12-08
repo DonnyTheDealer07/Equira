@@ -1,9 +1,12 @@
 import { Schema, model } from 'mongoose'
 import { measurementBases, measurementKinds, validMeasurement } from '@equira/shared/measurements'
-import { researchFields, researchStatuses, validReviewDate, validSource } from '@equira/shared/research'
+import { auditFields, researchFields, researchStatuses, validReviewDate, validSource } from '@equira/shared/research'
 
 const embedded = { _id: false }
-const source = new Schema({ title: { type: String, required: true }, url: { type: String, required: true } }, embedded)
+const source = new Schema({
+  title: { type: String, required: true }, url: { type: String, required: true }, publisher: String,
+  accessedOn: { type: String, validate: validReviewDate },
+}, embedded)
 const range = new Schema({ min: Number, max: Number, unit: String, mean: Number, kind: String }, embedded)
 const reviewedDate = { type: String, required: true, validate: validReviewDate }
 const measurement = new Schema({
@@ -18,7 +21,11 @@ const researchFinding = new Schema({
   id: { type: String, required: true }, field: { type: String, required: true, enum: researchFields },
   title: { type: String, required: true }, status: { type: String, required: true, enum: researchStatuses },
   text: { type: String, required: true }, checkedOn: reviewedDate,
-  sources: { type: [source], validate: (items) => items.length > 0 && items.every(validSource) },
+  sources: { type: [source], validate: items => items.length > 0 && items.every(validSource) &&
+    new Set(items.map(item => item.url)).size === items.length },
+  auditFields: { type: [{ type: String, enum: auditFields }], default: undefined },
+  related: { type: [new Schema({ slug: String, reason: String }, embedded)], default: undefined },
+  milestones: { type: [new Schema({ year: Number, text: String }, embedded)], default: undefined },
 }, embedded)
 const population = new Schema({ year: Number, min: Number, max: Number, method: String, reliability: String }, embedded)
 const nationalRecord = new Schema({

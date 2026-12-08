@@ -1,0 +1,2361 @@
+{
+  "batches": [
+    {
+      "batch": 1,
+      "entries": [
+        {
+          "slug": "akhal-teke",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/TKM/species/Horse/breeds/Akhal-Tekinskaya",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "f6e6ccd89387c582cf6b92e7c67976aa538e0d70bbb3079e022ea31d1441054b",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "american-paint-horse",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/DEU/species/Horse/breeds/American%20Paint%20Horse",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "be2fb3346138098c105623890bcdca6913903159d501650aa462e7dc72c57bac",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "american-quarter-horse",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/DEU/species/Horse/breeds/American%20Quarter%20Horse",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "efbc8a7776b1c0a2ff2ce3952adc7c8d5debab536818f7711c9f83e1f40e059e",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "american-saddlebred",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CAN/species/Horse/breeds/American%20Saddlebred",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c5a9ef713bf583e7643d76a8374f08598e52c35b5d4601a44af62ede853ff82d",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "andalusian",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Espa%C3%B1ola",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "34333706709c51a5aa21602afb7c7f7edce7f1c7d8cc2e0f074d8fe87edb4418",
+          "findingIds": [
+            "p8-pre-registration",
+            "p8-pre-selection",
+            "p8-dadis-uses"
+          ],
+          "complementarySources": [
+            "https://www.ancce.es/en/content/pre-zuchtbuch",
+            "https://www.ancce.es/en/breeding-program/introduction"
+          ]
+        },
+        {
+          "slug": "andravida",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GRC/species/Horse/breeds/Andravida",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "258d1724fab20aa6c498d6993c6c25f0eda72ac9cde1bb7409ed38f25c8ab724",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "anglo-arabe",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Anglo-Arabe",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "1198a2c93633c6a8edafb2218f9d0d4c63dc86f2e4afb6baba8e87e8306e9675",
+          "findingIds": [
+            "p8-anglo-arabe-foundation"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Anglo-Arabe"
+          ]
+        },
+        {
+          "slug": "appaloosa",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CAN/species/Horse/breeds/Appaloosa",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "e097951d50182c43ba3c05022be44d2828891ab7681890fda970ca2382884e9f",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "aqps",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/AQPS",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "d128ed1de020cc4e254a42abf9c7295654b908b47a0be9ee60f45a5b140a9792",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "arabian",
+          "status": "no national source",
+          "findingIds": [
+            "p8-aha-judging"
+          ],
+          "complementarySources": [
+            "https://www.arabianhorses.org/export/content.export/judges-stewards/js-docs/JS_NB_Conformation.pdf"
+          ]
+        },
+        {
+          "slug": "ardennais",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Ardennais",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "f26ca10fd2ae476d23321399814499618117a48cb0a036b913164a430b096b1f",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "asturcon",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Asturc%C3%B3n",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "d4ff3d296b125719983d458c5feb265dc7140b7e2c5bedce57c373597baed113",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "australian-draught-horse",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Australian%20Draught%20Horse",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "582efb94f796ba4ffd3175e1093acd17939962220bd34358bdcabdf0bc336ec2",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "australian-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Australian%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "44f54e88827cee4be3df26c44f4bd9b2c3e415f69d4f728d5e60595a8e516dcc",
+          "findingIds": [
+            "p8-australian-pony-studbook"
+          ],
+          "complementarySources": [
+            "https://apsb.asn.au/breeds/"
+          ]
+        },
+        {
+          "slug": "australian-stock-horse",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Australian%20Stockhorse",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "48adc842875829fe7c7d47524a49673ebf5260579c105e8981b59f21ceb83124",
+          "findingIds": [],
+          "complementarySources": []
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "entries": [
+        {
+          "slug": "australian-waler",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Australian%20Waler",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "bfc14474e5a14bf353322ef687db74f0536f01f114af4d47ee9cea3967e0c392",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "auxois",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Auxois",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "bd9833986b6e46bf9bd9bd5cdfd22da2e0a930d0397b3516da563c3363cbd8d8",
+          "findingIds": [
+            "p8-auxois-colours"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Auxois"
+          ]
+        },
+        {
+          "slug": "azteca",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MEX/species/Horse/breeds/Azteca",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "49263641b290c0d50512b2d39874dad974e2a3898233e5e06dec46671487e796",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "baixadeiro",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Baixadeiro",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "65104b15a58181a0212cd69a6b4e77dc3f3d7a5e63d26c23e5f4b952e8bdb5c2",
+          "findingIds": [
+            "p8-baixadeiro-maranhao",
+            "p8-baixadeiro-colours"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Baixadeiro"
+          ]
+        },
+        {
+          "slug": "barbe",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MAR/species/Horse/breeds/Barbe",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "843a89e421c5c07c22f4ad18abdab8beec31cfac0fdfb54abe29ee8ff036c8c2",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "basuto-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/LSO/species/Horse/breeds/Basotho%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c7af91a3ea34e4d739538939f5842f9d635bfd49b60745ad1065158fbd8969fc",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "belgian-draft",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BEL/species/Horse/breeds/Cheval%20de%20Trait%20Belge",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "aa5d9adc61d541c20c91513219c367fd467c9e7de2f1543aa50769cf9c7d9fc5",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "bhimthadi",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Bhimthadi",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "0afa61822d16fcd2792786048dcdea367740061ce3b53ff33164fca44e4988a7",
+          "findingIds": [
+            "p8-bhimthadi-register"
+          ],
+          "complementarySources": [
+            "https://nbagr.res.in/horse-pony-donkey/",
+            "https://egazette.gov.in/WriteReadData/2024/259302.pdf#page=2"
+          ]
+        },
+        {
+          "slug": "bhotia-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Bhotia%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "89ba2cd831bb6ce6ed2d381f3d5ebe02ba1b15e39b07e3c29f5aa2a1e6e57e72",
+          "findingIds": [
+            "p8-bhutia-study",
+            "p8-dadis-names"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Bhotia%20Pony",
+            "https://pubmed.ncbi.nlm.nih.gov/22444405/"
+          ]
+        },
+        {
+          "slug": "boulonnais",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Boulonnais",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "3144af0aac80f05c1717d52995f800936b2c00e01681b4e66207688103efa44a",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "brasileiro-de-hipismo",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Brasileiro%20de%20Hipismo",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "9f2937b6d68b2c89607d0a6387e8887d4f13f8dd4c27aa6cde034bcbfd6d3c85",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "breton",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Breton",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "e18c13698ee36887089e85c78d2fe0f483856dda3ff9727e043a298525ce863d",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "burguete",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Burguete",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "0f66b02e30588e16cd7db01358916076bfa9330e7bd33100a447f2f9706ea629",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "caballo-de-deporte-espanol",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Caballo%20de%20Deporte%20Espa%C3%B1ol",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "74c5ad1850a6cc733f2f7e92c6c54ca6bb4d80f18987045b076cf01a82a7a8ca",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "caballo-de-las-retuertas",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Caballo%20de%20las%20Retuertas",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "f6e304905afc7a26e64f6210c7a5d7824fda5fb723682302f070dbfda6783092",
+          "findingIds": [
+            "p8-retuertas-donana",
+            "p8-retuertas-monitoring",
+            "p8-dadis-uses"
+          ],
+          "complementarySources": [
+            "https://www.mapa.gob.es/en/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/equino-caballar/caballo-de-las-retuertas",
+            "https://www.ebd.csic.es/divulgacion/noticias/la-icts-donana-trabaja-con-el-caballo-de-las-retuertas-en-donana-para"
+          ]
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "entries": [
+        {
+          "slug": "caballo-de-monte-de-pais-vasco",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Caballo%20de%20Monte%20de%20Pa%C3%ADs%20Vasco",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "03b67e42743882c88d1ca5f9352f28f5e3d43b09cbfc3d4046702c24a660da82",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "cabalo-de-pura-raza-galega",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Cabalo%20de%20Pura%20Raza%20Galega",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "f4d3ee59b1926e35bd9bcca317e43622819b7a98be9415da40c1b7733288afde",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "camargue",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Camargue",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "08d12f2e05c75cb6b3cab534ec674a7c6e189c14c47c9ad626916dbad3701fd3",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "campeiro",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Campeiro",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "09cb8a9794e5564dcdfc574d358e755af17a5e1e0ac8365d75c2da957d5036ac",
+          "findingIds": [
+            "p8-campeiro-highlands",
+            "p8-campeiro-cattle"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Campeiro"
+          ]
+        },
+        {
+          "slug": "campolina",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Campolina",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "d5bbe241c6a995d8bfcb07a5e488aecb534dbf45f9fc165daf4037609c4301c2",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "canadian",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CAN/species/Horse/breeds/Canadian",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "688d6565109d3ba95373b6237cf594a6b34c89064ff75b02a2587848aaec00ef",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "caspian-horse",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Caspian",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c69f49b26739bd63bbc6a5e6f52763c99b2c02dbad6bbcda28587b3060ff4244",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "castillonnais",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Castillonnais",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "3e47ce1d52cd55b4c2a2e2c269b1f8d31ccd93f44a3316eb052ad5ef0642e260",
+          "findingIds": [
+            "p8-castillonnais-ariege",
+            "p8-castillonnais-pattern",
+            "p8-dadis-uses"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Castillonnais"
+          ]
+        },
+        {
+          "slug": "cavall-mallorqui",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Cavall%20Mallorqu%C3%AD",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "d6c96cccb3cacf2dbfa380076bd8958b63f42594a415d6407fb92ae4cfe18f60",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "cavall-menorqui",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Cavall%20Menorqu%C3%AD",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "576cb1c43364efc5c5489183ffac8d555155f7180386b320bf0de2bd39016e45",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "cavall-pirinenc-catala",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Cavall%20Pirinenc%20Catal%C3%A0",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "58155ef8511f4c0b28c0fd0d312ce757bb88dbd902d041ada51d5faff8f0571b",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "cavallino-della-giara",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallino%20della%20Giara",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "df2b964bc48512f755e6eedfa408fd107db291ecd860744c58b6f09c8a0d5526",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "cavallino-di-monterufoli",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallino%20di%20Monterufoli",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "69d3019f2d3d91c0d3e38c4c6c1d16b0ed832d3385de0bd698e7b436e5291e8e",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "cavallo-agricolo-italiano-da-tiro-pesante-rapido",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Agricolo%20Italiano%20da%20Tiro%20Pesante%20Rapido",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "8c57221d40e9e91d9b2828c8e143179c14b739f45a674ea45fb3691ff944f14d",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "cavallo-appenninico",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/cavallo%20Appenninico",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "8800083437ac5aaadb831a174b434fbeb131c71dfde6d6fb6227a6332faad734",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        }
+      ]
+    },
+    {
+      "batch": 4,
+      "entries": [
+        {
+          "slug": "cavallo-bardigiano",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Bardigiano",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "6e2bddbb4bfd2045db09aff0f624cd6f60a9af9369b5a3a453f4671acf706e88",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "cavallo-del-catria",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20del%20Catria",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "f2270e83711f2007d4463eb13649c803cb5ce96c6ee8e937a3e68a9933ba3ac4",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "cavallo-del-ventasso",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20del%20Ventasso",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "f354960b0feada225227bd9f65423cd8b9452e1a8da68001689df14743895ef1",
+          "findingIds": [
+            "p8-ventasso-heritage",
+            "p8-dadis-uses"
+          ],
+          "complementarySources": [
+            "https://rica.crea.gov.it/APP/anb/risorsa-IT08tx00097960163"
+          ]
+        },
+        {
+          "slug": "cavallo-maremmano",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Maremmano",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "07683aa6727d4b304cdd81cd889f034391af3c22c0da170f6ac0ebec38583a93",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "cavallo-pentro",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Pentro",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c5380c03d69eecbcd051ba655326c8c1f4b37da23d913972da8a8ac5792d6c8b",
+          "findingIds": [
+            "p8-pentro-phenotyping",
+            "p8-dadis-uses"
+          ],
+          "complementarySources": [
+            "https://www.masaf.gov.it/flex/cm/pages/ServeAttachment.php/L/IT/D/1%252F6%252F6%252FD.3ae6787160317f845e70/P/BLOB%3AID%3D11903/E/pdf?mode=download#page=77"
+          ]
+        },
+        {
+          "slug": "cavallo-romano-della-maremma-laziale",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Romano%20della%20Maremma%20Laziale",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c22cd7d21808397097b97de21cbc8dc24a44107d3be84849be74a82598bbce4d",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "cavallo-siciliano",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Siciliano",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "876f140a9e3d4a0d1aac815ac64a2cca715120452cfd8a2e572f6d1b8d6c9865",
+          "findingIds": [
+            "p8-siciliano-morphology"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Cavallo%20Siciliano"
+          ]
+        },
+        {
+          "slug": "ceskomoravsky-belgicky-kun",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Ceskomoravsky%20belgicky%20kun",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "e874d8d961a7f45489d2371404a256874b7c31a06a597a25b755e1407691976b",
+          "findingIds": [
+            "p8-bohemian-belgian",
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Ceskomoravsky%20belgicky%20kun"
+          ]
+        },
+        {
+          "slug": "cesky-sportovni-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Cesky%20sportovni%20pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "8958a8eab195602dd136518ad48e6c6af8a42f5c9b20a29e69911e863c0df762",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "cesky-teplokrevnik",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Cesky%20teplokrevnik",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "775ce71abfa0f1ae8241f918ffc456f56746b1621fd71027b7c96bdf7ec0a908",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "cheval-corse",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Cheval%20Corse",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "5b571fe991e6024e64a11226ef7652d16b24d160f3d2831065689259d1540517",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "cheval-de-race-auvergne",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Cheval%20de%20race%20Auvergne",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "3268524cc684eedd241ba2064b0016208fdf55ba76f0cb15989671d7e0c0b359",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "cheval-du-vercors-de-barraquand",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Cheval%20du%20Vercors%20de%20Barraquand",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "a24351b77bb5d8d0512e6e16481ec10e760b0edb9218fcebd30b823300530e17",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "chummarti",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Chummarti",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "a77fa47968156893d5eb02faf03ad7b6873ab57049d6bb0de092234391edc288",
+          "findingIds": [
+            "p8-chummarti-spiti"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Chummarti"
+          ]
+        },
+        {
+          "slug": "cleveland-bay-horse",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Cleveland%20Bay%20Horse",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "fee83fdbd919582758c32d9e03ae8358e413853c26d8719462cc177ab7ac151d",
+          "findingIds": [],
+          "complementarySources": []
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "entries": [
+        {
+          "slug": "clydesdale",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Clydesdale%20Horse",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "11a913d4f27700ec82fef90f71535aa8f9407672fa8598f1e04783e7ba334aff",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "cob-normand",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Cob%20normand",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "6d9c932aae393ec2653a33f8db13e787f86b1549b2f1c17f4c880c7732a1dc02",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "coffin-bay-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Coffin%20Bay%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "3dd7c851d9ff7f196ef096030cbbb3508dc56338534f8e8b691be77358565953",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "comtois",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Comtois",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "83a9dd906989ae3a21923ee16149574b5c3df34cc0a863b48ee4329b9ad0e3db",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "connemara-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IRL/species/Horse/breeds/Connemara%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "3db81ec819c5ff84b114a0d2c5c3d6bf19fed4dbaf4a1564ccca6db115fd9882",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "criollo",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Crioulo",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "62d0b5f0eceac8bd08348061db6a865c6ae873ff941486e4afbf3ca43dccd230",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "croatian-coldblood-horse",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HRV/species/Horse/breeds/Croatian%20Coldblood%20horse",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "571e0e028cc2e475324088f54d7921d1c72763c0aeb0762b766394538bc7bc3f",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "croatian-posavina-horse",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HRV/species/Horse/breeds/Croatian%20Posavina%20horse",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "8e94f4f873d542397471bf01b571bc1efae311bbf9f7d73355a4ab591a060f3c",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "dales-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Dales%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "5415e93ee6f0a916c5842b5440ecfc9faf946ffcd20745d157f9e1c3ee612822",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "dansk-varmblod",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/DNK/species/Horse/breeds/Dansk%20Varmblod",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "fe45cfca8762b87a3a9e13f48e181d1a65b242e570aea65ea07a064b57ad02ad",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "darkhad",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Darkhad",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c68e19d3b6acee08c794966a3168f0fa889b65e4c52d98031138f9051d9fc610",
+          "findingIds": [
+            "p8-darkhad-mountains",
+            "p8-dadis-uses"
+          ],
+          "complementarySources": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890337/"
+          ]
+        },
+        {
+          "slug": "dartmoor-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Dartmoor%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c0c60911c92041bcb965092d4cbb2a54798d51e6b241ef3db7ebbc00f62bd9e2",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "deccani",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Deccani",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "16c842de61dd91fc98ac8ef52f004fb2a9e3ce0a4d9c662df21d356b6ff771a1",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "den-jydske-hest",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/DNK/species/Horse/breeds/Den%20Jydske%20Hest",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "93ccac044c89a05e5f0f5e2bf7afb93127441877b785280c1c5c426cbcdd0e43",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "doelahest",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NOR/species/Horse/breeds/Doelahest",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "a01b042af7d896f2b3b6ed8dccc1827d1fd69616cfb1f736ba2689ac1d608bd1",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        }
+      ]
+    },
+    {
+      "batch": 6,
+      "entries": [
+        {
+          "slug": "dosanko",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Dosanko",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "ff2fc6a8b550121627b9446e625d1383cc91bb79869b04f8ab9b001fb6089216",
+          "findingIds": [
+            "p8-dosanko-hokkaido"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Dosanko"
+          ]
+        },
+        {
+          "slug": "dutch-warmblood",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NLD/species/Horse/breeds/KWPN%20rijpaard",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "17536904da1b39f7ad198c99fb00836d9334094648880f41a1ecb7d30c9c2a51",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "eriskay-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Eriskay%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "646ab698e7713d3b2f8da697c5961eccd31e13d9319e40e68e7b50529e0f65fd",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "exmoor-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Exmoor%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "7fa32e986a16ff0a8e8dfb7899c73cb9c677296b3e5b6e3a18cadbcf6204b82b",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "falabella",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ARG/species/Horse/breeds/Falabella%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "a6578e1a4b06cd33fbead030c289442f841d50c255e5331e698cfb73c7951320",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "fell-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Fell%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "7e743a4c5eccc08a2417b0ec9e4769d8235538ce8a053ce8a53147c092ed4ba8",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "franches-montagnes",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CHE/species/Horse/breeds/Franches-Montagnes",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "4915efaf19c684d185cf66bc48bdd75057001826b547da1299a757b60d93972a",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "frederiksborgheste",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/DNK/species/Horse/breeds/Frederiksborgheste",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c843636adb3be60bad211c17a7e7238ddcb7a7ff61805d10891fcfa339fb3e52",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "friesian",
+          "status": "no national source",
+          "findingIds": [
+            "p8-kfps-assessment"
+          ],
+          "complementarySources": [
+            "https://kfps.nl/fokprogramma/"
+          ]
+        },
+        {
+          "slug": "galshar",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Galshar",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "fa5e6ed1095bb6f43b7d9c90cf0273aa7c7f226267b50987c361407f19f22949",
+          "findingIds": [
+            "p8-galshar-steppe",
+            "p8-galshar-ondorshil",
+            "p8-dadis-uses"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Galshar",
+            "https://mongoliajol.info/index.php/MJAS/article/download/1092/3873"
+          ]
+        },
+        {
+          "slug": "garrano",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PRT/species/Horse/breeds/Garrano",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "4a3eba5fe093215a76fbdc66e03971ecab2371630ebf5664f5f0e86810a51851",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "gidran",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HUN/species/Horse/breeds/Gidr%C3%A1n",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "5f19957b2d38529968f58c8df37a16015aa624f8de524567cb45fdd67651ac7d",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "gotlandruss",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/SWE/species/Horse/breeds/Gotlandruss",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "d2f57922ffd21689950a6cd0e12fc3f1aba2dcaae69e81c8ff0b904b97876ace",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "groninger-paard",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NLD/species/Horse/breeds/Groninger%20Paard",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "d1fa789a0d5c453863092ffc384fb14edb51997308b8abe47427624ef6fca342",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "hackney",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Hackney",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "4f6f0346a7232a7bde7f6a916b96fa1dea61ceec201a9cd9f68a1f41a29e36ce",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        }
+      ]
+    },
+    {
+      "batch": 7,
+      "entries": [
+        {
+          "slug": "hackney-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Hackney%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "ae0afd31f88653039bc35b204b348a1f21da39c022c64f0a2c9ee0b12a563060",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "haflinger",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Haflinger",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "fd4313a885ec838ba3999b7cbe406f41c1852a5bfb7c03788a640b35b3ace23b",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "hanoverian",
+          "status": "no national source",
+          "findingIds": [
+            "p8-hanover-uses"
+          ],
+          "complementarySources": [
+            "https://www.hannoveraner.com/en/pferdezucht/breeding-programs/"
+          ]
+        },
+        {
+          "slug": "hebridean-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Hebridean%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c5c1e613f0cd3f8366d7c1116041d48d2875465858ba048ba3ba6a867c269bf8",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "henson",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Henson",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "6e1504deb0baaf8504da36574e6aacb86cf3bce55b3002ae9849c6e7e3771d12",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "highland-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Highland%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "4aa430ab16638266399303b0ed6b7b2603ad61f5e40f927d72d9c89857764537",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "hispano-arabe",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Hispano-%C3%81rabe",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "fdd79aaef06ab0b6d761eb7444a136ca9267552b1d3820c79c9008e40aa05ce9",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "hispano-breton",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Hispano-Bret%C3%B3n",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "2e7fe79924adb910b442f2ac4205020bdc49d4a728492c2b63f2d7ac27b96c3b",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "holsteiner",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HRV/species/Horse/breeds/Holstein",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "0462fbbf8d5a513a6105711f10e6f885ab484f07b5f41b7db8853f5ea32e44e1",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "icelandic-horse",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ISL/species/Horse/breeds/Islenski%20Hesturinn",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c8070bcee488b245bc44a48cd6a0404285a5f8647f96849780fd15396650177e",
+          "findingIds": [
+            "p8-feif-gaits",
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": [
+            "https://www.feif.org/the-icelandic-horse/"
+          ]
+        },
+        {
+          "slug": "irish-cob",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IRL/species/Horse/breeds/Irish%20Cob",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "089b13350f5f4ca17a95eaa1732cd10537bba279958e48fee9d1a0144e36a709",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "irish-draught",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IRL/species/Horse/breeds/Irish%20Draught",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "bc09dc3a265238b913fbc1c403964d04ac9f33627a5e0fc506e69c3668c02741",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "irish-sport-horse",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IRL/species/Horse/breeds/Irish%20Sport%20Horse",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "8bc6220d89681dc9257f0f87410d36360c2c15a352d5b8c81bfed4e6da3f9622",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "jaca-navarra",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Jaca%20Navarra",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "9113f296ff1518ebd63b98dbecea5c2a6ae3c46934086f2802bf019472d953f1",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "kaapse-boerperd",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/Kaapse%20Boerperd",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "f5491c45f6a31de8d4301b0357bb4aca3411b1a6e2a1c4de834395f393033b9f",
+          "findingIds": [],
+          "complementarySources": []
+        }
+      ]
+    },
+    {
+      "batch": 8,
+      "entries": [
+        {
+          "slug": "kachchhi-sindhi",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Kachchhi%20Sindhi",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "2620ac2da7e9d9558c6e4a57650704c4901c4bd2792a09e35127c82dfa8a9e02",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "kathiawari",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Kathiawari",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "bc1eff9b7d09b7633bb2a4082751738c6a3e230de594d8e6d2745770a2124d67",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "kerry-bog-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IRL/species/Horse/breeds/Kerry%20Bog%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "33a2585f8eebc680312981662fe1aa39e49adb80faf1acf83a58ed7077f7e47e",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "kisberi-felver",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HUN/species/Horse/breeds/Kisb%C3%A9ri-F%C3%A9lv%C3%A9r",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c731fe768daa21434cc2a3de845babc457929eb934d66811228a2df1e2ac661d",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "kiso",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Kiso",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "3b7bc7e7282f52880cccea7bcb62d33203e470c0cf846a435a80c3ac72ac6898",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "knabstrupper",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/DNK/species/Horse/breeds/Knabstrupper",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "4e0c3d268eca0a7d2e8a23c44e1f092786438b4f58dd6c5f331c4eb7ce2105e6",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "konik-polski",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/POL/species/Horse/breeds/Konik%20polski",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "bd7367896f4b4ea4552ad2cb94283fb7d059e90fdedfd785bbf3fd5693619154",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "kun-kinsky",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Kun%20Kinsky",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "3263cef7bd1d07a5664c7d3363e6036779f1fe4976851d1f1ac9d895837d34fb",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "l-arabe-barbe",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MAR/species/Horse/breeds/L'arabe-barbe",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c3ed583288f47a849c084ed7b1a9826489bc5eb67ab8a06a52737b01fbe86d54",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "lac-la-croix-indian-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CAN/species/Horse/breeds/Lac%20La%20Croix%20Indian%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "45a648a17d596379854a65addc6db78e86e3766d09e0eb0b87939de2f27ffe49",
+          "findingIds": [
+            "p8-lac-la-croix-colours"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CAN/species/Horse/breeds/Lac%20La%20Croix%20Indian%20Pony"
+          ]
+        },
+        {
+          "slug": "landais",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Landais",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "bf1aaa47d425deaf7fd9e207a15f432eb17a97fbf68987ca5a8634aefaaa0828",
+          "findingIds": [
+            "p8-landais-coats"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Landais"
+          ]
+        },
+        {
+          "slug": "lavradeiro",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Lavradeiro",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "2e1597d911f3e3aa44bdcede5b6b0bee309ef202698668c6e1e92c0f766c9ac8",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "lipizzaner",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUT/species/Horse/breeds/Lipizzaner",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "bf9acc318d393951a7d2c542e878341b9ef26c76d73d154b1312d37f0440270f",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "losina",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Losina",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "e5d8cee49510339bb5d23fe635585bb2d60e369fda0983591b34045b05a207d6",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "lusitano",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PRT/species/Horse/breeds/Lusitano",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "03720a728047498bbd68975beaf330e3b0b47441d3d2f5e1c6020e53c860a7d0",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        }
+      ]
+    },
+    {
+      "batch": 9,
+      "entries": [
+        {
+          "slug": "ma-opolski",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/POL/species/Horse/breeds/Ma%C5%82opolski",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "0d4b9ab141dafbc3b61e39c1e3bdfa33a0d10722237101cbc4f5531608912347",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "mangalarga",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Mangalarga",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "8ea33229a049754f67a8ff5343ff4267cf11498241b3188d0a4ad9d609ab8837",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "mangalarga-marchador",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Mangalarga%20Marchador",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "3fffecce2289d9d4cb6f8162e35c062d90e7594e229e5c1508af144951b24ec0",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "manipuri-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Manipuri%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "85365057fd13bff80e9a4ad30700859504ec9ec1992a59b2496f25037f593973",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "marajoara",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Marajoara",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "9d21e9f9820badc93fbb0898101d783f5a0bb93177538be1479f97468d6a02ce",
+          "findingIds": [
+            "p8-marajoara-island",
+            "p8-marajoara-build"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Marajoara"
+          ]
+        },
+        {
+          "slug": "marismena",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Marisme%C3%B1a",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "da5ca3985295e9791b53144dfc6e1ca3a19d2625ab9b456ba9f7f29587b87e65",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "marwari",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Marwari",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c28846cb71746a4cf82771f2e9264dfec64e8c9578a69501db275407b279deea",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "merens",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/M%C3%A9rens",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "307b2ebe387a9327438452fdfbea21c58ca4769ab9024bfea8a89684efb7fd2c",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "misaki",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Misaki",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "3fd2dd81e8b7c69f52b95e1a5e926ef36b4aa041a04db0b16778e77718830db6",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "missouri-fox-trotter",
+          "status": "no national source",
+          "findingIds": [
+            "p8-fox-ozarks",
+            "p8-fox-standard"
+          ],
+          "complementarySources": [
+            "https://mfthba.com/the-breed/history-of-the-breed/",
+            "https://mfthba.com/EU_Breeding_Principles/"
+          ]
+        },
+        {
+          "slug": "miyako",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Miyako",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "2e1e8f2b66d2288ad57095474f67cab1c9a1d3d81bad2351f33a73e03a86ebfc",
+          "findingIds": [
+            "p8-miyako-islands"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Miyako"
+          ]
+        },
+        {
+          "slug": "monchina",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Monchina",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "ac55c27bffc27e247a42c0f07824627d6b77d2b437573e5a5f49e82d97b3ab92",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "mongol-aduu",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Mongol%20Aduu",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "e5bb22890520252bc21066a54f842911f46cb21fcbb9c6944835257ecd06bcd1",
+          "findingIds": [
+            "p8-mongol-tes",
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": [
+            "https://mongoliajol.info/index.php/MJAS/article/download/1092/3873"
+          ]
+        },
+        {
+          "slug": "moravsky-teplokrevnik",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Moravsky%20teplokrevnik",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "02b4e38d419b24a0709e5ef688b451ac022a020ec406a89ec0a7fd7c1f9e5acd",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "morgan",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CAN/species/Horse/breeds/Morgan",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c5553f43360147100b4d71a5ca7eea89edc0194156cc1671699031ab3b250b25",
+          "findingIds": [],
+          "complementarySources": []
+        }
+      ]
+    },
+    {
+      "batch": 10,
+      "entries": [
+        {
+          "slug": "murgese",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Murgese",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "d7a9291f5f81476f28b49427ae1833ab6f67c004fbb9301f0c6887d7dc53eaa6",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "murinsulaner-horse",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HRV/species/Horse/breeds/Murinsulaner%20horse",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "197ffa6dec3a3107d91ae5f706f580f67c81f416fbada5789c00e9fc18e5b895",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "mustang",
+          "status": "no national source",
+          "findingIds": [
+            "p8-blm-2026-scope"
+          ],
+          "complementarySources": [
+            "https://www.blm.gov/sites/default/files/docs/2026-03/2026-Wild-Horse-and-Burro-Population-Estimates.pdf"
+          ]
+        },
+        {
+          "slug": "myngad",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Myngad",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "4eaf28ee262a86207e4c8ace41118cfd660e80b0a588feae6536e0771f14ce1a",
+          "findingIds": [
+            "p8-myngad-line",
+            "p8-dadis-uses"
+          ],
+          "complementarySources": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890337/"
+          ]
+        },
+        {
+          "slug": "napoletano",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Napoletano",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "0dbe45aa2fc4427599115a461a52bb52e221ed61122ce20fa922fce9e1330fc4",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "nederlands-trekpaard",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NLD/species/Horse/breeds/Nederlands%20Trekpaard",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "7235326a986e4cd9268bdd4653b9d050c362d90ddbe8fe8cd2d8238c0870f2cc",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "new-forest-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/New%20Forest%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "cdd0fe72980567ee49b627f962d371756a6053e37adb609c8413fdfbcc996632",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "newfoundland-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CAN/species/Horse/breeds/Newfoundland%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "91caf991cf814422c9c7affeddcdde8f3ad357b8f948c3f2b224c80ffdf05654",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "noma",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Noma",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "bbeee49f3eb38b5d1505083e133c0f696942cde33825ce8be7be7991926e3052",
+          "findingIds": [
+            "p8-noma-size-region"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Noma"
+          ]
+        },
+        {
+          "slug": "noniusz",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HUN/species/Horse/breeds/N%C3%B3niusz",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "01ed94243a68990a2efa5036666a0e5f01d2f6c7b40050c73f608123a2d4945e",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "nooitgedachter",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/Nooitgedacht%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "b0a1bec7aee6fcbf89c84e711051ff18bacd76c60fd07332f40d3fdd53842290",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "nordestino",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Nordestino",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "5edfeb0d13e3adae9106f9ce3efd1f215407e3be08d3047367e218be140de110",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "nordlandshest-lyngshest",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NOR/species/Horse/breeds/Nordlandshest%20lyngshest",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "8f8e43409c2450d54b4a81ea394e771ecc8d61bd9e0b12041584c2304d7eb2c9",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "nordsvensk-brukshast",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/SWE/species/Horse/breeds/Nordsvensk%20Bruksh%C3%A4st",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "2435fc92e9a554147d985d9ceadf287332bb290af4d1a00ddb1da3f550ac9342",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "noriker",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUT/species/Horse/breeds/Noriker",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c00430a6b2f413dc0477903bd870c737daf5ba71d9fa6fc8b83154e2445b8bdf",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        }
+      ]
+    },
+    {
+      "batch": 11,
+      "entries": [
+        {
+          "slug": "norsk-kaldblodstraver",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NOR/species/Horse/breeds/Norsk%20kaldblodstraver",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "b8fff3ca61a3fc5fabb1eb0f80170805d53363b3f24a9d890d533cf58f26a6ea",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "norwegian-fjord-horse",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NOR/species/Horse/breeds/Fjordhest",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "62bb8200787ebb1a5bf557b93a893d3276d0d75d7ade3b8b72a10c0d3226aca1",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "oldenburg",
+          "status": "no national source",
+          "findingIds": [
+            "p8-oldenburg-history",
+            "p8-oldenburg-standard"
+          ],
+          "complementarySources": [
+            "https://oldenburger-pferde.com/en/about-us/history",
+            "https://oldenburger-pferde.com/upload/organisation/Zuchtprogramm_OL.pdf"
+          ]
+        },
+        {
+          "slug": "ondorshil",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Ondorshil",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "ddb949c9f4882691edbca0d45130077f131ac67355e1c2bd5fa15a1f9fdd6bb5",
+          "findingIds": [
+            "p8-ondorshil-line",
+            "p8-dadis-uses"
+          ],
+          "complementarySources": [
+            "https://mongoliajol.info/index.php/MJAS/article/download/1092/3873"
+          ]
+        },
+        {
+          "slug": "pantaneiro",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Pantaneiro",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "a2d1be97ac78c3c9dc8dac76ed5a09951d3d772b695350fe9ae97cdb9721ca02",
+          "findingIds": [
+            "p8-pantaneiro-wetland"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Pantaneiro"
+          ]
+        },
+        {
+          "slug": "paso-fino",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Paso%20Fino",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "74ee376f85ca6164a5fd90369d50dbb4920462de6ac7c756e50eef5b3798c731",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "percheron",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Percheron",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "7f59d8daf018b32fca7a4759b86ef4eec41892c417199b1d948d369137dbe5ee",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "persano",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Persano",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "8aac6d95814402cf5e58ed779955067384184f1cf527f3f438f90becdfd2445d",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "peruvian-paso",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PER/species/Horse/breeds/Peruano%20de%20Paso",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "08c85608bacbb20817b3a5add96baf18b7bc5f7995abc5c0a2684bb3b15378ef",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "pindos",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GRC/species/Horse/breeds/Pindos",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "20e5e10abc610b57b8b24228d2fdc323281b45e69375701aeca650fcff0d801d",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "piquira-ponei",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Piquira%20P%C3%B4nei",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "8a2ad28ab3e682156885ad882128617f924e7ac50e84ba3ae3028c0720b2cbd7",
+          "findingIds": [
+            "p8-piquira-riding"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Piquira%20P%C3%B4nei"
+          ]
+        },
+        {
+          "slug": "poitevin",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Poitevin",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "5e724320e15feb50e609cbb8225d5ec9cae7e5adf028fce2126d1cb257cafb51",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "polski-kon-sportowy",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/POL/species/Horse/breeds/Polski%20ko%C5%84%20sportowy",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "b956653be64c8a57975979bb5cff66ee2ed4af72a9b2bcff56ea6294ea4c0c4a",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "ponei-da-terceira",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PRT/species/Horse/breeds/Ponei%20da%20Terceira",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "9525cc75abcce5532f22432941ddf1efe86daadda59cba162662994e8ff9f41b",
+          "findingIds": [
+            "p8-terceira-working-heritage",
+            "p8-dadis-uses"
+          ],
+          "complementarySources": [
+            "https://matrizpci.patrimoniocultural.gov.pt/InventarioNacional/DetalheFicha/597?dirPesq=3"
+          ]
+        },
+        {
+          "slug": "poney-francais-de-selle",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Poney%20fran%C3%A7ais%20de%20selle",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "12e19a53980693280c153bb2d40884a5e78c504b5afd9a04fb1f20049aed2d90",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        }
+      ]
+    },
+    {
+      "batch": 12,
+      "entries": [
+        {
+          "slug": "pony-di-esperia",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Pony%20di%20Esperia",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "da1993516ba9a70cb72017611ba1ddf2760982d85f153378afb4e106018f43f5",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "portugues-de-desporto",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PRT/species/Horse/breeds/Portugu%C3%AAs%20de%20Desporto",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "f5101685505d5890d6b374de23d7cad192d8213191939e35d59e1291499395e7",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "pottoka",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Pottoka",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "ad9ac3006f5d99b8d6ab2a0dc27e409aab871eb47de7034ee93a62949fa0f88f",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "puro-sangue-orientale",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Puro%20Sangue%20Orientale",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "24a8aff7a2955bc4df20ae36ecadf4633a3a065c26a4ea464751fae86da8961a",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "puruca",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Puruca",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "ca86daa0be39bd74fc3a7e4c9fd5688530bf2b7396ed99b42ca4cc401417e695",
+          "findingIds": [
+            "p8-puruca-island"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/BRA/species/Horse/breeds/Puruca"
+          ]
+        },
+        {
+          "slug": "sa-boerperd",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/SA%20Boerperd",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "a181cc0fa18b6c2ad2927a46a3c43a83c4669ad37506ec3da23ad3af0550b68e",
+          "findingIds": [
+            "p8-boerperd-register",
+            "p8-boerperd-gaits",
+            "p8-cape-horse-links",
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": [
+            "https://www.saboerperd.com/wp-content/uploads/2024/01/SA-Boerperd-Population-Report-2018.pdf",
+            "https://www.scielo.org.za/scielo.php?script=sci_arttext&pid=S0375-15892020000100011",
+            "https://www.cambridge.org/core/journals/animal-genetic-resources-resources-genetiques-animales-recursos-geneticos-animales/article/abs/four-southern-african-horse-breeds/FE562A8A7B0782AEF1B31753EF7B64D9"
+          ]
+        },
+        {
+          "slug": "sa-miniature-horse",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/SA%20Miniature%20Horse",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "ac38711056dad084bdf5406e054fa09817a52f1de9254211537d24069eb31485",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "salernitano",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Salernitano",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "7a65420945f1cc4213cc9ca6ed579b66d38bb768012a1d748aa9109181cc3433",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "sanfratellano",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Sanfratellano",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "9136301c59fdbd4762f34e0e932ed111c4590fc558cf0d6817ec756fc35a4133",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "sarcidano",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Sarcidano",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "7d9fc89b0d98b34b4fb3201f6683e909bbb4530801151360011beaa6782785f0",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "schweizer-warmblut",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CHE/species/Horse/breeds/Schweizer%20Warmblut",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "1eff892623c7dac7d3c19a5d8243797d85675934840db3204f21edc75e6a7325",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "sella-italiano",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Sella%20Italiano",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "04c979493ebc1d16cc9f5a6ae5d1cdad1562de0ec44cdfc84e0b4745c28e2d6d",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "selle-francais",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Selle%20fran%C3%A7ais",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "1ab5aac58ae8cc725da54010af71a477a3d695a13bab3b388ce71b5dfaae26c6",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "shagya-arab",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/HUN/species/Horse/breeds/Shagya%20Arab",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "232d00201c872fa94d78a4947bd3da40f148dba269c94aad05299f9857cff5c2",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "shetland-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GBR/species/Horse/breeds/Shetland%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c75b712fe86d50138fedbbe489bbb713fb098f6e9fe99b8809c6e61c4a8a4ee1",
+          "findingIds": [],
+          "complementarySources": []
+        }
+      ]
+    },
+    {
+      "batch": 13,
+      "entries": [
+        {
+          "slug": "shire",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/NLD/species/Horse/breeds/Shire",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "b81c54d61e6d411d198df87260cba73d51a80904b33a1cd0a193c4f5debd77ea",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "skyros-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/GRC/species/Horse/breeds/Skyros%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "e2f2800e900afdb139f64866c805c1f44ce89751d66aab8ff4fcfb057967d638",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "slaski",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/POL/species/Horse/breeds/%C5%9Al%C4%85ski",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c60d1495d6b6b5247889a9db6d2648c5c5c9129e74daeaec1c1658e99b4f606f",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "slezsky-norik",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Slezsky%20norik",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "1039c8a40d53b4f95bcaa46bc43f512c61d9728765019020067d22ecde6e4f5e",
+          "findingIds": [
+            "p8-slezsky-region",
+            "p8-dadis-uses"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Slezsky%20norik"
+          ]
+        },
+        {
+          "slug": "sorraia",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/PRT/species/Horse/breeds/Sorraia",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "d3f66387c1eaa53dfb5d08f9e1bfe53b2d769788951438ccfa7fa75b21122377",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "spiti-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Spiti%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "1072f91de3f2e9fd8792e7b3d9f045d54bf4600130f0d5998c024362fc98d892",
+          "findingIds": [
+            "p8-spiti-study"
+          ],
+          "complementarySources": [
+            "https://pubmed.ncbi.nlm.nih.gov/22444405/"
+          ]
+        },
+        {
+          "slug": "standardbred",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Standardbred",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "60bdbac8aa58f85531c18784cf4e8f46ce92e74d1444373377168fab60e33b85",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "starokladrubsky-kun",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/CZE/species/Horse/breeds/Starokladrubsky%20kun",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "869a0eb208a6802def65de8e6226bfdd5202b0c1e628977d92b3ae9a5711569e",
+          "findingIds": [
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "suffolk-punch",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Suffolk%20Punch",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "43449fc94f3747a658a930ff25431a94660ac07a97fa1a87ca4b6d59e3b09976",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "suomenhevonen",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FIN/species/Horse/breeds/Suomenhevonen",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "c5d1faf2e681a445d7c16827091ac9f3e9235cca10f954309d2ab4a5923d9d47",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "svensk-ardennerhast",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/SWE/species/Horse/breeds/Svensk%20ardennerh%C3%A4st",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "d6d4139139b38276e8fb4f6c509cf3cc7ab89ab4c8dfee98c1d8e8c944fd9b0e",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "tennessee-walking-horse",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/AUS/species/Horse/breeds/Tennessee%20Walking%20Horse",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "8ef1f6269ef4ef35cd6f9e193d73f25932ae108802ca072714c33402e414da22",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "tes",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/MNG/species/Horse/breeds/Tes",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "89fceb24b34057520e15d998aa9ed633a817ed567bf60378c4f539f8f8604830",
+          "findingIds": [
+            "p8-tes-mongol",
+            "p8-dadis-uses"
+          ],
+          "complementarySources": [
+            "https://mongoliajol.info/index.php/MJAS/article/download/1092/3873"
+          ]
+        },
+        {
+          "slug": "thoroughbred",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Puro%20Sangue%20Inglese",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "9a1712f6ba693a65089dff4b5712bd29743c67fcd61175df8a28a3577277a78d",
+          "findingIds": [
+            "p8-american-stud-book"
+          ],
+          "complementarySources": [
+            "https://www.registry.jockeyclub.com/RegistryIncludes/pdfs/rule_book.pdf"
+          ]
+        },
+        {
+          "slug": "tokara-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Tokara%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "dafb1d805f2e772cd55d57c0a469d55f051f44e6a23b6bed1d96458dd6663b61",
+          "findingIds": [
+            "p8-tokara-colours"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Tokara%20Pony"
+          ]
+        }
+      ]
+    },
+    {
+      "batch": 14,
+      "entries": [
+        {
+          "slug": "tolfetano",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Tolfetano",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "44b5d3427cebb30736975bf42ae78cc3de85d3141b4eba3e45c9272050b4ba79",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "trait-du-nord",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Trait%20du%20nord",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "a96bde6a8f97aafe59aa08bcb166876ebc1ffa3e7679c1c3196f2e9c670f1c9d",
+          "findingIds": [
+            "p8-dadis-names"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "trakehner",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Trakehner",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "3ab0451af8e5fc2ed46cc97e38fca05b9cfe7dc66257f1fbc38b6190fda9e915",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "trotador-espanol",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ESP/species/Horse/breeds/Trotador%20Espa%C3%B1ol",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "cf0b768f34aad73ae916ff3a0c4fb6021984defbaf8b53080dec2ddf40a0c471",
+          "findingIds": [
+            "p8-dadis-uses"
+          ],
+          "complementarySources": []
+        },
+        {
+          "slug": "trottatore-italiano",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ITA/species/Horse/breeds/Trottatore%20Italiano",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "e24689414091fe21b34caf067d432e88287d67a58c210a09f30f4acc9550b6b9",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "trotteur-francais",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/FRA/species/Horse/breeds/Trotteur%20fran%C3%A7ais",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "d88adc93e1b35fe5815a1c64afc241c2dabcf598f8384136ef553d065a315685",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "tsushima",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Tsushima",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "9f83d80f1d20d47a047da6e86f3493e7673cce1c4e1cd1c5e48bb0777159987f",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "vlaamperd",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/Vlaamperd",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "3f58ecd7d5ebe634838a59952d4c1453b55ce24470a962e60ed60ae17e464835",
+          "findingIds": [
+            "p8-vlaamperd-foundation",
+            "p8-vlaamperd-coat",
+            "p8-dadis-uses",
+            "p8-dadis-names"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/ZAF/species/Horse/breeds/Vlaamperd"
+          ]
+        },
+        {
+          "slug": "welsh-pony",
+          "status": "no national source",
+          "findingIds": [
+            "p8-welsh-studbook",
+            "p8-welsh-b-limits"
+          ],
+          "complementarySources": [
+            "https://www.wpcs.uk.com/history",
+            "https://www.wpcs.uk.com/the-welsh-breed-descriptions",
+            "https://wpcsa.org/start/about-our-breed/"
+          ]
+        },
+        {
+          "slug": "wielkopolski",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/POL/species/Horse/breeds/Wielkopolski",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "16b89c80f102fe07991e5fb7a7e871b39e2795c177dc0d14e8baf9fd5c6bf200",
+          "findingIds": [],
+          "complementarySources": []
+        },
+        {
+          "slug": "yonaguni",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Yonaguni",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "4b70d2788b360f8eda54d9b516e7f6db301de73a0d0cc8090c3eac0bade44e9f",
+          "findingIds": [
+            "p8-yonaguni-distribution"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/JPN/species/Horse/breeds/Yonaguni"
+          ]
+        },
+        {
+          "slug": "zaniskari-pony",
+          "url": "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Zaniskari%20Pony",
+          "checkedOn": "2026-12-08",
+          "status": "matched",
+          "sha256": "6dfeefcdaeb25de789833d15169cbf126d2c517ea0be76e95b32f9aab80d0980",
+          "findingIds": [
+            "p8-zaniskari-ladakh"
+          ],
+          "complementarySources": [
+            "https://us-central1-fao-dadis-dev.cloudfunctions.net/api/v0/countries/iso3/IND/species/Horse/breeds/Zaniskari%20Pony",
+            "https://pubmed.ncbi.nlm.nih.gov/22444405/"
+          ]
+        }
+      ]
+    }
+  ]
+}
