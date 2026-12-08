@@ -20,6 +20,10 @@ const launchOptions = {
 }
 const browser = await engines[engine].launch(launchOptions[engine])
 const origin = process.env.EQUIRA_TEST_URL || 'http://localhost:5173'
+const frontendOrigin = new URL(origin).origin
+const apiOrigin = process.env.EQUIRA_TEST_API_URL ? new URL(process.env.EQUIRA_TEST_API_URL).origin : frontendOrigin
+const appOrigins = new Set([frontendOrigin, apiOrigin])
+const isAppUrl = url => appOrigins.has(URL.parse(url)?.origin)
 const home = 'Every Horse Has a Story.'
 const learning = ['/anatomy', '/behaviour', '/coat-colours', '/care', '/history', '/facts']
 const primary = ['/', '/breeds', '/compare', '/about']
@@ -62,11 +66,11 @@ async function checkDestinations(container, expected) {
 }
 
 async function observe(page) {
-  await page.route(/^https:\/\//, route => route.abort())
-  page.on('pageerror', error => errors.push(error.message))
+  await page.route(/^https:\/\//, route => isAppUrl(route.request().url()) ? route.continue() : route.abort())
+  page.on('pageerror', error => errors.push(error.stack ?? error.message))
   page.on('console', message => {
     const url = message.location().url
-    if (message.type() === 'warning' || (message.type() === 'error' && !url.startsWith('https://') && !url.includes('q=Recovery'))) {
+    if (message.type() === 'warning' || (message.type() === 'error' && (isAppUrl(url) || !url.startsWith('https://')) && !url.includes('q=Recovery'))) {
       errors.push(message.text())
     }
   })
@@ -152,6 +156,8 @@ async function desktop() {
     assert.ok((await learn.getAttribute('class')).includes('active'))
     await page.goBack()
     await page.waitForURL('**/breeds/andalusian')
+    await page.getByRole('navigation', { name: 'On this profile' }).waitFor()
+    await page.evaluate(() => scrollTo(0, 800))
     await page.goForward()
     await page.waitForURL('**/anatomy')
 
@@ -266,7 +272,10 @@ async function recovery() {
     const query = new URL(route.request().url()).searchParams.get('q')
     if (query === 'Arabian') await first
     if (query === 'Recovery' && failures++ === 0) {
-      await route.fulfill({ status: 503, json: { mode: 'unavailable', error: { message: 'Unavailable' } } })
+      await route.fulfill({
+        status: 503, headers: { 'access-control-allow-origin': frontendOrigin },
+        json: { mode: 'unavailable', error: { message: 'Unavailable' } },
+      })
       return
     }
     // The browser may already have cancelled the intentionally held request.

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 
 export function BreedSectionNavigation({ sections }) {
@@ -6,12 +6,14 @@ export function BreedSectionNavigation({ sections }) {
   const bar = useRef(null)
   const list = useRef(null)
   const [active, setActive] = useState(sections[0]?.id)
-  useEffect(() => {
+  useLayoutEffect(() => {
     const headings = sections.map(({ id }) => document.getElementById(id)).filter(Boolean)
     const linked = headings.find(heading => '#' + heading.id === hash)
     let frame = 0
     function update() {
-      const line = bar.current.getBoundingClientRect().bottom + 26
+      const navigation = bar.current
+      if (!navigation) return
+      const line = navigation.getBoundingClientRect().bottom + 26
       const linkedTop = linked?.getBoundingClientRect().top
       if (linkedTop >= line - 26 && linkedTop < Math.min(innerHeight / 2, line + 120)) {
         setActive(linked.id)
@@ -40,7 +42,7 @@ export function BreedSectionNavigation({ sections }) {
 
   useEffect(() => {
     const track = list.current
-    const link = track.querySelector('[aria-current="location"]')
+    const link = track?.querySelector('[aria-current="location"]')
     if (!link || track.matches(':focus-within')) return
     const frame = track.getBoundingClientRect()
     const item = link.getBoundingClientRect()
